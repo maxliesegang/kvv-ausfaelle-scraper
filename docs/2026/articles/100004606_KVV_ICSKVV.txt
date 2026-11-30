@@ -1,0 +1,28 @@
+Quelle: https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=100004606_KVV_ICSKVV
+Stand:  unbekannt
+Titel:  Linien: S7, S8, SEV - Karlsruhe - Rastatt ( - Baden-Baden): S7/S8 entfallen nachts ab 22 Uhr (17.12.2026 bis 20.12.2026)
+Datum:  2026-11-30T10:07:00.000Z
+========================================================================
+
+Verkehrsmeldungen
+KVV
+Fahrplan
+Verkehrsmeldungen
+Vom 17.12.2026 bis 20.12.2026
+Linien: S7, S8, SEV
+Karlsruhe - Rastatt ( - Baden-Baden): S7/S8 entfallen nachts ab 22 Uhr
+(AVG)
+Karlsruhe - Rastatt ( - Baden-Baden): S7/S8 entfallen nachts ab 22 Uhr
+Linie(n): S7, S8
+Zeitraum:  nachts vom 17.12. (ca. 22 Uhr) bis 20.12.2026 (ca. 5 Uhr)
+Entfall Stadtbahn: Karlsruhe Tullastraße <-> Rastatt 
+Ersatzverkehr: Karlsruhe Hbf (Vorpl.) <-> Durmersheim <-> Rastatt  
+Grund: DB InfraGO - Bauarbeiten
+Sonstiges: Am 18.12.2026 sind auch die ersten beiden Züge der Linien S7 + S8 betroffen
+•    S7 Karlsruhe Tullastraße - Karlsruhe Hbf (Vorpl.) (04:17) - Rastatt (04:41) - Baden-Baden (04:50)
+-> SEV im Abschnitt KA Hauptbahnhof (Vorpl.) - Baden-Baden 
+-> in Richtung Rastatt wird eine zusätzliche S71 Karlsruhe Hbf (04:30) - Ettlingen West - Rastatt -(04:45) ohne Unterwegshalte angeboten
+•    S8 Karlsruhe Tullastraße - Karlsruhe Hbf (Vorpl.) (04:36) - Rastatt (05:02) - Forbach (Schwarzwald)
+-> SEV im Abschnitt KA Hauptbahnhof (Vorpl.) - Rastatt 
+Hinweis: Informationen zum Fahrplan des Ersatzverkehrs werden kurzfristig bekanntgegeben.
+Zurück zur Übersicht
