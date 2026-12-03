@@ -1,0 +1,25 @@
+Quelle: https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=100004612_KVV_ICSKVV
+Stand:  unbekannt
+Titel:  Linien: S42, SEV - Bad Rappenau - Grombach - Sinsheim (Elsenz): S42 - Einschränkungen in einer Nacht (20.12.2026 bis 21.12.2026)
+Datum:  2026-12-02T12:30:00.000Z
+========================================================================
+
+Verkehrsmeldungen
+KVV
+Fahrplan
+Verkehrsmeldungen
+Vom 20.12.2026 bis 21.12.2026
+Linien: S42, SEV
+Bad Rappenau - Grombach - Sinsheim (Elsenz): S42 - Einschränkungen in einer Nacht
+(AVG)
+Bad Rappenau - Grombach - Sinsheim (Elsenz): S42 - Einschränkungen in einer Nacht
+Linie(n): S42
+Zeitraum: Nacht 20./21.12.2026 (23:20 Uhr bis 04:40 Uhr)
+Auswirkungen Stadtbahn: Ausfälle im Abschnitt  Bad Rappenau <-> Grombach 
+•    S42 Heilbronn Hbf/Willy-Brandt-Pl. -> Bad Rappenau (23:41) -> Grombach (23:48) -> Sinsheim (Elsenz) Hbf (23:59) verkehrt ab Grombach ca. 15 Minuten später
+•    S42 Heilbronn Hbf/Willy-Brandt-Pl. -> Bad Rappenau (00:31) ->  Grombach (00:39) -> Sinsheim (Elsenz) Hbf (00:48), SEV verlängert bis Sinsheim (Elsenz) 
+•    S42 Sinsheim (Elsenz) Hbf (ab 00:12, ab 00:22) -> Grombach (an 00:21, ab 00:21, an 00:31) -> Bad Rappenau (an 00:30, ab 00:31, ab 01:00) -> Heilbronn Hbf (an 00:59, an 01:28), verkehrt ab Bad Rappenau ca. 30 Minuten später
+Ersatzverkehr: Bad Rappenau <-> Grombach  (<->Sinsheim (Elsenz))
+Grund: DB InfraGO - Bauarbeiten
+Fahrplan Ersatzverkehr (öffnet in neuem Fenster)
+Zurück zur Übersicht
