@@ -11656,5 +11656,63 @@
       "journeyCancelled": true,
       "journeyId": "20261206-ecebd376-57e7-36a9-bf04-aba0d6882b43"
     }
+  },
+  {
+    "line": "S4",
+    "date": "2026-12-06",
+    "stand": "2026-12-06T14:25:00.000Z",
+    "trainNumber": "85452",
+    "fromStop": "Karlsruhe Tullastraße",
+    "fromTime": "18:27",
+    "toStop": "Karlsruhe Albtalbahnhof",
+    "toTime": "18:46",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_282205",
+    "capturedAt": "2026-12-06T22:35:54.917Z",
+    "cause": "personnel",
+    "causeKeyword": "fahrpersonal",
+    "verification": {
+      "status": "cancelled",
+      "methodVersion": 7,
+      "source": "bahn.expert",
+      "checkedAt": "2026-12-06",
+      "segmentStops": 11,
+      "segmentCancelledStops": 11,
+      "segmentTrackedStops": 0,
+      "journeyStops": 56,
+      "journeyCancelledStops": 11,
+      "journeyTrackedStops": 42,
+      "trackedOutsideSegment": 42,
+      "trackedAdjacentStops": 0,
+      "journeyId": "20261206-4faa91db-acc8-37e9-8cbe-500474e55b2d"
+    }
+  },
+  {
+    "line": "S4",
+    "date": "2026-12-06",
+    "stand": "2026-12-06T14:25:00.000Z",
+    "trainNumber": "85531",
+    "fromStop": "Karlsruhe Albtalbahnhof",
+    "fromTime": "19:35",
+    "toStop": "Karlsruhe Tullastraße",
+    "toTime": "19:50",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_282205",
+    "capturedAt": "2026-12-06T22:35:54.917Z",
+    "cause": "personnel",
+    "causeKeyword": "fahrpersonal",
+    "verification": {
+      "status": "cancelled",
+      "methodVersion": 7,
+      "source": "bahn.expert",
+      "checkedAt": "2026-12-06",
+      "segmentStops": 11,
+      "segmentCancelledStops": 0,
+      "segmentTrackedStops": 0,
+      "journeyStops": 34,
+      "journeyCancelledStops": 0,
+      "journeyTrackedStops": 19,
+      "trackedOutsideSegment": 19,
+      "trackedAdjacentStops": 0,
+      "journeyId": "20261206-6aa9f4b7-557d-34ff-b37e-06df8f9cf327"
+    }
   }
 ]

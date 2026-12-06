@@ -41435,5 +41435,48 @@
       "trackedAdjacentStops": 0,
       "journeyId": "20261128-b6d29160-5521-3e40-b501-954cd19d060d"
     }
+  },
+  {
+    "line": "S5",
+    "date": "2026-12-06",
+    "stand": "2026-12-06T14:39:00.000Z",
+    "trainNumber": "84862",
+    "fromStop": "Karlsruhe Tullastraße",
+    "fromTime": "22:10",
+    "toStop": "Wörth Badepark",
+    "toTime": "22:53",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_282214",
+    "capturedAt": "2026-12-06T22:35:54.726Z",
+    "cause": "personnel",
+    "causeKeyword": "fahrpersonal",
+    "verification": {
+      "status": "cancelled",
+      "methodVersion": 7,
+      "source": "bahn.expert",
+      "checkedAt": "2026-12-06",
+      "segmentStops": 28,
+      "segmentCancelledStops": 28,
+      "segmentTrackedStops": 0,
+      "journeyStops": 40,
+      "journeyCancelledStops": 28,
+      "journeyTrackedStops": 7,
+      "trackedOutsideSegment": 7,
+      "trackedAdjacentStops": 0,
+      "journeyId": "20261206-b0ab7ac6-5d02-3413-a1ae-3ccfca0bf5cd"
+    }
+  },
+  {
+    "line": "S5",
+    "date": "2026-12-06",
+    "stand": "2026-12-06T14:39:00.000Z",
+    "trainNumber": "84855",
+    "fromStop": "Wörth Badepark",
+    "fromTime": "23:09",
+    "toStop": "Karlsruhe Tullstraße",
+    "toTime": "23:57",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_282214",
+    "capturedAt": "2026-12-06T22:35:54.726Z",
+    "cause": "personnel",
+    "causeKeyword": "fahrpersonal"
   }
 ]
