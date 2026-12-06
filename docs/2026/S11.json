@@ -5909,7 +5909,7 @@
       "status": "no-data",
       "methodVersion": 7,
       "source": "bahn.expert",
-      "checkedAt": "2026-12-05",
+      "checkedAt": "2026-12-06",
       "segmentStops": 43,
       "segmentCancelledStops": 0,
       "segmentTrackedStops": 0,
@@ -5919,13 +5919,13 @@
       "trackedOutsideSegment": 0,
       "trackedAdjacentStops": 0,
       "journeyId": "20261205-0a14f8f0-b2ee-3adc-89fb-db6eb776d46b",
-      "attempts": 1,
+      "attempts": 2,
       "checks": {
         "bahn.expert": {
           "status": "no-data",
           "methodVersion": 7,
           "source": "bahn.expert",
-          "checkedAt": "2026-12-05",
+          "checkedAt": "2026-12-06",
           "segmentStops": 43,
           "segmentCancelledStops": 0,
           "segmentTrackedStops": 0,
@@ -5935,7 +5935,7 @@
           "trackedOutsideSegment": 0,
           "trackedAdjacentStops": 0,
           "journeyId": "20261205-0a14f8f0-b2ee-3adc-89fb-db6eb776d46b",
-          "attempts": 1
+          "attempts": 2
         },
         "transitous": {
           "status": "unresolved",
@@ -5952,7 +5952,7 @@
           "trackedAdjacentStops": 0,
           "journeyId": "20261205_14:51_de-KVV_678.T2.22-311-E-s26-2.40.H",
           "unresolvedReason": "journey-mismatch",
-          "attempts": 2
+          "attempts": 3
         }
       },
       "agreement": "single-source"
