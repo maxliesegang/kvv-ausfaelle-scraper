@@ -11810,5 +11810,19 @@
       },
       "agreement": "single-source"
     }
+  },
+  {
+    "line": "S4",
+    "date": "2026-12-09",
+    "stand": "2026-12-08T14:31:00.000Z",
+    "trainNumber": "85541",
+    "fromStop": "Ka. Albtalbahnhof",
+    "fromTime": "01:15",
+    "toStop": "Gölshausen Bf",
+    "toTime": "02:12",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_282388",
+    "capturedAt": "2026-12-08T22:58:58.308Z",
+    "cause": "operational",
+    "causeKeyword": "betriebsbedingt"
   }
 ]
