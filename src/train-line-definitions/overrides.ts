@@ -163,6 +163,13 @@ export const TRAIN_LINE_OVERRIDES: Readonly<
     Nettro_CMS_281372: {
       '40016': 'S11',
     },
+    // AVG staffing notice for S5/S51 (Wörth Badepark–Pforzheim Hbf), 2026-12-07. Same case
+    // as 85758 in Nettro_CMS_271521: GTFS files the Söllingen Bf–Rheinbergstraße run 85746
+    // only as an S41, a line the notice never mentions, while the row runs the S5
+    // Söllingen–Wörth corridor and every neighbouring run in the notice is S5/S51.
+    Nettro_CMS_282286: {
+      '85746': 'S5',
+    },
     // DB construction notice for S8/S81 (Forbach–Freudenstadt), 2026-10-29. KVV numbers the
     // Murgtal runs 85946/85948/85949/85951, which GTFS uses only for unrelated S5
     // Pforzheim–KA Albtalbahnhof runs. Every GTFS run at the reported times is an S8 (e.g.
