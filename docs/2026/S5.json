@@ -41507,7 +41507,24 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_282286",
     "capturedAt": "2026-12-09T08:01:38.343Z",
     "cause": "personnel",
-    "causeKeyword": "fahrpersonal"
+    "causeKeyword": "fahrpersonal",
+    "verification": {
+      "status": "unresolved",
+      "methodVersion": 7,
+      "source": "bahn.expert",
+      "checkedAt": "2026-12-09",
+      "segmentStops": 0,
+      "segmentCancelledStops": 0,
+      "segmentTrackedStops": 0,
+      "journeyStops": 0,
+      "journeyCancelledStops": 0,
+      "journeyTrackedStops": 0,
+      "trackedOutsideSegment": 0,
+      "trackedAdjacentStops": 0,
+      "journeyId": "20261207-3654536d-53c8-3023-b605-8e94ea123355",
+      "unresolvedReason": "journey-mismatch",
+      "attempts": 1
+    }
   },
   {
     "line": "S5",
@@ -41526,7 +41543,7 @@
       "status": "unresolved",
       "methodVersion": 7,
       "source": "bahn.expert",
-      "checkedAt": "2026-12-08",
+      "checkedAt": "2026-12-09",
       "segmentStops": 0,
       "segmentCancelledStops": 0,
       "segmentTrackedStops": 0,
@@ -41537,13 +41554,13 @@
       "trackedAdjacentStops": 0,
       "journeyId": "20261207-b4f2db5d-cc95-3c64-b23a-1a1eeeb1bdc9",
       "unresolvedReason": "journey-mismatch",
-      "attempts": 2,
+      "attempts": 3,
       "checks": {
         "bahn.expert": {
           "status": "unresolved",
           "methodVersion": 7,
           "source": "bahn.expert",
-          "checkedAt": "2026-12-08",
+          "checkedAt": "2026-12-09",
           "segmentStops": 0,
           "segmentCancelledStops": 0,
           "segmentTrackedStops": 0,
@@ -41554,7 +41571,7 @@
           "trackedAdjacentStops": 0,
           "journeyId": "20261207-b4f2db5d-cc95-3c64-b23a-1a1eeeb1bdc9",
           "unresolvedReason": "journey-mismatch",
-          "attempts": 2
+          "attempts": 3
         },
         "transitous": {
           "status": "unresolved",
@@ -41593,7 +41610,7 @@
       "status": "no-data",
       "methodVersion": 7,
       "source": "bahn.expert",
-      "checkedAt": "2026-12-08",
+      "checkedAt": "2026-12-09",
       "segmentStops": 22,
       "segmentCancelledStops": 0,
       "segmentTrackedStops": 0,
@@ -41604,13 +41621,13 @@
       "trackedAdjacentStops": 0,
       "journeyId": "20261207-8a36169d-2226-3603-844f-b2bafb72b6fb",
       "feedLine": "S6",
-      "attempts": 2,
+      "attempts": 3,
       "checks": {
         "bahn.expert": {
           "status": "no-data",
           "methodVersion": 7,
           "source": "bahn.expert",
-          "checkedAt": "2026-12-08",
+          "checkedAt": "2026-12-09",
           "segmentStops": 22,
           "segmentCancelledStops": 0,
           "segmentTrackedStops": 0,
@@ -41621,7 +41638,7 @@
           "trackedAdjacentStops": 0,
           "journeyId": "20261207-8a36169d-2226-3603-844f-b2bafb72b6fb",
           "feedLine": "S6",
-          "attempts": 2
+          "attempts": 3
         },
         "transitous": {
           "status": "unresolved",

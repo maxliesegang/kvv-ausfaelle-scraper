@@ -3045,7 +3045,7 @@
       "status": "no-data",
       "methodVersion": 7,
       "source": "bahn.expert",
-      "checkedAt": "2026-12-08",
+      "checkedAt": "2026-12-09",
       "segmentStops": 19,
       "segmentCancelledStops": 0,
       "segmentTrackedStops": 0,
@@ -3056,13 +3056,13 @@
       "trackedAdjacentStops": 0,
       "journeyId": "20261207-b4f2db5d-cc95-3c64-b23a-1a1eeeb1bdc9",
       "feedLine": "S5",
-      "attempts": 2,
+      "attempts": 3,
       "checks": {
         "bahn.expert": {
           "status": "no-data",
           "methodVersion": 7,
           "source": "bahn.expert",
-          "checkedAt": "2026-12-08",
+          "checkedAt": "2026-12-09",
           "segmentStops": 19,
           "segmentCancelledStops": 0,
           "segmentTrackedStops": 0,
@@ -3073,7 +3073,7 @@
           "trackedAdjacentStops": 0,
           "journeyId": "20261207-b4f2db5d-cc95-3c64-b23a-1a1eeeb1bdc9",
           "feedLine": "S5",
-          "attempts": 2
+          "attempts": 3
         },
         "transitous": {
           "status": "unresolved",
@@ -3113,7 +3113,7 @@
       "status": "no-data",
       "methodVersion": 7,
       "source": "bahn.expert",
-      "checkedAt": "2026-12-08",
+      "checkedAt": "2026-12-09",
       "segmentStops": 19,
       "segmentCancelledStops": 0,
       "segmentTrackedStops": 0,
@@ -3123,13 +3123,13 @@
       "trackedOutsideSegment": 5,
       "trackedAdjacentStops": 0,
       "journeyId": "20261207-8a36169d-2226-3603-844f-b2bafb72b6fb",
-      "attempts": 2,
+      "attempts": 3,
       "checks": {
         "bahn.expert": {
           "status": "no-data",
           "methodVersion": 7,
           "source": "bahn.expert",
-          "checkedAt": "2026-12-08",
+          "checkedAt": "2026-12-09",
           "segmentStops": 19,
           "segmentCancelledStops": 0,
           "segmentTrackedStops": 0,
@@ -3139,7 +3139,7 @@
           "trackedOutsideSegment": 5,
           "trackedAdjacentStops": 0,
           "journeyId": "20261207-8a36169d-2226-3603-844f-b2bafb72b6fb",
-          "attempts": 2
+          "attempts": 3
         },
         "transitous": {
           "status": "unresolved",
