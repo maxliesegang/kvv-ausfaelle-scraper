@@ -41512,7 +41512,7 @@
       "status": "unresolved",
       "methodVersion": 7,
       "source": "bahn.expert",
-      "checkedAt": "2026-12-09",
+      "checkedAt": "2026-12-10",
       "segmentStops": 0,
       "segmentCancelledStops": 0,
       "segmentTrackedStops": 0,
@@ -41523,7 +41523,7 @@
       "trackedAdjacentStops": 0,
       "journeyId": "20261207-3654536d-53c8-3023-b605-8e94ea123355",
       "unresolvedReason": "journey-mismatch",
-      "attempts": 1
+      "attempts": 2
     }
   },
   {
