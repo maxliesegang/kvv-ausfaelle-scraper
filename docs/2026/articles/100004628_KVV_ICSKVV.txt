@@ -1,0 +1,27 @@
+Quelle: https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=100004628_KVV_ICSKVV
+Stand:  unbekannt
+Titel:  Linien: S41, SEV - Bad Friedrichshall - Mosbach (Baden): S41 - einzelne Züge entfallen Nachts (11.01.2027 bis 12.01.2027)
+Datum:  2026-12-11T06:05:00.000Z
+========================================================================
+
+Verkehrsmeldungen
+KVV
+Fahrplan
+Verkehrsmeldungen
+Vom 11.01.2027 bis 12.01.2027
+Linien: S41, SEV
+Bad Friedrichshall - Mosbach (Baden): S41 - einzelne Züge entfallen Nachts
+(AVG)
+Bad Friedrichshall - Mosbach (Baden): S41 - einzelne Züge entfallen Nachts
+Linie(n): S41
+Zeitraum: Nächte 11/12.01.2027 (jeweils 22:00 Uhr bis 05:00 Uhr)
+Entfall Stadtbahn: Bad Friedrichshall <-> Mosbach (Baden)
+•    Heilbronn Hbf./Willy-Brandt-Platz (21:18 Uhr) - Bad Friedrichshall (21:48 Uhr) - Mosbach (Baden). (22:16 Uhr)
+•    Mosbach Neckarelz (22:34 Uhr)  - Mosbach (Baden). (22:38 Uhr)
+•    Heilbronn Hbf./Willy-Brandt-Platz (22:18 Uhr) - Bad Friedrichshall (22:48 Uhr) - Mosbach (Baden). (23:16 Uhr)
+•    Mosbach (Baden) (22:20 Uhr)  - Mosbach (Neckarelz). (22:24 Uhr)
+•    Mosbach (Baden). (22:42 Uhr)- Bad Friedrichshall (23.07 Uhr) - Heilbronn Hbf./Willy-Brandt-Platz (23:37 Uhr)
+Ersatzverkehr: Bad Friedrichshall «  Mosbach (Baden)
+Grund: DB InfraGO - Bauarbeiten
+Hinweis: Der Fahrplan für den Ersatzverkehr ist derzeit noch nicht verfügbar. Die Veröffentlichung erfolgt kurzfristig.
+Zurück zur Übersicht

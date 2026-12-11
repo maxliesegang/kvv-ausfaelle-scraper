@@ -1,0 +1,21 @@
+Quelle: https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=100004627_KVV_ICSKVV
+Stand:  unbekannt
+Titel:  Linien: S4, SEV - Schwaigern (Württ) - Heilbronn Hbf./Willy-Brandt-Platz: S4 - Einschränkungen in einer Nacht (11.01.2027 bis 12.01.2027)
+Datum:  2026-12-11T05:53:00.000Z
+========================================================================
+
+Verkehrsmeldungen
+KVV
+Fahrplan
+Verkehrsmeldungen
+Vom 11.01.2027 bis 12.01.2027
+Linien: S4, SEV
+Schwaigern (Württ) - Heilbronn Hbf./Willy-Brandt-Platz: S4 - Einschränkungen in einer Nacht
+(AVG)
+Schwaigern (Württ) - Heilbronn Hbf./Willy-Brandt-Platz: S4 - Einschränkungen in einer Nacht
+Linie(n): S4
+Zeitraum: Nacht 11.01./12.01.2027 (21:50 Uhr bis 04:50 Uhr)
+Entfall Stadtbahn: Schwaigern (Württ) <-> Heilbronn Hbf./Willy-Brandt-Platz
+Ersatzverkehr: Schwaigern Bf. <-> Heilbronn Hbf./ZOB
+Grund: DB InfraGO: Die Verbindung Kraichgaubahn <-> Innenstadtstrecke Heilbronn gesperrt
+Zurück zur Übersicht
