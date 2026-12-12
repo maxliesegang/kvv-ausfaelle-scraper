@@ -1,6 +1,6 @@
 Quelle: https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=100004626_KVV_ICSKVV
 Stand:  unbekannt
-Titel:  Linien 712, 715, 716, 716s, 717, 718, 721 - Pforzheim: Haltestelle Fritz- Erler- Schule Süd verlegt (13.12.2026 bis 28.02.2027)
+Titel:  Linie 712, 715, 716, 716s, 717, 718, 721 - Pforzheim: Haltestelle Fritz-Erler-Schule Süd verlegt (13.12.2026 bis 28.02.2027)
 Datum:  2026-12-10T14:19:00.000Z
 ========================================================================
 
@@ -9,11 +9,10 @@ KVV
 Fahrplan
 Verkehrsmeldungen
 Vom 13.12.2026 bis 28.02.2027
-Linien 712, 715, 716, 716s, 717, 718, 721
-Pforzheim: Haltestelle Fritz- Erler- Schule Süd verlegt
-Aufgrund von Bauarbeiten muss die Haltestelle "Pforzheim Fritz- Erler- Straße Süd" 
+Linie 712, 715, 716, 716s, 717, 718, 721
+Pforzheim: Haltestelle Fritz-Erler-Schule Süd verlegt
+(henn) Aufgrund von Bauarbeiten in der Habermehlstraße in Pforzheim muss die Haltestelle "Pforzheim Fritz-Erler-Straße Süd" 
 von Sonntag, den 13. Dezember 2026 
 bis vsl. Ende Februar 2027
-verlegt werden. 
-Alternativ kann die Haltestelle "Pforzheim Fritz- Erler- Schule Nord" genutzt werden. 
+für die Linien 712, 715, 716, 716s, 717, 718 und 721 an die Haltestelle "Pforzheim Fritz-Erler-Schule Nord" verlegt werden. 
 Zurück zur Übersicht
