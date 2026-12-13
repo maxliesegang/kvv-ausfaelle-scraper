@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "years": ["2025", "2026"],
+  "years": ["2025", "2026", "2027"],
   "causes": [
     {
       "id": "strike",
@@ -95,5 +95,5 @@
       "description": "No journey matching the trip could be identified in the source, so it was never in a position to answer."
     }
   ],
-  "generatedAt": "2026-12-12T23:38:01.392Z"
+  "generatedAt": "2026-12-13T11:23:47.949Z"
 }
