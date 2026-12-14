@@ -17,6 +17,8 @@ Betriebsbedingte Fahrtausfälle. Auf der Linie S4 kommt es wegen Engpässen beim
 Nach aktuellem Stand 14.12.2026 00:30:00 sind folgende Fahrten von einem (Teil-)Ausfall betroffen: 
 85551 Albtalbahnhof (06:35 Uhr) - Eppingen Bf. (07:52 Uhr)
 85512 Eppingen Bf. (08:07 Uhr) - Albtalbahnhof (09:22 Uhr)
+85515 Ka. Albtalbahnhof (11:35 Uhr) - Flehingen Bf (12:37 Uhr) 
+85524 Flehingen Bf (13:20) - Ka. Albtalbahnhof (14:22 Uhr)
 Ob deine Verbindung davon betroffen ist, kannst Du in unserem Abfahrtsmonitor nachschauen:
 www.kvv.de/abfahrtsmonitor oder in der KVV App.
 Zurück zur Übersicht

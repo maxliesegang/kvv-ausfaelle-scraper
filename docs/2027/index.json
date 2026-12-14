@@ -2,11 +2,16 @@
   "year": "2027",
   "files": ["S4.json", "S5.json", "S7.json", "index.json"],
   "verification": {
-    "source": "bahn.expert",
-    "sources": [],
-    "checkedTrips": 0,
-    "totalTrips": 14,
-    "statusCounts": {}
+    "source": "multiple",
+    "sources": ["bahn.expert", "transitous"],
+    "checkedTrips": 16,
+    "totalTrips": 16,
+    "statusCounts": {
+      "cancelled": 6,
+      "ran": 4,
+      "no-data": 5,
+      "unresolved": 1
+    }
   },
-  "generatedAt": "2026-12-14T03:06:01.891Z"
+  "generatedAt": "2026-12-14T20:20:39.953Z"
 }
