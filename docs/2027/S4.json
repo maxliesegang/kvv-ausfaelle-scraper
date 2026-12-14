@@ -1,0 +1,30 @@
+[
+  {
+    "line": "S4",
+    "date": "2026-12-14",
+    "stand": "2026-12-13T23:30:00.000Z",
+    "trainNumber": "85551",
+    "fromStop": "Albtalbahnhof",
+    "fromTime": "06:35",
+    "toStop": "Eppingen Bf.",
+    "toTime": "07:52",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_282822",
+    "capturedAt": "2026-12-14T03:06:00.912Z",
+    "cause": "personnel",
+    "causeKeyword": "fahrpersonal"
+  },
+  {
+    "line": "S4",
+    "date": "2026-12-14",
+    "stand": "2026-12-13T23:30:00.000Z",
+    "trainNumber": "85512",
+    "fromStop": "Eppingen Bf.",
+    "fromTime": "08:07",
+    "toStop": "Albtalbahnhof",
+    "toTime": "09:22",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_282822",
+    "capturedAt": "2026-12-14T03:06:00.912Z",
+    "cause": "personnel",
+    "causeKeyword": "fahrpersonal"
+  }
+]

@@ -1,12 +1,12 @@
 {
   "year": "2027",
-  "files": [],
+  "files": ["S4.json", "S5.json", "S7.json", "index.json"],
   "verification": {
     "source": "bahn.expert",
     "sources": [],
     "checkedTrips": 0,
-    "totalTrips": 0,
+    "totalTrips": 14,
     "statusCounts": {}
   },
-  "generatedAt": "2026-12-13T11:23:47.949Z"
+  "generatedAt": "2026-12-14T03:06:01.891Z"
 }
