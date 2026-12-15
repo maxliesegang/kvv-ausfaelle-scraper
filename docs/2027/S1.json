@@ -1,0 +1,72 @@
+[
+  {
+    "line": "S1",
+    "date": "2026-12-14",
+    "stand": "2026-12-14T00:35:00.000Z",
+    "trainNumber": "10011",
+    "fromStop": "Ettlingen Albgaubad",
+    "fromTime": "05:54",
+    "toStop": "Hochstetten",
+    "toTime": "07:06",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_282838",
+    "capturedAt": "2026-12-15T14:50:07.706Z",
+    "cause": "operational",
+    "causeKeyword": "betriebsbedingt"
+  },
+  {
+    "line": "S1",
+    "date": "2026-12-14",
+    "stand": "2026-12-14T00:35:00.000Z",
+    "trainNumber": "10013",
+    "fromStop": "Ettlingen Albgaubad",
+    "fromTime": "06:04",
+    "toStop": "Neureut Kirchfeld",
+    "toTime": "06:51",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_282838",
+    "capturedAt": "2026-12-15T14:50:07.706Z",
+    "cause": "operational",
+    "causeKeyword": "betriebsbedingt"
+  },
+  {
+    "line": "S1",
+    "date": "2026-12-14",
+    "stand": "2026-12-14T00:35:00.000Z",
+    "trainNumber": "10014",
+    "fromStop": "Neureut Kirchfeld",
+    "fromTime": "07:10",
+    "toStop": "Ettlingen Allbgaubad",
+    "toTime": "07:57",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_282838",
+    "capturedAt": "2026-12-15T14:50:07.706Z",
+    "cause": "operational",
+    "causeKeyword": "betriebsbedingt"
+  },
+  {
+    "line": "S1",
+    "date": "2026-12-14",
+    "stand": "2026-12-14T00:35:00.000Z",
+    "trainNumber": "10027",
+    "fromStop": "Ettlingen Albgaubad",
+    "fromTime": "08:04",
+    "toStop": "Neureut Kirchfeld",
+    "toTime": "08:51",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_282838",
+    "capturedAt": "2026-12-15T14:50:07.706Z",
+    "cause": "operational",
+    "causeKeyword": "betriebsbedingt"
+  },
+  {
+    "line": "S1",
+    "date": "2026-12-14",
+    "stand": "2026-12-14T00:35:00.000Z",
+    "trainNumber": "30028",
+    "fromStop": "Neureut Kirchfeld",
+    "fromTime": "11:45",
+    "toStop": "Ettlingen Stadt",
+    "toTime": "12:28",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_282838",
+    "capturedAt": "2026-12-15T14:50:07.706Z",
+    "cause": "operational",
+    "causeKeyword": "betriebsbedingt"
+  }
+]
