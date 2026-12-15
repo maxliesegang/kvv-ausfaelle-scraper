@@ -755,6 +755,7 @@ describe('Parser - Detail Page Parsing', () => {
         '<p>Wegen Bauarbeiten entfällt eine Fahrt.</p>',
         '<p>Betroffene Fahrten:</p>',
         '<p>85879 Heilbronn Hbf 10:00 Uhr nach Sinsheim Hbf 11:00 Uhr</p>',
+        '<p>23.07.2026, 09:00 Uhr</p>',
         '</body></html>',
       ].join('\n');
 

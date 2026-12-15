@@ -10,6 +10,7 @@ import {
 } from './parser/index.js';
 import { findUnparsedTripLikeRows, leadingTrainNumber } from './parser/trip-parsing.js';
 import { toArticleText } from './parser/article-corrections.js';
+import { extractTripDateAnchor } from './parser/trip-dates.js';
 import { classifyCause, statesCause } from './cause.js';
 import { isKnownTrainNumber } from './train-lines.js';
 import { analyzeDetailPage, analyzeRssItem } from './relevance.js';
@@ -79,9 +80,11 @@ export function findMissedKnownTripsError(
   // Same text the parser saw, so a corrected row is not re-reported as a parser gap.
   const text = toArticleText(html, url);
   const parsedNumbers = new Set(trips.map((trip) => trip.trainNumber));
+  // Check numbers against the Fahrplan year the article's trips run in, not today's.
+  const articleDate = extractTripDateAnchor(text).date;
   const missed = findUnparsedTripLikeRows(text, parsedNumbers).filter((row) => {
     const number = leadingTrainNumber(row);
-    return number !== undefined && isKnownTrainNumber(number);
+    return number !== undefined && isKnownTrainNumber(number, articleDate);
   });
   if (missed.length === 0) {
     return undefined;

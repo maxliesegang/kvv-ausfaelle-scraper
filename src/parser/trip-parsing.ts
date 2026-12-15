@@ -121,7 +121,7 @@ export function resolveLinesForTrip(
       throw new MultiLineMappingError(
         `Multi-line article detected (${metadata.lineMentionCount} lines: ${metadata.mentionedLines.join(', ')}) ` +
           `but train ${trip.trainNumber} maps to none of them. Add it to a line definition for the ` +
-          `current Fahrplan year, or add an article-scoped entry (detailID ${detailId ?? '?'}) ` +
+          `trip's Fahrplan year, or add an article-scoped entry (detailID ${detailId ?? '?'}) ` +
           `to src/train-line-definitions/overrides.ts.`,
         trip.trainNumber,
       );

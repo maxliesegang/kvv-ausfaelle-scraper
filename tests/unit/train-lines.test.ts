@@ -18,78 +18,96 @@ import {
   type TripSignature,
 } from '../../src/train-line-definitions/ambiguous-trips.js';
 import type { TrainLineDefinition } from '../../src/train-line-definitions/types.js';
-import { getCurrentFahrplanYear } from '../../src/fahrplan.js';
+
+// Lookups select definitions by the trip's Fahrplan year, so pin a 2026 date: these numbers and
+// overrides are 2026 data and must keep resolving after later timetable changes.
+const FAHRPLAN_2026_DATE = '2026-07-04';
 
 describe('Train Lines - Loaded definitions', () => {
   it('maps a known train number to its line when that line is mentioned', () => {
-    assert.deepStrictEqual(lookupLinesForTrip({ trainNumber: '10001' }, ['S1']), ['S1']);
+    assert.deepStrictEqual(
+      lookupLinesForTrip({ trainNumber: '10001', date: FAHRPLAN_2026_DATE }, ['S1']),
+      ['S1'],
+    );
   });
 
   it('returns empty when the train number is unknown', () => {
-    assert.deepStrictEqual(lookupLinesForTrip({ trainNumber: '99999' }, ['S1']), []);
+    assert.deepStrictEqual(
+      lookupLinesForTrip({ trainNumber: '99999', date: FAHRPLAN_2026_DATE }, ['S1']),
+      [],
+    );
   });
 
   it('returns empty when the line the number runs on is not mentioned', () => {
-    assert.deepStrictEqual(lookupLinesForTrip({ trainNumber: '10001' }, ['S9']), []);
+    assert.deepStrictEqual(
+      lookupLinesForTrip({ trainNumber: '10001', date: FAHRPLAN_2026_DATE }, ['S9']),
+      [],
+    );
   });
 });
 
 describe('Train Lines - Article-scoped overrides (real data)', () => {
   // Article Nettro_CMS_271521 (2026 S5/S51 notice) forces 85758/85855/85096 onto S5, which
-  // GTFS does NOT list them on for that year. Guarded so it self-skips once 2026 is stale.
-  const is2026ScheduleActive = getCurrentFahrplanYear() === 2026;
+  // GTFS does NOT list them on for that year.
   const detailId = 'Nettro_CMS_271521';
   const mentionedLines = ['S5', 'S51'];
 
-  it(
-    'forces the number onto S5 for the exact article that needs it',
-    { skip: !is2026ScheduleActive },
-    () => {
-      assert.deepStrictEqual(
-        lookupLinesForTrip({ trainNumber: '85758' }, mentionedLines, detailId),
-        ['S5'],
-      );
-    },
-  );
-
-  it('does not apply the override without the detailID', { skip: !is2026ScheduleActive }, () => {
-    // 85758 is only on S41 in GTFS, which the article does not mention → unresolved.
-    assert.deepStrictEqual(lookupLinesForTrip({ trainNumber: '85758' }, mentionedLines), []);
+  it('forces the number onto S5 for the exact article that needs it', () => {
+    assert.deepStrictEqual(
+      lookupLinesForTrip(
+        { trainNumber: '85758', date: FAHRPLAN_2026_DATE },
+        mentionedLines,
+        detailId,
+      ),
+      ['S5'],
+    );
   });
 
-  it('does not apply the override for a different article', { skip: !is2026ScheduleActive }, () => {
+  it('does not apply the override without the detailID', () => {
+    // 85758 is only on S41 in GTFS, which the article does not mention → unresolved.
     assert.deepStrictEqual(
-      lookupLinesForTrip({ trainNumber: '85758' }, mentionedLines, 'Nettro_CMS_000000'),
+      lookupLinesForTrip({ trainNumber: '85758', date: FAHRPLAN_2026_DATE }, mentionedLines),
       [],
     );
   });
 
-  it(
-    'maps the two DB-Regio conflicts in article 272859 to S6',
-    { skip: !is2026ScheduleActive },
-    () => {
-      const multiLineArticleLines = ['S5', 'S51', 'S6'];
-      for (const trainNumber of ['74351', '74352']) {
-        assert.deepStrictEqual(
-          lookupLinesForTrip({ trainNumber }, multiLineArticleLines, 'Nettro_CMS_272859'),
-          ['S6'],
-        );
-      }
-    },
-  );
+  it('does not apply the override for a different article', () => {
+    assert.deepStrictEqual(
+      lookupLinesForTrip(
+        { trainNumber: '85758', date: FAHRPLAN_2026_DATE },
+        mentionedLines,
+        'Nettro_CMS_000000',
+      ),
+      [],
+    );
+  });
 
-  it(
-    'maps the S12 reinforcements in article 274705 to the mentioned S11 corridor',
-    { skip: !is2026ScheduleActive },
-    () => {
-      for (const trainNumber of ['40017', '40016']) {
-        assert.deepStrictEqual(
-          lookupLinesForTrip({ trainNumber }, ['S1', 'S11'], 'Nettro_CMS_274705'),
-          ['S11'],
-        );
-      }
-    },
-  );
+  it('maps the two DB-Regio conflicts in article 272859 to S6', () => {
+    const multiLineArticleLines = ['S5', 'S51', 'S6'];
+    for (const trainNumber of ['74351', '74352']) {
+      assert.deepStrictEqual(
+        lookupLinesForTrip(
+          { trainNumber, date: FAHRPLAN_2026_DATE },
+          multiLineArticleLines,
+          'Nettro_CMS_272859',
+        ),
+        ['S6'],
+      );
+    }
+  });
+
+  it('maps the S12 reinforcements in article 274705 to the mentioned S11 corridor', () => {
+    for (const trainNumber of ['40017', '40016']) {
+      assert.deepStrictEqual(
+        lookupLinesForTrip(
+          { trainNumber, date: FAHRPLAN_2026_DATE },
+          ['S1', 'S11'],
+          'Nettro_CMS_274705',
+        ),
+        ['S11'],
+      );
+    }
+  });
 });
 
 describe('Train Lines - Multi-line resolution', () => {

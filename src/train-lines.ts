@@ -1,12 +1,12 @@
 import type { TrainLineDefinition } from './train-line-definitions/types.js';
-import { TRAIN_LINE_DEFINITIONS } from './train-line-definitions/index.js';
+import { loadTrainLineDefinitions } from './train-line-definitions/index.js';
 import { TRAIN_LINE_OVERRIDES } from './train-line-definitions/overrides.js';
 import {
   loadAmbiguousTrips,
   resolveAmbiguousTrip,
   type TripSignature,
 } from './train-line-definitions/ambiguous-trips.js';
-import { getCurrentFahrplanYear } from './fahrplan.js';
+import { getCurrentFahrplanYear, getFahrplanYear } from './fahrplan.js';
 import {
   normalizeLineUppercase,
   normalizeLines,
@@ -55,11 +55,42 @@ export function buildTrainLineIndex(definitions: readonly TrainLineDefinition[])
   return { linesByTrainNumber };
 }
 
-const TRAIN_LINE_INDEX = buildTrainLineIndex(TRAIN_LINE_DEFINITIONS);
-const AMBIGUOUS_TRIPS: AmbiguousTripIndex = loadAmbiguousTrips();
-/** Per-article overrides for the current Fahrplan year: detailID → train number → line. */
-const OVERRIDES: Readonly<Record<string, Readonly<Record<string, string>>>> =
-  TRAIN_LINE_OVERRIDES[getCurrentFahrplanYear() ?? -1] ?? {};
+/** Everything the lookup needs for one Fahrplan year, loaded from disk on first use. */
+interface FahrplanYearTrainLineData {
+  readonly index: TrainLineIndex;
+  readonly ambiguousTrips: AmbiguousTripIndex;
+  /** Per-article overrides: detailID → train number → line. */
+  readonly overridesByDetailId: Readonly<Record<string, Readonly<Record<string, string>>>>;
+}
+
+const trainLineDataByFahrplanYear = new Map<number, FahrplanYearTrainLineData>();
+
+/**
+ * Returns the train-line data for the Fahrplan year a trip runs in. Train numbers are reassigned
+ * at every timetable change, so a trip dated in one Fahrplan year must never be resolved against
+ * another year's numbers — this is what keeps archived articles parsing the same after the
+ * December change. Only an undated lookup falls back to the current Fahrplan year.
+ */
+function getTrainLineDataForDate(date: string | undefined): FahrplanYearTrainLineData {
+  const fahrplanYear = (date ? getFahrplanYear(date) : undefined) ?? getCurrentFahrplanYear();
+  if (fahrplanYear === undefined) {
+    throw new Error(
+      `Cannot determine the Fahrplan year for ${date ?? 'today'}. ` +
+        'Add the period to FAHRPLAN_YEARS in src/fahrplan.ts.',
+    );
+  }
+
+  let data = trainLineDataByFahrplanYear.get(fahrplanYear);
+  if (!data) {
+    data = {
+      index: buildTrainLineIndex(loadTrainLineDefinitions(fahrplanYear)),
+      ambiguousTrips: loadAmbiguousTrips(fahrplanYear),
+      overridesByDetailId: TRAIN_LINE_OVERRIDES[fahrplanYear] ?? {},
+    };
+    trainLineDataByFahrplanYear.set(fahrplanYear, data);
+  }
+  return data;
+}
 
 /**
  * Resolves a curated override for a number, or `undefined` if there is none. An override
@@ -177,7 +208,8 @@ export function resolveLinesWithoutMentions(
 }
 
 /**
- * Whether a train number appears in any line definition for the current Fahrplan year.
+ * Whether a train number appears in any line definition for the Fahrplan year of `date`
+ * (ISO `YYYY-MM-DD`; the current Fahrplan year when omitted).
  *
  * This is the high-precision "official data" signal used to harden error visibility: a
  * trip-like line the parser could not structure but whose leading number KVV's own GTFS
@@ -186,15 +218,15 @@ export function resolveLinesWithoutMentions(
  * for some runs (e.g. tram-train lines) — so callers must only use a positive result to
  * escalate, never a negative one to dismiss.
  */
-export function isKnownTrainNumber(trainNumber: string): boolean {
+export function isKnownTrainNumber(trainNumber: string, date?: string): boolean {
   const normalized = normalizeTrainNumber(trainNumber);
-  return normalized ? normalized in TRAIN_LINE_INDEX.linesByTrainNumber : false;
+  return normalized ? normalized in getTrainLineDataForDate(date).index.linesByTrainNumber : false;
 }
 
 /**
  * Returns the line(s) a trip should be reported under, using the definitions, timing
- * signatures and overrides loaded for the current Fahrplan year. Empty means it could not
- * be resolved (see {@link resolveLines}).
+ * signatures and overrides of the Fahrplan year the trip's date falls in (the current one for
+ * an undated trip). Empty means it could not be resolved (see {@link resolveLines}).
  */
 export function lookupLinesForTrip(
   trip: TripDescriptor,
@@ -203,15 +235,17 @@ export function lookupLinesForTrip(
 ): string[] {
   // Overrides are scoped to a single article, so select this article's map (if any) before
   // resolving; a number with no entry for this article resolves purely from GTFS.
-  const overrides = (detailId && OVERRIDES[detailId]) || {};
-  return resolveLines(TRAIN_LINE_INDEX, AMBIGUOUS_TRIPS, trip, mentionedLines, overrides);
+  const { index, ambiguousTrips, overridesByDetailId } = getTrainLineDataForDate(trip.date);
+  const overrides = (detailId && overridesByDetailId[detailId]) || {};
+  return resolveLines(index, ambiguousTrips, trip, mentionedLines, overrides);
 }
 
 /**
  * Returns the line(s) for a trip whose article names no line, using the definitions and timing
- * signatures loaded for the current Fahrplan year. Empty means GTFS does not know the number
+ * signatures of the trip's Fahrplan year. Empty means GTFS does not know the number
  * (see {@link resolveLinesWithoutMentions}).
  */
 export function lookupLinesForUnmentionedTrip(trip: TripDescriptor): string[] {
-  return resolveLinesWithoutMentions(TRAIN_LINE_INDEX, AMBIGUOUS_TRIPS, trip);
+  const { index, ambiguousTrips } = getTrainLineDataForDate(trip.date);
+  return resolveLinesWithoutMentions(index, ambiguousTrips, trip);
 }
