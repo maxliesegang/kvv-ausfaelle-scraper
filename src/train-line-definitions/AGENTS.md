@@ -62,7 +62,12 @@ the same number is correct in GTFS. The detailID is derived from the source URL 
 - Train numbers may change between Fahrplan years, so avoid cross-year assumptions.
 - Re-seed a year with `npm run seed-train-lines -- <gtfs.zip> --year=<n>`; it overwrites
   that year's per-line lists **and** the `ambiguous-trips.json` sidecar with pure GTFS data
-  (overrides are applied at lookup time, not baked into the files).
+  (overrides are applied at lookup time, not baked into the files). Only trips running on a
+  date inside `--year` are seeded: feeds straddle the December change, and numbers are
+  reassigned there. Clear the year's folder first — the seed never deletes a line's file, so
+  a line that lost all its numbers would otherwise keep its stale list.
+- Lookups pick the Fahrplan year from the trip's date, so each year's files must describe that
+  year's timetable only.
 
 ## Fahrplan Year Maintenance
 

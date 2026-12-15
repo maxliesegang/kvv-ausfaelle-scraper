@@ -27,7 +27,8 @@
  *   npm run seed-train-lines -- <gtfs.zip> [--year=2026] [--agency=<regex>] [--dry-run]
  *
  *   <gtfs.zip>     Path to the feed. Defaults to gtfs-data/latest.zip (git-ignored).
- *   --year=N       Fahrplan year to write (default: current).
+ *   --year=N       Fahrplan year to write (default: current). Only trips running on a date
+ *                  inside that year are seeded; feeds straddle the December timetable change.
  *   --agency=RE    Case-insensitive regex matched against agency_name to pick the
  *                  operator(s) (default: karlsruhe|kvv|albtal|avg). Falls back to the
  *                  S-line pattern alone if no agency matches.
@@ -114,9 +115,12 @@ export function parseCsv(content: string): Record<string, string>[] {
 export interface SeedOptions {
   readonly agencyPattern?: RegExp;
   /**
-   * Fahrplan year the sidecar is being seeded for. When set, the build warns if the feed's
-   * service dates do not reach back to the Fahrplan period start — without that coverage,
-   * early-period articles (mid-December onward) cannot be date-disambiguated.
+   * Fahrplan year being seeded. When set, only service dates inside that year count: a trip
+   * that runs only outside it is left out of the line lists and the sidecar. GTFS feeds
+   * straddle the December timetable change, and train numbers are reassigned there, so an
+   * unfiltered seed would mix the previous timetable's numbers into the new year. The sidecar
+   * build also warns if the feed's service dates do not reach back to the Fahrplan period
+   * start — without that coverage, early-period articles cannot be date-disambiguated.
    */
   readonly fahrplanYear?: number;
 }
@@ -183,12 +187,80 @@ function collectTrainNumbersByLine(
   return { numbersByLine, tripsWithoutShortName };
 }
 
+/** A Fahrplan year's first and last day in GTFS `YYYYMMDD` form. */
+function getFahrplanYearGtfsDateRange(fahrplanYear: number): { start: string; end: string } {
+  const definition = getFahrplanYearDefinition(fahrplanYear);
+  if (!definition) {
+    throw new Error(
+      `Fahrplan year ${fahrplanYear} is not defined. Add it to FAHRPLAN_YEARS in src/fahrplan.ts.`,
+    );
+  }
+  return {
+    start: definition.startDate.replace(/-/g, ''),
+    end: definition.endDate.replace(/-/g, ''),
+  };
+}
+
+/** Service dates restricted to one Fahrplan year; services left without a date keep an empty set. */
+function restrictServiceDatesToFahrplanYear(
+  datesByServiceId: ReadonlyMap<string, ReadonlySet<string>>,
+  fahrplanYear: number,
+): Map<string, Set<string>> {
+  const { start, end } = getFahrplanYearGtfsDateRange(fahrplanYear);
+  const restricted = new Map<string, Set<string>>();
+  for (const [serviceId, dates] of datesByServiceId) {
+    restricted.set(serviceId, new Set([...dates].filter((date) => date >= start && date <= end)));
+  }
+  return restricted;
+}
+
+/** Whether a service-date map holds no date at all (a calendar.txt-only feed). */
+function hasNoServiceDates(datesByServiceId: ReadonlyMap<string, ReadonlySet<string>>): boolean {
+  return [...datesByServiceId.values()].every((dates) => dates.size === 0);
+}
+
 /**
- * Builds line definitions from the three relevant GTFS tables (as raw CSV text).
+ * Keeps the trips that run on at least one date of the Fahrplan year being seeded. Without a
+ * Fahrplan year, or with a feed that enumerates no service dates (nothing to filter by), every
+ * trip is kept; the second case is reported as a warning.
+ */
+function selectTripsInFahrplanYear(
+  trips: readonly Record<string, string>[],
+  calendarDatesTxt: string | undefined,
+  fahrplanYear: number | undefined,
+  warnings: string[],
+): readonly Record<string, string>[] {
+  if (fahrplanYear === undefined || calendarDatesTxt === undefined) return trips;
+
+  const datesByServiceId = collectServiceDates(calendarDatesTxt);
+  if (hasNoServiceDates(datesByServiceId)) {
+    warnings.push(
+      `calendar_dates.txt produced no service dates, so trips could not be restricted to ` +
+        `Fahrplan ${fahrplanYear}; the lists may include other timetable years.`,
+    );
+    return trips;
+  }
+
+  const datesInYear = restrictServiceDatesToFahrplanYear(datesByServiceId, fahrplanYear);
+  const tripsInYear = trips.filter(
+    (trip) => (datesInYear.get(col(trip, 'service_id'))?.size ?? 0) > 0,
+  );
+  const tripsOutsideYear = trips.length - tripsInYear.length;
+  if (tripsOutsideYear > 0) {
+    warnings.push(
+      `${tripsOutsideYear} trip(s) run only outside Fahrplan ${fahrplanYear} and were left out of the lists.`,
+    );
+  }
+  return tripsInYear;
+}
+
+/**
+ * Builds line definitions from the relevant GTFS tables (as raw CSV text). With
+ * `options.fahrplanYear` and `calendarDatesTxt`, only trips running in that Fahrplan year count.
  * Pure and offline so it can be unit-tested without a real feed.
  */
 export function buildLineDefinitions(
-  input: { routesTxt: string; tripsTxt: string; agencyTxt?: string },
+  input: { routesTxt: string; tripsTxt: string; agencyTxt?: string; calendarDatesTxt?: string },
   options: SeedOptions = {},
 ): SeedResult {
   const agencyPattern = options.agencyPattern ?? DEFAULT_AGENCY_PATTERN;
@@ -211,8 +283,10 @@ export function buildLineDefinitions(
   // 3. Group train numbers per line. A feed with no trip_short_name column at all cannot
   //    supply Zugnummern (gtfs.de's and DELFI's GTFS exports are like this) — flag it up
   //    front so the failure is obvious instead of a silent "0 lines".
-  const trips = parseCsv(input.tripsTxt);
-  const hasShortNameColumn = trips.length > 0 && 'trip_short_name' in trips[0]!;
+  const allTrips = parseCsv(input.tripsTxt);
+  const hasShortNameColumn = allTrips.length > 0 && 'trip_short_name' in allTrips[0]!;
+  // Only trips on the matched lines matter, so the out-of-year count reports those alone.
+  const tripsOnMatchedLines = allTrips.filter((trip) => routeIdToLine.has(col(trip, 'route_id')));
   if (!hasShortNameColumn) {
     warnings.push(
       'trips.txt has no trip_short_name column — this feed carries no train numbers ' +
@@ -220,6 +294,12 @@ export function buildLineDefinitions(
         'Liniennetz" GTFS, which includes trip_short_name.',
     );
   }
+  const trips = selectTripsInFahrplanYear(
+    tripsOnMatchedLines,
+    input.calendarDatesTxt,
+    options.fahrplanYear,
+    warnings,
+  );
   const { numbersByLine, tripsWithoutShortName } = collectTrainNumbersByLine(trips, routeIdToLine);
   if (hasShortNameColumn && tripsWithoutShortName > 0) {
     warnings.push(
@@ -422,11 +502,21 @@ export function buildAmbiguousTrips(
     options.agencyPattern ?? DEFAULT_AGENCY_PATTERN,
   );
   const routeIdToLine = mapRoutesToLines(input.routesTxt, agencyIds);
-  const trips = parseCsv(input.tripsTxt);
+  // Keep the filter's warnings out of this result: buildLineDefinitions reports them already.
+  const trips = selectTripsInFahrplanYear(
+    parseCsv(input.tripsTxt),
+    input.calendarDatesTxt,
+    options.fahrplanYear,
+    [],
+  );
   const shared = findSharedTrainNumbers(routeIdToLine, trips);
 
-  const datesByServiceId = collectServiceDates(input.calendarDatesTxt);
-  if (shared.size > 0 && [...datesByServiceId.values()].every((dates) => dates.size === 0)) {
+  const allServiceDates = collectServiceDates(input.calendarDatesTxt);
+  const datesByServiceId =
+    options.fahrplanYear === undefined
+      ? allServiceDates
+      : restrictServiceDatesToFahrplanYear(allServiceDates, options.fahrplanYear);
+  if (shared.size > 0 && hasNoServiceDates(allServiceDates)) {
     warnings.push(
       'calendar_dates.txt produced no service dates — this feed likely expresses regular ' +
         'service via calendar.txt (weekday flags), which the seeder does not read. The ' +
@@ -481,7 +571,7 @@ export function buildAmbiguousTrips(
   // Warn if the feed's coverage starts after the Fahrplan period begins: dates before the
   // earliest signature cannot be date-disambiguated and fall back to all candidate lines.
   const periodStart = options.fahrplanYear
-    ? getFahrplanYearDefinition(options.fahrplanYear)?.startDate.replace(/-/g, '')
+    ? getFahrplanYearGtfsDateRange(options.fahrplanYear).start
     : undefined;
   if (periodStart) {
     const earliest = Object.values(result)
@@ -610,6 +700,7 @@ async function main(): Promise<void> {
 
   const { definitions, warnings, matchedAgencies } = buildLineDefinitions(gtfs, {
     agencyPattern: args.agencyPattern,
+    fahrplanYear: args.year,
   });
 
   if (matchedAgencies.length > 0) {

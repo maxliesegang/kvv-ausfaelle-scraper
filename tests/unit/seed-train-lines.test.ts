@@ -115,6 +115,61 @@ describe('collectTripEndpoints', () => {
   });
 });
 
+describe('Fahrplan-year filtering', () => {
+  // Fahrplan 2027 starts 2026-12-13. 85001 runs only under the old timetable; 85002 only under
+  // the new one; 85003 on both sides of the change, as S1 before it and as S11 after it.
+  const routesTxt = ['route_id,route_short_name', 'r1,S1', 'r11,S11'].join('\n');
+  const tripsTxt = [
+    'route_id,trip_short_name,trip_id,service_id',
+    'r1,85001,t_old,svc_old',
+    'r1,85002,t_new,svc_new',
+    'r1,85003,t_shared_old,svc_old',
+    'r11,85003,t_shared_new,svc_both',
+  ].join('\n');
+  const calendarDatesTxt = [
+    'service_id,date,exception_type',
+    'svc_old,20261211,1',
+    'svc_old,20261212,1',
+    'svc_new,20261213,1',
+    'svc_both,20261212,1',
+    'svc_both,20261214,1',
+  ].join('\n');
+
+  it('seeds only train numbers that run inside the Fahrplan year', () => {
+    const { definitions, warnings } = buildLineDefinitions(
+      { routesTxt, tripsTxt, calendarDatesTxt },
+      { fahrplanYear: 2027 },
+    );
+    assert.deepStrictEqual(definitions.find((d) => d.line === 'S1')?.trainNumbers, ['85002']);
+    assert.deepStrictEqual(definitions.find((d) => d.line === 'S11')?.trainNumbers, ['85003']);
+    assert.ok(warnings.some((w) => w.includes('2 trip(s) run only outside Fahrplan 2027')));
+  });
+
+  it('keeps every trip without a Fahrplan year', () => {
+    const { definitions } = buildLineDefinitions({ routesTxt, tripsTxt, calendarDatesTxt });
+    assert.deepStrictEqual(definitions.find((d) => d.line === 'S1')?.trainNumbers, [
+      '85001',
+      '85002',
+      '85003',
+    ]);
+  });
+
+  it('keeps out-of-year runs and dates out of the ambiguous-trip sidecar', () => {
+    const endpoints = new Map([
+      ['t_shared_old', { dep: '07:00', arr: '08:00' }],
+      ['t_shared_new', { dep: '07:00', arr: '08:30' }],
+    ]);
+    const { trips, sharedNumberCount } = buildAmbiguousTrips(
+      { routesTxt, tripsTxt, calendarDatesTxt },
+      endpoints,
+      { fahrplanYear: 2027 },
+    );
+    // Inside 2027, 85003 runs only as S11, so it is no longer a shared number.
+    assert.strictEqual(sharedNumberCount, 0);
+    assert.deepStrictEqual(trips, {});
+  });
+});
+
 describe('buildAmbiguousTrips', () => {
   const routesTxt = ['route_id,route_short_name', 'r5,S5', 'r53,S53', 'r6,S6'].join('\n');
   // 800 runs S5 and S53 (shared); 900 runs only S5 (not shared → excluded).
