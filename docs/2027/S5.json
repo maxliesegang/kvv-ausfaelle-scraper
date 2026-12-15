@@ -46,7 +46,7 @@
       "status": "no-data",
       "methodVersion": 7,
       "source": "bahn.expert",
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "segmentStops": 31,
       "segmentCancelledStops": 0,
       "segmentTrackedStops": 0,
@@ -56,13 +56,13 @@
       "trackedOutsideSegment": 0,
       "trackedAdjacentStops": 0,
       "journeyId": "20261214-d4b25d21-5e19-33d6-b684-d9de1b089b6f",
-      "attempts": 1,
+      "attempts": 2,
       "checks": {
         "bahn.expert": {
           "status": "no-data",
           "methodVersion": 7,
           "source": "bahn.expert",
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-15",
           "segmentStops": 31,
           "segmentCancelledStops": 0,
           "segmentTrackedStops": 0,
@@ -72,7 +72,7 @@
           "trackedOutsideSegment": 0,
           "trackedAdjacentStops": 0,
           "journeyId": "20261214-d4b25d21-5e19-33d6-b684-d9de1b089b6f",
-          "attempts": 1
+          "attempts": 2
         },
         "transitous": {
           "status": "unresolved",
@@ -142,7 +142,7 @@
       "status": "no-data",
       "methodVersion": 7,
       "source": "bahn.expert",
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "segmentStops": 25,
       "segmentCancelledStops": 0,
       "segmentTrackedStops": 0,
@@ -152,13 +152,13 @@
       "trackedOutsideSegment": 0,
       "trackedAdjacentStops": 0,
       "journeyId": "20261214-d048cd1e-1447-3054-90f1-622f6f236505",
-      "attempts": 1,
+      "attempts": 2,
       "checks": {
         "bahn.expert": {
           "status": "no-data",
           "methodVersion": 7,
           "source": "bahn.expert",
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-15",
           "segmentStops": 25,
           "segmentCancelledStops": 0,
           "segmentTrackedStops": 0,
@@ -168,7 +168,7 @@
           "trackedOutsideSegment": 0,
           "trackedAdjacentStops": 0,
           "journeyId": "20261214-d048cd1e-1447-3054-90f1-622f6f236505",
-          "attempts": 1
+          "attempts": 2
         },
         "transitous": {
           "status": "unresolved",
@@ -208,7 +208,7 @@
       "status": "unresolved",
       "methodVersion": 7,
       "source": "bahn.expert",
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "segmentStops": 0,
       "segmentCancelledStops": 0,
       "segmentTrackedStops": 0,
@@ -219,13 +219,13 @@
       "trackedAdjacentStops": 0,
       "journeyId": "20261214-b0649df8-9670-309b-906c-e9b014b20251",
       "unresolvedReason": "journey-mismatch",
-      "attempts": 1,
+      "attempts": 2,
       "checks": {
         "bahn.expert": {
           "status": "unresolved",
           "methodVersion": 7,
           "source": "bahn.expert",
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-15",
           "segmentStops": 0,
           "segmentCancelledStops": 0,
           "segmentTrackedStops": 0,
@@ -236,7 +236,7 @@
           "trackedAdjacentStops": 0,
           "journeyId": "20261214-b0649df8-9670-309b-906c-e9b014b20251",
           "unresolvedReason": "journey-mismatch",
-          "attempts": 1
+          "attempts": 2
         },
         "transitous": {
           "status": "unresolved",
@@ -276,7 +276,7 @@
       "status": "no-data",
       "methodVersion": 7,
       "source": "bahn.expert",
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "segmentStops": 43,
       "segmentCancelledStops": 0,
       "segmentTrackedStops": 0,
@@ -286,13 +286,13 @@
       "trackedOutsideSegment": 0,
       "trackedAdjacentStops": 0,
       "journeyId": "20261214-e47a5b13-d3b5-3996-aca5-f39a76e20eb4",
-      "attempts": 1,
+      "attempts": 2,
       "checks": {
         "bahn.expert": {
           "status": "no-data",
           "methodVersion": 7,
           "source": "bahn.expert",
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-15",
           "segmentStops": 43,
           "segmentCancelledStops": 0,
           "segmentTrackedStops": 0,
@@ -302,7 +302,7 @@
           "trackedOutsideSegment": 0,
           "trackedAdjacentStops": 0,
           "journeyId": "20261214-e47a5b13-d3b5-3996-aca5-f39a76e20eb4",
-          "attempts": 1
+          "attempts": 2
         },
         "transitous": {
           "status": "unresolved",
@@ -401,7 +401,7 @@
       "status": "no-data",
       "methodVersion": 7,
       "source": "bahn.expert",
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "segmentStops": 22,
       "segmentCancelledStops": 0,
       "segmentTrackedStops": 0,
@@ -411,13 +411,13 @@
       "trackedOutsideSegment": 0,
       "trackedAdjacentStops": 0,
       "journeyId": "20261214-4928caad-ab2e-3a35-b187-844a93690287",
-      "attempts": 1,
+      "attempts": 2,
       "checks": {
         "bahn.expert": {
           "status": "no-data",
           "methodVersion": 7,
           "source": "bahn.expert",
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-15",
           "segmentStops": 22,
           "segmentCancelledStops": 0,
           "segmentTrackedStops": 0,
@@ -427,7 +427,7 @@
           "trackedOutsideSegment": 0,
           "trackedAdjacentStops": 0,
           "journeyId": "20261214-4928caad-ab2e-3a35-b187-844a93690287",
-          "attempts": 1
+          "attempts": 2
         },
         "transitous": {
           "status": "unresolved",
@@ -467,7 +467,7 @@
       "status": "no-data",
       "methodVersion": 7,
       "source": "bahn.expert",
-      "checkedAt": "2026-12-14",
+      "checkedAt": "2026-12-15",
       "segmentStops": 13,
       "segmentCancelledStops": 0,
       "segmentTrackedStops": 0,
@@ -477,13 +477,13 @@
       "trackedOutsideSegment": 5,
       "trackedAdjacentStops": 0,
       "journeyId": "20261214-96b32a69-8547-30dc-9e5a-7137caa425a4",
-      "attempts": 1,
+      "attempts": 2,
       "checks": {
         "bahn.expert": {
           "status": "no-data",
           "methodVersion": 7,
           "source": "bahn.expert",
-          "checkedAt": "2026-12-14",
+          "checkedAt": "2026-12-15",
           "segmentStops": 13,
           "segmentCancelledStops": 0,
           "segmentTrackedStops": 0,
@@ -493,7 +493,7 @@
           "trackedOutsideSegment": 5,
           "trackedAdjacentStops": 0,
           "journeyId": "20261214-96b32a69-8547-30dc-9e5a-7137caa425a4",
-          "attempts": 1
+          "attempts": 2
         },
         "transitous": {
           "status": "unresolved",
