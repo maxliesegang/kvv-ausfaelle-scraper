@@ -117,5 +117,33 @@
       "journeyCancelled": true,
       "journeyId": "20261214-850e89cc-aeae-39fe-9c14-ae3ae97bdea2"
     }
+  },
+  {
+    "line": "S4",
+    "date": "2026-12-16",
+    "stand": "2026-12-16T00:45:00.000Z",
+    "trainNumber": "85516",
+    "fromStop": "Tullastraße",
+    "fromTime": "10:07",
+    "toStop": "Albtalbahnhof",
+    "toTime": "10:22",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_282960",
+    "capturedAt": "2026-12-16T09:04:17.126Z",
+    "cause": "personnel",
+    "causeKeyword": "fahrpersonal"
+  },
+  {
+    "line": "S4",
+    "date": "2026-12-16",
+    "stand": "2026-12-16T00:45:00.000Z",
+    "trainNumber": "85433",
+    "fromStop": "Albtalbahnhof",
+    "fromTime": "11:15",
+    "toStop": "Tullastraße",
+    "toTime": "11:29",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_282960",
+    "capturedAt": "2026-12-16T09:04:17.126Z",
+    "cause": "personnel",
+    "causeKeyword": "fahrpersonal"
   }
 ]

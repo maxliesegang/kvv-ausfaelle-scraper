@@ -46,7 +46,7 @@
       "status": "partial",
       "methodVersion": 7,
       "source": "bahn.expert",
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-16",
       "segmentStops": 13,
       "segmentCancelledStops": 0,
       "segmentTrackedStops": 3,
@@ -56,7 +56,7 @@
       "trackedOutsideSegment": 29,
       "trackedAdjacentStops": 2,
       "journeyId": "20261214-eb9f6760-9a1a-3644-8ff8-e3e16c427eaf",
-      "attempts": 1
+      "attempts": 2
     }
   },
   {
@@ -118,5 +118,19 @@
       "journeyCancelled": true,
       "journeyId": "20261214-fc0da5ae-7e61-31ea-bee1-cf0f9191efa9"
     }
+  },
+  {
+    "line": "S11",
+    "date": "2026-12-16",
+    "stand": "2026-12-16T00:22:00.000Z",
+    "trainNumber": "20022",
+    "fromStop": "Neureut Kirchfeld",
+    "fromTime": "09:05",
+    "toStop": "Ettlingen Stadtbahnhof",
+    "toTime": "09:48",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_282956",
+    "capturedAt": "2026-12-16T09:04:17.422Z",
+    "cause": "operational",
+    "causeKeyword": "betriebsbedingt"
   }
 ]
