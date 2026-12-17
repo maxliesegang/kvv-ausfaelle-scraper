@@ -1,0 +1,16 @@
+[
+  {
+    "line": "S51",
+    "date": "2026-12-17",
+    "stand": "2026-12-16T23:54:00.000Z",
+    "trainNumber": "84888",
+    "fromStop": "Söllingen Bf",
+    "fromTime": "08:38",
+    "toStop": "KA Tullastraße",
+    "toTime": "09:00",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283073",
+    "capturedAt": "2026-12-17T04:26:38.390Z",
+    "cause": "personnel",
+    "causeKeyword": "fahrpersonal"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "line": "S31",
+    "date": "2026-12-17",
+    "stand": "2026-12-16T23:55:00.000Z",
+    "trainNumber": "85214",
+    "fromStop": "Ubstadt Ort",
+    "fromTime": "11:00",
+    "toStop": "Odenheim",
+    "toTime": "11:15",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283081",
+    "capturedAt": "2026-12-17T04:26:38.387Z",
+    "cause": "personnel",
+    "causeKeyword": "fahrpersonal"
+  },
+  {
+    "line": "S31",
+    "date": "2026-12-17",
+    "stand": "2026-12-16T23:55:00.000Z",
+    "trainNumber": "85127",
+    "fromStop": "Odenheim",
+    "fromTime": "11:23",
+    "toStop": "Karlsruhe Hbf",
+    "toTime": "12:12",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283081",
+    "capturedAt": "2026-12-17T04:26:38.387Z",
+    "cause": "personnel",
+    "causeKeyword": "fahrpersonal"
+  },
+  {
+    "line": "S31",
+    "date": "2026-12-17",
+    "stand": "2026-12-16T23:55:00.000Z",
+    "trainNumber": "85232",
+    "fromStop": "Ubstadt Ort",
+    "fromTime": "14:20",
+    "toStop": "Odenheim",
+    "toTime": "14:35",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283081",
+    "capturedAt": "2026-12-17T04:26:38.387Z",
+    "cause": "personnel",
+    "causeKeyword": "fahrpersonal"
+  }
+]

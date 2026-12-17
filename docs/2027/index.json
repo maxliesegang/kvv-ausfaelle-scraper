@@ -1,18 +1,28 @@
 {
   "year": "2027",
-  "files": ["S1.json", "S11.json", "S4.json", "S5.json", "S7.json", "index.json"],
+  "files": [
+    "S1.json",
+    "S11.json",
+    "S31.json",
+    "S32.json",
+    "S4.json",
+    "S5.json",
+    "S51.json",
+    "S7.json",
+    "index.json"
+  ],
   "verification": {
     "source": "multiple",
     "sources": ["bahn.expert", "transitous"],
-    "checkedTrips": 37,
-    "totalTrips": 40,
+    "checkedTrips": 41,
+    "totalTrips": 71,
     "statusCounts": {
-      "cancelled": 23,
+      "cancelled": 26,
       "partial": 1,
       "ran": 4,
       "no-data": 8,
-      "unresolved": 1
+      "unresolved": 2
     }
   },
-  "generatedAt": "2026-12-16T20:42:54.427Z"
+  "generatedAt": "2026-12-17T04:26:43.323Z"
 }
