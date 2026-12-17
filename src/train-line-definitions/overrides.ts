@@ -185,4 +185,14 @@ export const TRAIN_LINE_OVERRIDES: Readonly<
       '85788': 'S8',
     },
   },
+  2027: {
+    // AVG staffing notice for S5/S51 (Pforzheim Hbf–Germersheim), 2026-12-17. Same
+    // S52-on-the-S51-Germersheim-corridor case as Nettro_CMS_273506 (2026): GTFS knows the
+    // Germersheim–KA Marktplatz run 84879 only as an S52, a line the notice never mentions,
+    // while KVV lists it under the notice's own `S51` heading and its odd-numbered
+    // neighbours 84877/84883 are S51 runs.
+    Nettro_CMS_283073: {
+      '84879': 'S51',
+    },
+  },
 };
