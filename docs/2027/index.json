@@ -8,21 +8,23 @@
     "S4.json",
     "S5.json",
     "S51.json",
+    "S6.json",
     "S7.json",
+    "S8.json",
     "index.json"
   ],
   "verification": {
     "source": "multiple",
     "sources": ["bahn.expert", "transitous"],
-    "checkedTrips": 41,
-    "totalTrips": 71,
+    "checkedTrips": 73,
+    "totalTrips": 82,
     "statusCounts": {
-      "cancelled": 26,
-      "partial": 1,
-      "ran": 4,
-      "no-data": 8,
-      "unresolved": 2
+      "cancelled": 47,
+      "partial": 2,
+      "ran": 6,
+      "no-data": 14,
+      "unresolved": 4
     }
   },
-  "generatedAt": "2026-12-17T04:26:43.323Z"
+  "generatedAt": "2026-12-17T14:49:41.337Z"
 }

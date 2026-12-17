@@ -1,0 +1,46 @@
+[
+  {
+    "line": "S8",
+    "date": "2026-12-17",
+    "stand": "2026-12-17T10:20:00.000Z",
+    "trainNumber": "85620",
+    "fromStop": "Karlsruhe Tullastraße",
+    "fromTime": "12:24",
+    "toStop": "Forbach Bf.",
+    "toTime": "13:51",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283179",
+    "capturedAt": "2026-12-17T14:49:24.911Z",
+    "cause": "personnel",
+    "causeKeyword": "fahrpersonal",
+    "verification": {
+      "status": "cancelled",
+      "methodVersion": 7,
+      "source": "bahn.expert",
+      "checkedAt": "2026-12-17",
+      "segmentStops": 36,
+      "segmentCancelledStops": 36,
+      "segmentTrackedStops": 0,
+      "journeyStops": 36,
+      "journeyCancelledStops": 36,
+      "journeyTrackedStops": 0,
+      "trackedOutsideSegment": 0,
+      "trackedAdjacentStops": 0,
+      "journeyCancelled": true,
+      "journeyId": "20261217-131b5910-8658-3c15-87cc-c36dda88481b"
+    }
+  },
+  {
+    "line": "S8",
+    "date": "2026-12-17",
+    "stand": "2026-12-17T10:20:00.000Z",
+    "trainNumber": "85619",
+    "fromStop": "Forbach Bf.",
+    "fromTime": "14:08",
+    "toStop": "Karlsruhe Tullastraße",
+    "toTime": "15:34",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283179",
+    "capturedAt": "2026-12-17T14:49:24.911Z",
+    "cause": "personnel",
+    "causeKeyword": "fahrpersonal"
+  }
+]
