@@ -1010,7 +1010,7 @@
       "status": "unresolved",
       "methodVersion": 7,
       "source": "bahn.expert",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "segmentStops": 0,
       "segmentCancelledStops": 0,
       "segmentTrackedStops": 0,
@@ -1021,13 +1021,13 @@
       "trackedAdjacentStops": 0,
       "journeyId": "20261217-89326bfe-c30d-3894-8afd-e13cefb53516",
       "unresolvedReason": "journey-mismatch",
-      "attempts": 1,
+      "attempts": 2,
       "checks": {
         "bahn.expert": {
           "status": "unresolved",
           "methodVersion": 7,
           "source": "bahn.expert",
-          "checkedAt": "2026-12-17",
+          "checkedAt": "2026-12-18",
           "segmentStops": 0,
           "segmentCancelledStops": 0,
           "segmentTrackedStops": 0,
@@ -1038,13 +1038,13 @@
           "trackedAdjacentStops": 0,
           "journeyId": "20261217-89326bfe-c30d-3894-8afd-e13cefb53516",
           "unresolvedReason": "journey-mismatch",
-          "attempts": 1
+          "attempts": 2
         },
         "transitous": {
           "status": "unresolved",
           "methodVersion": 7,
           "source": "transitous",
-          "checkedAt": "2026-12-17",
+          "checkedAt": "2026-12-18",
           "segmentStops": 0,
           "segmentCancelledStops": 0,
           "segmentTrackedStops": 0,
@@ -1054,7 +1054,7 @@
           "trackedOutsideSegment": 0,
           "trackedAdjacentStops": 0,
           "unresolvedReason": "journey-not-found",
-          "attempts": 1
+          "attempts": 2
         }
       },
       "agreement": "single-source"
@@ -1107,7 +1107,7 @@
       "status": "no-data",
       "methodVersion": 7,
       "source": "bahn.expert",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "segmentStops": 13,
       "segmentCancelledStops": 0,
       "segmentTrackedStops": 0,
@@ -1117,13 +1117,13 @@
       "trackedOutsideSegment": 5,
       "trackedAdjacentStops": 0,
       "journeyId": "20261217-96b32a69-8547-30dc-9e5a-7137caa425a4",
-      "attempts": 1,
+      "attempts": 2,
       "checks": {
         "bahn.expert": {
           "status": "no-data",
           "methodVersion": 7,
           "source": "bahn.expert",
-          "checkedAt": "2026-12-17",
+          "checkedAt": "2026-12-18",
           "segmentStops": 13,
           "segmentCancelledStops": 0,
           "segmentTrackedStops": 0,
@@ -1133,13 +1133,13 @@
           "trackedOutsideSegment": 5,
           "trackedAdjacentStops": 0,
           "journeyId": "20261217-96b32a69-8547-30dc-9e5a-7137caa425a4",
-          "attempts": 1
+          "attempts": 2
         },
         "transitous": {
           "status": "unresolved",
           "methodVersion": 7,
           "source": "transitous",
-          "checkedAt": "2026-12-17",
+          "checkedAt": "2026-12-18",
           "segmentStops": 0,
           "segmentCancelledStops": 0,
           "segmentTrackedStops": 0,
@@ -1150,7 +1150,7 @@
           "trackedAdjacentStops": 0,
           "journeyId": "20261217_08:48_de-KVV_2779.T0.22-305-E-j27-1.42.H",
           "unresolvedReason": "journey-mismatch",
-          "attempts": 1
+          "attempts": 2
         }
       },
       "agreement": "single-source"
@@ -1173,7 +1173,7 @@
       "status": "no-data",
       "methodVersion": 7,
       "source": "bahn.expert",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "segmentStops": 25,
       "segmentCancelledStops": 0,
       "segmentTrackedStops": 0,
@@ -1183,13 +1183,13 @@
       "trackedOutsideSegment": 5,
       "trackedAdjacentStops": 0,
       "journeyId": "20261217-df06a328-0038-3bef-b2fa-6e8c3ba8219d",
-      "attempts": 1,
+      "attempts": 2,
       "checks": {
         "bahn.expert": {
           "status": "no-data",
           "methodVersion": 7,
           "source": "bahn.expert",
-          "checkedAt": "2026-12-17",
+          "checkedAt": "2026-12-18",
           "segmentStops": 25,
           "segmentCancelledStops": 0,
           "segmentTrackedStops": 0,
@@ -1199,13 +1199,13 @@
           "trackedOutsideSegment": 5,
           "trackedAdjacentStops": 0,
           "journeyId": "20261217-df06a328-0038-3bef-b2fa-6e8c3ba8219d",
-          "attempts": 1
+          "attempts": 2
         },
         "transitous": {
           "status": "unresolved",
           "methodVersion": 7,
           "source": "transitous",
-          "checkedAt": "2026-12-17",
+          "checkedAt": "2026-12-18",
           "segmentStops": 0,
           "segmentCancelledStops": 0,
           "segmentTrackedStops": 0,
@@ -1216,7 +1216,7 @@
           "trackedAdjacentStops": 0,
           "journeyId": "20261217_10:05_de-KVV_779.T0.22-305-E-j27-1.14.R",
           "unresolvedReason": "journey-mismatch",
-          "attempts": 1
+          "attempts": 2
         }
       },
       "agreement": "single-source"
@@ -1269,7 +1269,7 @@
       "status": "partial",
       "methodVersion": 7,
       "source": "bahn.expert",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "segmentStops": 24,
       "segmentCancelledStops": 0,
       "segmentTrackedStops": 5,
@@ -1279,13 +1279,13 @@
       "trackedOutsideSegment": 6,
       "trackedAdjacentStops": 0,
       "journeyId": "20261217-0fa66312-3db7-3f01-92af-2abaf4ffef2c",
-      "attempts": 1,
+      "attempts": 2,
       "checks": {
         "bahn.expert": {
           "status": "partial",
           "methodVersion": 7,
           "source": "bahn.expert",
-          "checkedAt": "2026-12-17",
+          "checkedAt": "2026-12-18",
           "segmentStops": 24,
           "segmentCancelledStops": 0,
           "segmentTrackedStops": 5,
@@ -1295,13 +1295,13 @@
           "trackedOutsideSegment": 6,
           "trackedAdjacentStops": 0,
           "journeyId": "20261217-0fa66312-3db7-3f01-92af-2abaf4ffef2c",
-          "attempts": 1
+          "attempts": 2
         },
         "transitous": {
           "status": "unresolved",
           "methodVersion": 7,
           "source": "transitous",
-          "checkedAt": "2026-12-17",
+          "checkedAt": "2026-12-18",
           "segmentStops": 0,
           "segmentCancelledStops": 0,
           "segmentTrackedStops": 0,
@@ -1312,7 +1312,7 @@
           "trackedAdjacentStops": 0,
           "journeyId": "20261217_13:48_de-KVV_3260.T0.22-305-E-j27-1.49.H",
           "unresolvedReason": "journey-mismatch",
-          "attempts": 1
+          "attempts": 2
         }
       },
       "agreement": "single-source"
@@ -1335,7 +1335,7 @@
       "status": "partial",
       "methodVersion": 7,
       "source": "bahn.expert",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "segmentStops": 11,
       "segmentCancelledStops": 0,
       "segmentTrackedStops": 5,
@@ -1345,13 +1345,13 @@
       "trackedOutsideSegment": 6,
       "trackedAdjacentStops": 0,
       "journeyId": "20261217-c49766cc-57c7-3aa9-95e0-2498228a29a9",
-      "attempts": 1,
+      "attempts": 2,
       "checks": {
         "bahn.expert": {
           "status": "partial",
           "methodVersion": 7,
           "source": "bahn.expert",
-          "checkedAt": "2026-12-17",
+          "checkedAt": "2026-12-18",
           "segmentStops": 11,
           "segmentCancelledStops": 0,
           "segmentTrackedStops": 5,
@@ -1361,13 +1361,13 @@
           "trackedOutsideSegment": 6,
           "trackedAdjacentStops": 0,
           "journeyId": "20261217-c49766cc-57c7-3aa9-95e0-2498228a29a9",
-          "attempts": 1
+          "attempts": 2
         },
         "transitous": {
           "status": "unresolved",
           "methodVersion": 7,
           "source": "transitous",
-          "checkedAt": "2026-12-17",
+          "checkedAt": "2026-12-18",
           "segmentStops": 0,
           "segmentCancelledStops": 0,
           "segmentTrackedStops": 0,
@@ -1378,7 +1378,7 @@
           "trackedAdjacentStops": 0,
           "journeyId": "20261217_15:05_de-KVV_1286.T0.22-305-E-j27-1.14.R",
           "unresolvedReason": "journey-mismatch",
-          "attempts": 1
+          "attempts": 2
         }
       },
       "agreement": "single-source"
@@ -1442,5 +1442,145 @@
       "journeyCancelled": true,
       "journeyId": "20261217-6095dc9b-448f-322f-9914-6aa6bbbe1838"
     }
+  },
+  {
+    "line": "S5",
+    "date": "2026-12-18",
+    "stand": "2026-12-18T01:45:00.000Z",
+    "trainNumber": "84711",
+    "fromStop": "Rheinhafen",
+    "fromTime": "05:57",
+    "toStop": "Söllingen Bf.",
+    "toTime": "06:37",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283233",
+    "capturedAt": "2026-12-18T03:43:56.953Z",
+    "cause": "personnel",
+    "causeKeyword": "fahrpersonal"
+  },
+  {
+    "line": "S5",
+    "date": "2026-12-18",
+    "stand": "2026-12-18T01:45:00.000Z",
+    "trainNumber": "84950",
+    "fromStop": "Söllingen Bf.",
+    "fromTime": "06:48",
+    "toStop": "Wörth Badepark",
+    "toTime": "07:52",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283233",
+    "capturedAt": "2026-12-18T03:43:56.953Z",
+    "cause": "personnel",
+    "causeKeyword": "fahrpersonal"
+  },
+  {
+    "line": "S5",
+    "date": "2026-12-18",
+    "stand": "2026-12-18T01:45:00.000Z",
+    "trainNumber": "84809",
+    "fromStop": "Wörth Badepark",
+    "fromTime": "08:05",
+    "toStop": "Söllingen Bf.",
+    "toTime": "09:09",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283233",
+    "capturedAt": "2026-12-18T03:43:56.953Z",
+    "cause": "personnel",
+    "causeKeyword": "fahrpersonal"
+  },
+  {
+    "line": "S5",
+    "date": "2026-12-18",
+    "stand": "2026-12-18T01:45:00.000Z",
+    "trainNumber": "84722",
+    "fromStop": "Söllingen Bf.",
+    "fromTime": "09:18",
+    "toStop": "Rheinbergstraße",
+    "toTime": "10:04",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283233",
+    "capturedAt": "2026-12-18T03:43:56.953Z",
+    "cause": "personnel",
+    "causeKeyword": "fahrpersonal"
+  },
+  {
+    "line": "S5",
+    "date": "2026-12-18",
+    "stand": "2026-12-18T01:45:00.000Z",
+    "trainNumber": "84819",
+    "fromStop": "Starckstraße",
+    "fromTime": "12:27",
+    "toStop": "Söllingen Bf.",
+    "toTime": "13:09",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283233",
+    "capturedAt": "2026-12-18T03:43:56.953Z",
+    "cause": "personnel",
+    "causeKeyword": "fahrpersonal"
+  },
+  {
+    "line": "S5",
+    "date": "2026-12-18",
+    "stand": "2026-12-18T01:45:00.000Z",
+    "trainNumber": "84740",
+    "fromStop": "Söllingen",
+    "fromTime": "13:18",
+    "toStop": "Rheinbergstraße",
+    "toTime": "14:04",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283233",
+    "capturedAt": "2026-12-18T03:43:56.953Z",
+    "cause": "personnel",
+    "causeKeyword": "fahrpersonal"
+  },
+  {
+    "line": "S5",
+    "date": "2026-12-18",
+    "stand": "2026-12-18T01:45:00.000Z",
+    "trainNumber": "84757",
+    "fromStop": "Rheinbergstraße",
+    "fromTime": "14:52",
+    "toStop": "Söllingen Bf.",
+    "toTime": "15:37",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283233",
+    "capturedAt": "2026-12-18T03:43:56.953Z",
+    "cause": "personnel",
+    "causeKeyword": "fahrpersonal"
+  },
+  {
+    "line": "S5",
+    "date": "2026-12-18",
+    "stand": "2026-12-18T01:45:00.000Z",
+    "trainNumber": "84842",
+    "fromStop": "Söllingen Bf.",
+    "fromTime": "15:48",
+    "toStop": "Wörth Badepark",
+    "toTime": "16:53",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283233",
+    "capturedAt": "2026-12-18T03:43:56.953Z",
+    "cause": "personnel",
+    "causeKeyword": "fahrpersonal"
+  },
+  {
+    "line": "S5",
+    "date": "2026-12-18",
+    "stand": "2026-12-18T01:45:00.000Z",
+    "trainNumber": "84839",
+    "fromStop": "Wörth Badepark",
+    "fromTime": "17:05",
+    "toStop": "Söllingen Bf.",
+    "toTime": "18:09",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283233",
+    "capturedAt": "2026-12-18T03:43:56.953Z",
+    "cause": "personnel",
+    "causeKeyword": "fahrpersonal"
+  },
+  {
+    "line": "S5",
+    "date": "2026-12-18",
+    "stand": "2026-12-18T01:45:00.000Z",
+    "trainNumber": "84770",
+    "fromStop": "Söllingen Bf.",
+    "fromTime": "18:18",
+    "toStop": "Rheinbergstraße",
+    "toTime": "19:04",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283233",
+    "capturedAt": "2026-12-18T03:43:56.953Z",
+    "cause": "personnel",
+    "causeKeyword": "fahrpersonal"
   }
 ]

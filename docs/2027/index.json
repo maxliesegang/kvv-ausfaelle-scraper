@@ -17,7 +17,7 @@
     "source": "multiple",
     "sources": ["bahn.expert", "transitous"],
     "checkedTrips": 82,
-    "totalTrips": 82,
+    "totalTrips": 97,
     "statusCounts": {
       "cancelled": 54,
       "partial": 3,
@@ -26,5 +26,5 @@
       "unresolved": 5
     }
   },
-  "generatedAt": "2026-12-17T20:14:29.306Z"
+  "generatedAt": "2026-12-18T03:44:06.261Z"
 }
