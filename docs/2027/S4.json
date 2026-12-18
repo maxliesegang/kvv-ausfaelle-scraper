@@ -418,5 +418,33 @@
       "trackedAdjacentStops": 0,
       "journeyId": "20261217-2ed04b70-8438-37ca-97f7-99f186b2a8c4"
     }
+  },
+  {
+    "line": "S4",
+    "date": "2026-12-18",
+    "stand": "2026-12-18T16:05:00.000Z",
+    "trainNumber": "85468",
+    "fromStop": "Tullastraße",
+    "fromTime": "23:27",
+    "toStop": "Albtalbahnhof",
+    "toTime": "23:43",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283353",
+    "capturedAt": "2026-12-18T17:17:51.391Z",
+    "cause": "operational",
+    "causeKeyword": "betriebsbedingt"
+  },
+  {
+    "line": "S4",
+    "date": "2026-12-19",
+    "stand": "2026-12-18T16:05:00.000Z",
+    "trainNumber": "85471",
+    "fromStop": "Albtalbahnhof",
+    "fromTime": "00:11",
+    "toStop": "Tullastraße",
+    "toTime": "00:29",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283353",
+    "capturedAt": "2026-12-18T17:17:51.391Z",
+    "cause": "operational",
+    "causeKeyword": "betriebsbedingt"
   }
 ]
