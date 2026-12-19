@@ -19,12 +19,12 @@
     "checkedTrips": 122,
     "totalTrips": 122,
     "statusCounts": {
-      "cancelled": 88,
+      "cancelled": 89,
       "partial": 3,
       "ran": 6,
       "no-data": 18,
-      "unresolved": 7
+      "unresolved": 6
     }
   },
-  "generatedAt": "2026-12-19T03:40:16.762Z"
+  "generatedAt": "2026-12-19T09:49:49.490Z"
 }
