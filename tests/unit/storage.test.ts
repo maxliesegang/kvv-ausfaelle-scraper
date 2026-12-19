@@ -203,6 +203,45 @@ describe('Storage', () => {
     });
   });
 
+  it('should correct re-worded fields when the same article re-lists a stored trip', async () => {
+    await withTempDataDir(async ({ dir }) => {
+      // Mirrors Nettro_CMS_283233 (2026-12-18): KVV expanded `KA Rheinbergstr.` in place. The
+      // offline reparse applies that correction, so the live merge must too, or they diverge.
+      const verification = { status: 'cancelled' } as unknown as Cancellation['verification'];
+      const bucket = await seedBucket(dir, [
+        createCancellation({ toStop: 'Pforzheim Hbf.', verification }),
+      ]);
+
+      await saveCancellations(
+        dir,
+        [createCancellation({ toStop: 'Pforzheim Hbf', capturedAt: '2024-12-16T13:00:00.000Z' })],
+        MIDDAY_MS,
+      );
+
+      const [storedTrip] = await readBucket(bucket);
+      assert.strictEqual(storedTrip?.toStop, 'Pforzheim Hbf');
+      assert.strictEqual(storedTrip?.capturedAt, '2024-12-16T12:05:00.000Z');
+      // Same stop, re-spelled: the verdict still describes this segment and is kept.
+      assert.deepStrictEqual(storedTrip?.verification, verification);
+    });
+  });
+
+  it('should keep a stored trip verbatim when a different article re-lists it', async () => {
+    await withTempDataDir(async ({ dir }) => {
+      const bucket = await seedBucket(dir, [createCancellation({ toStop: 'Pforzheim Hbf.' })]);
+
+      await saveCancellations(
+        dir,
+        [createCancellation({ toStop: 'Pforzheim Hbf', sourceUrl: 'test://other-article' })],
+        BEFORE_DEPARTURES_MS,
+      );
+
+      const [storedTrip] = await readBucket(bucket);
+      assert.strictEqual(storedTrip?.toStop, 'Pforzheim Hbf.');
+      assert.strictEqual(storedTrip?.sourceUrl, 'test://article');
+    });
+  });
+
   it('should preserve restoredFrom when a re-parse reclassifies a recovered record', async () => {
     await withTempDataDir(async ({ dir }) => {
       // A hand-recovered record (see docs/AGENTS.md). The re-parse that follows knows

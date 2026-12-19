@@ -38,6 +38,7 @@ import { fileURLToPath } from 'node:url';
 import { isDeepStrictEqual } from 'node:util';
 import { DATA_DIR } from '../src/config.js';
 import {
+  applyStoredProvenance,
   compareCancellationsBySchedule,
   getCancellationKey,
   hasDeparted,
@@ -61,7 +62,6 @@ import {
 import { getFahrplanYear, listFahrplanYearDirectories } from '../src/fahrplan.js';
 import { listFiles, readTextFile, writeJsonFile } from '../src/utils/fs.js';
 import { extractDetailId } from '../src/utils/normalization.js';
-import { namesSameStop } from '../src/verification/verify.js';
 import type { CauseClassification } from '../src/cause.js';
 import type { Cancellation } from '../src/types.js';
 
@@ -540,48 +540,6 @@ async function backfillClassificationsForYear(
       console.log(`  ~ ${filename}: re-stamped classification on affected trip(s)`);
     }
   }
-}
-
-/**
- * Whether a stored verdict still describes the trip a reparse produced.
- *
- * `verification` is computed over the announced segment — `fromTime` → `toStop` on a given date —
- * and, unlike the trip itself, it cannot be recomputed at will: bahn.expert answers for a rolling
- * seven days, after which a dropped verdict is gone for good. So it is carried across a
- * correction that leaves those endpoints intact, and dropped only when the reparse moves them,
- * where it would be evidence about a different segment. Dropping it makes `needsCheck` re-ask,
- * which is the right outcome while the trip is still inside the lookback window.
- *
- * Endpoint names are compared as stops, not strings: KVV re-spells a stop between edits of one
- * notice (`Albtalbahnhof` → `KA-Albtalbahnhof`), which leaves the segment where it was.
- */
-function describesSameVerifiedSegment(stored: Cancellation, reparsed: Cancellation): boolean {
-  return (
-    stored.date === reparsed.date &&
-    stored.trainNumber === reparsed.trainNumber &&
-    namesSameStop(stored.fromStop, reparsed.fromStop) &&
-    stored.fromTime === reparsed.fromTime &&
-    namesSameStop(stored.toStop, reparsed.toStop) &&
-    stored.toTime === reparsed.toTime
-  );
-}
-
-/**
- * The record a reparsed trip replaces its stored copy with. `capturedAt`, `restoredFrom` and
- * `verification` are provenance the reparse cannot know: the archive says what KVV published, not
- * when we first saw it, that the record was recovered by hand, or what the train actually did. All
- * must survive a correction, or reconciliation silently rewrites history. The verdict is kept only
- * while it still describes the same announced segment (see {@link describesSameVerifiedSegment}).
- */
-function applyStoredProvenance(stored: Cancellation, reparsed: Cancellation): Cancellation {
-  return {
-    ...reparsed,
-    capturedAt: stored.capturedAt,
-    ...(stored.restoredFrom ? { restoredFrom: stored.restoredFrom } : {}),
-    ...(stored.verification && describesSameVerifiedSegment(stored, reparsed)
-      ? { verification: stored.verification }
-      : {}),
-  };
 }
 
 /** A stored trip and the record reconciliation replaces it with. */

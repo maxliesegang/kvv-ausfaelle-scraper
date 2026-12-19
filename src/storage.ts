@@ -1,8 +1,10 @@
 import { join } from 'node:path';
+import { isDeepStrictEqual } from 'node:util';
 import type { Cancellation } from './types.js';
 import { readJsonFile, writeJsonFile } from './utils/fs.js';
 import { getBerlinWallClockMs } from './utils/berlin-time.js';
 import { getFahrplanYear } from './fahrplan.js';
+import { namesSameStop } from './verification/verify.js';
 
 /**
  * Older records lack fields added over time: `cause` (pre-classification) and `causeKeyword`
@@ -68,6 +70,49 @@ export function compareCancellationsBySchedule(a: Cancellation, b: Cancellation)
   );
 }
 
+/**
+ * Whether a stored verdict still describes the trip a reparse produced.
+ *
+ * `verification` is computed over the announced segment — `fromTime` → `toStop` on a given date —
+ * and, unlike the trip itself, it cannot be recomputed at will: bahn.expert answers for a rolling
+ * seven days, after which a dropped verdict is gone for good. So it is carried across a
+ * correction that leaves those endpoints intact, and dropped only when the reparse moves them,
+ * where it would be evidence about a different segment. Dropping it makes `needsCheck` re-ask,
+ * which is the right outcome while the trip is still inside the lookback window.
+ *
+ * Endpoint names are compared as stops, not strings: KVV re-spells a stop between edits of one
+ * notice (`Albtalbahnhof` → `KA-Albtalbahnhof`), which leaves the segment where it was.
+ */
+function describesSameVerifiedSegment(stored: Cancellation, reparsed: Cancellation): boolean {
+  return (
+    stored.date === reparsed.date &&
+    stored.trainNumber === reparsed.trainNumber &&
+    namesSameStop(stored.fromStop, reparsed.fromStop) &&
+    stored.fromTime === reparsed.fromTime &&
+    namesSameStop(stored.toStop, reparsed.toStop) &&
+    stored.toTime === reparsed.toTime
+  );
+}
+
+/**
+ * The record a reparsed trip replaces its stored copy with — shared by the live store
+ * (`mergeTrip`) and `scripts/reparse-archives.ts`, so both pipelines converge on the same record. `capturedAt`, `restoredFrom` and
+ * `verification` are provenance the reparse cannot know: the archive says what KVV published, not
+ * when we first saw it, that the record was recovered by hand, or what the train actually did. All
+ * must survive a correction, or reconciliation silently rewrites history. The verdict is kept only
+ * while it still describes the same announced segment (see {@link describesSameVerifiedSegment}).
+ */
+export function applyStoredProvenance(stored: Cancellation, reparsed: Cancellation): Cancellation {
+  return {
+    ...reparsed,
+    capturedAt: stored.capturedAt,
+    ...(stored.restoredFrom ? { restoredFrom: stored.restoredFrom } : {}),
+    ...(stored.verification && describesSameVerifiedSegment(stored, reparsed)
+      ? { verification: stored.verification }
+      : {}),
+  };
+}
+
 interface CancellationBucketStats {
   /** Trips newly stored this run (not previously present). */
   addedTrips: Cancellation[];
@@ -75,6 +120,8 @@ interface CancellationBucketStats {
   duplicates: number;
   /** Stored trips whose cause or evidence keyword changed this run. */
   classificationUpdatedTrips: Cancellation[];
+  /** Stored trips whose parsed fields (e.g. a re-spelled stop) changed with their article's text. */
+  correctedTrips: Cancellation[];
   /** Stored trips dropped this run because their source article no longer lists them. */
   removedTrips: Cancellation[];
   /** Stored trips their article stopped listing, kept because they had already departed. */
@@ -154,6 +201,7 @@ async function buildBucket(
       addedTrips: [],
       duplicates: 0,
       classificationUpdatedTrips: [],
+      correctedTrips: [],
       removedTrips: [],
       retainedDepartedTrips: [],
     },
@@ -168,13 +216,19 @@ async function buildBucket(
 }
 
 /**
- * Merges a trip into a bucket, tracking whether it was added, reclassified, or an
+ * Merges a trip into a bucket, tracking whether it was added, corrected, reclassified, or an
  * unchanged duplicate.
  *
- * When the same trip is re-parsed this run, the fresh parse reflects the article's
- * current text and is authoritative, so its cause overwrites the stored one. This lets
- * a classifier improvement (or an article KVV re-attributes to a concrete cause) turn a
- * previously stored `unknown` into a real cause instead of leaving it stuck forever.
+ * When the same trip is re-parsed this run, the fresh parse reflects the article's current text
+ * and is authoritative. Re-parsed from the *same* article, it replaces the stored record outright
+ * (keeping the provenance a parse cannot know, see {@link applyStoredProvenance}): KVV edits
+ * notices in place, re-spelling stops (`KA Rheinbergstr.` → `KA Rheinbergstraße`) without moving
+ * the trip, and the offline reparse applies exactly that correction — keeping only the
+ * classification here made the two pipelines diverge and failed the archive audit.
+ *
+ * From a *different* article (KVV republishes a cancellation across notices), the stored record
+ * keeps its source and content, and only the classification is refreshed, so a classifier
+ * improvement can still turn a stored `unknown` into a real cause.
  */
 function mergeTrip(bucket: CancellationBucket, trip: Cancellation): void {
   const tripKey = getCancellationKey(trip);
@@ -187,7 +241,29 @@ function mergeTrip(bucket: CancellationBucket, trip: Cancellation): void {
     return;
   }
 
-  if (storedTrip.cause === trip.cause && storedTrip.causeKeyword === trip.causeKeyword) {
+  const classificationChanged =
+    storedTrip.cause !== trip.cause || storedTrip.causeKeyword !== trip.causeKeyword;
+
+  if (storedTrip.sourceUrl === trip.sourceUrl) {
+    const reconciledTrip = applyStoredProvenance(storedTrip, trip);
+    if (isDeepStrictEqual(storedTrip, reconciledTrip)) {
+      bucket.stats.duplicates += 1;
+      return;
+    }
+    bucket.tripsByKey.set(tripKey, reconciledTrip);
+    if (classificationChanged) bucket.stats.classificationUpdatedTrips.push(reconciledTrip);
+    if (
+      !isDeepStrictEqual(
+        { ...storedTrip, cause: trip.cause, causeKeyword: trip.causeKeyword },
+        reconciledTrip,
+      )
+    ) {
+      bucket.stats.correctedTrips.push(reconciledTrip);
+    }
+    return;
+  }
+
+  if (!classificationChanged) {
     bucket.stats.duplicates += 1;
     return;
   }
@@ -265,7 +341,7 @@ async function writeBucket(bucket: CancellationBucket): Promise<void> {
     'Updated',
     filePath,
     `(added: ${stats.addedTrips.length}, classifications updated: ` +
-      `${stats.classificationUpdatedTrips.length}, ` +
+      `${stats.classificationUpdatedTrips.length}, corrected: ${stats.correctedTrips.length}, ` +
       `duplicates: ${stats.duplicates}, removed: ${stats.removedTrips.length}, ` +
       `departed kept: ${stats.retainedDepartedTrips.length}, total: ${trips.length})`,
   );
@@ -274,6 +350,9 @@ async function writeBucket(bucket: CancellationBucket): Promise<void> {
   }
   for (const trip of stats.classificationUpdatedTrips) {
     console.log('  ~ updated', formatTrip(trip), `→ ${trip.cause}`);
+  }
+  for (const trip of stats.correctedTrips) {
+    console.log('  ~ corrected', formatTrip(trip));
   }
   for (const trip of stats.removedTrips) {
     console.log('  - removed', formatTrip(trip));
@@ -288,12 +367,14 @@ async function writeBucket(bucket: CancellationBucket): Promise<void> {
 function summarizeBuckets(buckets: Iterable<CancellationBucket>): {
   tripsAdded: number;
   classificationsUpdated: number;
+  tripsCorrected: number;
   duplicateTrips: number;
   staleTripsRemoved: number;
   departedTripsRetained: number;
 } {
   let tripsAdded = 0;
   let classificationsUpdated = 0;
+  let tripsCorrected = 0;
   let duplicateTrips = 0;
   let staleTripsRemoved = 0;
   let departedTripsRetained = 0;
@@ -301,6 +382,7 @@ function summarizeBuckets(buckets: Iterable<CancellationBucket>): {
   for (const bucket of buckets) {
     tripsAdded += bucket.stats.addedTrips.length;
     classificationsUpdated += bucket.stats.classificationUpdatedTrips.length;
+    tripsCorrected += bucket.stats.correctedTrips.length;
     duplicateTrips += bucket.stats.duplicates;
     staleTripsRemoved += bucket.stats.removedTrips.length;
     departedTripsRetained += bucket.stats.retainedDepartedTrips.length;
@@ -309,6 +391,7 @@ function summarizeBuckets(buckets: Iterable<CancellationBucket>): {
   return {
     tripsAdded,
     classificationsUpdated,
+    tripsCorrected,
     duplicateTrips,
     staleTripsRemoved,
     departedTripsRetained,
@@ -341,6 +424,7 @@ export async function saveCancellations(
   console.log(
     `Summary: added ${totals.tripsAdded} new cancellations, ` +
       `updated ${totals.classificationsUpdated} classifications, ` +
+      `corrected ${totals.tripsCorrected} re-worded trips, ` +
       `skipped ${totals.duplicateTrips} duplicates, ` +
       `removed ${totals.staleTripsRemoved} stale entries, ` +
       `kept ${totals.departedTripsRetained} departed entries their article dropped.`,
