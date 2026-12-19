@@ -178,5 +178,47 @@
       "journeyId": "20261218-965f1eb5-dea2-3c2f-9fd5-d491ba87a3c1",
       "feedLine": "S52"
     }
+  },
+  {
+    "line": "S51",
+    "date": "2026-12-19",
+    "stand": "2026-12-19T13:25:00.000Z",
+    "trainNumber": "84919",
+    "fromStop": "KA Starckstraße",
+    "fromTime": "17:37",
+    "toStop": "Berghausen Bahnhof",
+    "toTime": "18:11",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283397",
+    "capturedAt": "2026-12-19T16:26:54.330Z",
+    "cause": "personnel",
+    "causeKeyword": "fahrpersonal"
+  },
+  {
+    "line": "S51",
+    "date": "2026-12-19",
+    "stand": "2026-12-19T13:25:00.000Z",
+    "trainNumber": "84922",
+    "fromStop": "Berghausen Bahnhof",
+    "fromTime": "18:45",
+    "toStop": "Germersheim Bahnhof",
+    "toTime": "20:07",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283397",
+    "capturedAt": "2026-12-19T16:26:54.330Z",
+    "cause": "personnel",
+    "causeKeyword": "fahrpersonal"
+  },
+  {
+    "line": "S51",
+    "date": "2026-12-19",
+    "stand": "2026-12-19T13:25:00.000Z",
+    "trainNumber": "84935",
+    "fromStop": "Germersheim Bahnhof",
+    "fromTime": "20:50",
+    "toStop": "KA Albtalbahnhof",
+    "toTime": "22:01",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283397",
+    "capturedAt": "2026-12-19T16:26:54.330Z",
+    "cause": "personnel",
+    "causeKeyword": "fahrpersonal"
   }
 ]
