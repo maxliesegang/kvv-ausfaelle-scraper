@@ -16,15 +16,15 @@
   "verification": {
     "source": "multiple",
     "sources": ["bahn.expert", "transitous"],
-    "checkedTrips": 136,
+    "checkedTrips": 140,
     "totalTrips": 140,
     "statusCounts": {
-      "cancelled": 102,
+      "cancelled": 104,
       "partial": 4,
       "ran": 6,
-      "no-data": 18,
+      "no-data": 20,
       "unresolved": 6
     }
   },
-  "generatedAt": "2026-12-19T22:43:50.090Z"
+  "generatedAt": "2026-12-20T03:25:04.002Z"
 }
