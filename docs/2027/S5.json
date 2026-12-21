@@ -2731,7 +2731,22 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283463",
     "capturedAt": "2026-12-21T11:28:06.541Z",
     "cause": "operational",
-    "causeKeyword": "betriebsbedingt"
+    "causeKeyword": "betriebsbedingt",
+    "verification": {
+      "status": "cancelled",
+      "methodVersion": 7,
+      "source": "bahn.expert",
+      "checkedAt": "2026-12-21",
+      "segmentStops": 18,
+      "segmentCancelledStops": 18,
+      "segmentTrackedStops": 0,
+      "journeyStops": 30,
+      "journeyCancelledStops": 18,
+      "journeyTrackedStops": 6,
+      "trackedOutsideSegment": 6,
+      "trackedAdjacentStops": 0,
+      "journeyId": "20261221-1d8be34c-293f-369d-97f2-0cebc4f171d9"
+    }
   },
   {
     "line": "S5",
@@ -2745,6 +2760,49 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283463",
     "capturedAt": "2026-12-21T11:28:06.541Z",
     "cause": "operational",
-    "causeKeyword": "betriebsbedingt"
+    "causeKeyword": "betriebsbedingt",
+    "verification": {
+      "status": "cancelled",
+      "methodVersion": 7,
+      "source": "bahn.expert",
+      "checkedAt": "2026-12-21",
+      "segmentStops": 18,
+      "segmentCancelledStops": 0,
+      "segmentTrackedStops": 0,
+      "journeyStops": 30,
+      "journeyCancelledStops": 0,
+      "journeyTrackedStops": 6,
+      "trackedOutsideSegment": 6,
+      "trackedAdjacentStops": 0,
+      "journeyId": "20261221-c072444e-6c1e-3089-97e1-509e7ffe14d1"
+    }
+  },
+  {
+    "line": "S5",
+    "date": "2026-12-22",
+    "stand": "2026-12-21T19:04:00.000Z",
+    "trainNumber": "84866",
+    "fromStop": "KA Tullastraße",
+    "fromTime": "00:06",
+    "toStop": "Wörth Badepark",
+    "toTime": "00:53",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283516",
+    "capturedAt": "2026-12-21T20:43:30.788Z",
+    "cause": "personnel",
+    "causeKeyword": "fahrpersonal"
+  },
+  {
+    "line": "S5",
+    "date": "2026-12-22",
+    "stand": "2026-12-21T19:04:00.000Z",
+    "trainNumber": "84865",
+    "fromStop": "Wörth Badepark",
+    "fromTime": "01:05",
+    "toStop": "KA Rheinhafen",
+    "toTime": "01:29",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283516",
+    "capturedAt": "2026-12-21T20:43:30.788Z",
+    "cause": "personnel",
+    "causeKeyword": "fahrpersonal"
   }
 ]
