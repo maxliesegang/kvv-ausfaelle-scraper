@@ -2718,5 +2718,33 @@
       "journeyCancelled": true,
       "journeyId": "20261220-c17d25e8-12b8-3461-af44-8e7e25202770"
     }
+  },
+  {
+    "line": "S5",
+    "date": "2026-12-21",
+    "stand": "2026-12-21T07:59:00.000Z",
+    "trainNumber": "84734",
+    "fromStop": "Tullastraße",
+    "fromTime": "12:40",
+    "toStop": "Rheinbergstraße",
+    "toTime": "13:04",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283463",
+    "capturedAt": "2026-12-21T11:28:06.541Z",
+    "cause": "operational",
+    "causeKeyword": "betriebsbedingt"
+  },
+  {
+    "line": "S5",
+    "date": "2026-12-21",
+    "stand": "2026-12-21T07:59:00.000Z",
+    "trainNumber": "84751",
+    "fromStop": "Rheinbergstraße",
+    "fromTime": "13:51",
+    "toStop": "Tullastraße",
+    "toTime": "14:16",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283463",
+    "capturedAt": "2026-12-21T11:28:06.541Z",
+    "cause": "operational",
+    "causeKeyword": "betriebsbedingt"
   }
 ]

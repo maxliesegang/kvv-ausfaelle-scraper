@@ -489,6 +489,21 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283441",
     "capturedAt": "2026-12-21T03:44:46.859Z",
     "cause": "personnel",
-    "causeKeyword": "fahrpersonal"
+    "causeKeyword": "fahrpersonal",
+    "verification": {
+      "status": "cancelled",
+      "methodVersion": 7,
+      "source": "bahn.expert",
+      "checkedAt": "2026-12-21",
+      "segmentStops": 37,
+      "segmentCancelledStops": 37,
+      "segmentTrackedStops": 0,
+      "journeyStops": 66,
+      "journeyCancelledStops": 39,
+      "journeyTrackedStops": 29,
+      "trackedOutsideSegment": 29,
+      "trackedAdjacentStops": 2,
+      "journeyId": "20261221-a53c4bbd-27d0-3c40-bc1a-4baf6684689a"
+    }
   }
 ]
