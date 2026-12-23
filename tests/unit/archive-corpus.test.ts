@@ -5,12 +5,20 @@ import { describe, test } from 'node:test';
 import { parseArchive } from '../../src/article-archive.js';
 import { toArticleText } from '../../src/parser/article-corrections.js';
 import { parseDetailPage } from '../../src/parser/index.js';
-import { isDiversionRow, toClockTime, toStopName } from '../../src/parser/trip-parsing.js';
+import {
+  isDiversionRow,
+  leadingTrainNumber,
+  toClockTime,
+  toStopName,
+} from '../../src/parser/trip-parsing.js';
 
 const DOCS_DIR = join(process.cwd(), 'docs');
 const CLOCK_TIME_PATTERN = /\b(\d{1,2}:\d{2})\b/g;
 const TRAIN_NUMBER_PATTERN = /\b(\d{4,6})\b/g;
 const NUMBERED_ROW_PATTERN = /^\s*(?:(?:[A-Za-z]+\d+)\s+)?(\d{4,6})\b/;
+
+const CALENDAR_YEAR_PATTERN = /^20[0-4]\d$/;
+const LABELED_TRAIN_NUMBER_PATTERN = /\b(?:Zug|Zugnummer|Fahrt)\s+(\d{4,6})\b/gi;
 
 interface ArchivedTripOccurrence {
   filePath: string;
@@ -25,6 +33,27 @@ interface ArchiveCorpusAudit {
   numberedRowOccurrences: ArchivedTripOccurrence[];
   knownTrainProblems: string[];
   numberedRowProblems: string[];
+}
+
+/**
+ * Every number in a row that can name a train. GTFS has trains numbered like a calendar year
+ * (S2 runs a 2027), and notices are full of years ("bis 08.01.2027", "vsl. Frühjahr 2027"), so a
+ * year-shaped number counts only where a train number is written: leading the row or labeled.
+ */
+function extractTrainNumberCandidates(row: string): Set<string> {
+  const explicitTrainNumbers = new Set(
+    [...row.matchAll(LABELED_TRAIN_NUMBER_PATTERN)].map((match) => match[1]),
+  );
+  const leadingNumber = leadingTrainNumber(row.trim());
+  if (leadingNumber !== undefined) {
+    explicitTrainNumbers.add(leadingNumber);
+  }
+
+  return new Set(
+    [...row.matchAll(TRAIN_NUMBER_PATTERN)]
+      .map((match) => match[1])
+      .filter((number) => !CALENDAR_YEAR_PATTERN.test(number) || explicitTrainNumbers.has(number)),
+  );
 }
 
 function createTripSignature(trainNumber: string, fromTime: string, toTime: string): string {
@@ -137,9 +166,8 @@ function auditArchiveCorpus(): ArchiveCorpusAudit {
         const times = [...line.matchAll(CLOCK_TIME_PATTERN)].map((match) => toClockTime(match[1]));
 
         const lineNumber = index + 1;
-        const trainNumbers = [...line.matchAll(TRAIN_NUMBER_PATTERN)].map((match) => match[1]);
 
-        for (const trainNumber of new Set(trainNumbers)) {
+        for (const trainNumber of extractTrainNumberCandidates(line)) {
           if (!knownTrainNumbers.has(trainNumber)) {
             continue;
           }
@@ -205,6 +233,32 @@ function auditArchiveCorpus(): ArchiveCorpusAudit {
 
   return auditResult;
 }
+
+describe('train number candidates', () => {
+  test('ignores calendar years in running text', () => {
+    for (const row of [
+      'Vom 28.12.2026 bis 08.01.2027',
+      'vsl. Frühjahr 2027',
+      'Montag, den 04. Januar 2027',
+    ]) {
+      assert.deepEqual([...extractTrainNumberCandidates(row)], [], row);
+    }
+  });
+
+  test('keeps a train whose number looks like a calendar year', () => {
+    for (const row of [
+      '2027 Rheinstetten (10:00 Uhr) - Blankenloch (10:45 Uhr)',
+      'S2 2027 Rheinstetten 10:00 Uhr - Blankenloch 10:45 Uhr',
+      'Am 08.01.2027 entfällt Zug 2027',
+    ]) {
+      assert.deepEqual([...extractTrainNumberCandidates(row)], ['2027'], row);
+    }
+  });
+
+  test('keeps other train numbers anywhere in the row', () => {
+    assert.deepEqual([...extractTrainNumberCandidates('Am 08.01.2027 entfällt 84784')], ['84784']);
+  });
+});
 
 describe('preserved article corpus', () => {
   const auditResult = auditArchiveCorpus();

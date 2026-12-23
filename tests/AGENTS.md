@@ -19,6 +19,8 @@ This is the most specific guidance for test code.
   train-number rows. Parser changes must keep this corpus audit green, not only fixture tests.
   It skips diversion statements via the parser's own `isDiversionRow` — a rerouted train produces
   no trip. Keep using the shared predicate: a second copy here would drift from the scraper.
+  Year-shaped numbers count as trains only when leading a row or labeled (`Zug 2027`), because
+  GTFS has trains numbered like calendar years.
   Because it reads `docs/`, newly archived articles can turn it red with no code change, which is
   why `.github/workflows/update-data.yml` runs the suite after each scrape as well as `ci.yml`.
 - `tests/unit/archive-relevance.test.ts` audits the same corpus for relevance recall: archives are
