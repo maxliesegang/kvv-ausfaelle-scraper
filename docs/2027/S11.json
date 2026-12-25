@@ -440,5 +440,19 @@
       "trackedAdjacentStops": 2,
       "journeyId": "20261220-d1902975-fa12-3fd3-9944-7506523d0b1d"
     }
+  },
+  {
+    "line": "S11",
+    "date": "2026-12-26",
+    "stand": "2026-12-25T16:00:00.000Z",
+    "trainNumber": "56001",
+    "fromStop": "Ettlingen Stadt",
+    "fromTime": "01:02",
+    "toStop": "Hochstetten",
+    "toTime": "02:14",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283695",
+    "capturedAt": "2026-12-25T21:03:55.381Z",
+    "cause": "personnel",
+    "causeKeyword": "fahrpersonal"
   }
 ]
