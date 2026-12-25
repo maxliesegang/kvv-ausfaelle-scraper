@@ -505,5 +505,19 @@
       "trackedAdjacentStops": 2,
       "journeyId": "20261221-a53c4bbd-27d0-3c40-bc1a-4baf6684689a"
     }
+  },
+  {
+    "line": "S4",
+    "date": "2026-12-26",
+    "stand": "2026-12-25T13:38:00.000Z",
+    "trainNumber": "85547",
+    "fromStop": "Karlsruhe Albtalbahnhof",
+    "fromTime": "03:15",
+    "toStop": "Bretten Gölshausen",
+    "toTime": "04:07",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283679",
+    "capturedAt": "2026-12-25T15:25:40.516Z",
+    "cause": "personnel",
+    "causeKeyword": "fahrpersonal"
   }
 ]
