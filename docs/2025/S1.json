@@ -11,7 +11,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257012",
     "capturedAt": "2025-11-12T13:53:51.951Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-12_10045_1234"
   },
   {
     "line": "S1",
@@ -25,7 +26,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257012",
     "capturedAt": "2025-11-12T13:53:51.951Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-12_10048_1352"
   },
   {
     "line": "S1",
@@ -39,7 +41,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257073",
     "capturedAt": "2025-11-13T09:57:18.042Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-13_10030_0932"
   },
   {
     "line": "S1",
@@ -53,7 +56,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257073",
     "capturedAt": "2025-11-13T09:57:18.042Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-13_30029_1208"
   },
   {
     "line": "S1",
@@ -67,7 +71,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257073",
     "capturedAt": "2025-11-13T09:57:18.042Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-13_30026_1211"
   },
   {
     "line": "S1",
@@ -81,7 +86,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257073",
     "capturedAt": "2025-11-13T09:57:18.042Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-13_30033_1243"
   },
   {
     "line": "S1",
@@ -95,7 +101,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257073",
     "capturedAt": "2025-11-13T12:48:55.542Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-13_30039_1428"
   },
   {
     "line": "S1",
@@ -109,7 +116,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257073",
     "capturedAt": "2025-11-13T12:48:55.542Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-13_30042_1525"
   },
   {
     "line": "S1",
@@ -123,7 +131,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257073",
     "capturedAt": "2025-11-13T12:48:55.542Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-13_10057_1534"
   },
   {
     "line": "S1",
@@ -137,7 +146,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257073",
     "capturedAt": "2025-11-13T12:48:55.542Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-13_10056_1552"
   },
   {
     "line": "S1",
@@ -151,7 +161,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257073",
     "capturedAt": "2025-11-13T12:48:55.542Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-13_30049_1643"
   },
   {
     "line": "S1",
@@ -165,7 +176,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257073",
     "capturedAt": "2025-11-13T12:48:55.542Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-13_10060_1652"
   },
   {
     "line": "S1",
@@ -179,7 +191,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257073",
     "capturedAt": "2025-11-13T12:48:55.542Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-13_10065_1734"
   },
   {
     "line": "S1",
@@ -193,7 +206,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257073",
     "capturedAt": "2025-11-13T09:57:18.042Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-13_10067_1754"
   },
   {
     "line": "S1",
@@ -207,7 +221,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257073",
     "capturedAt": "2025-11-13T18:32:01.171Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-13_10066_1832"
   },
   {
     "line": "S1",
@@ -221,7 +236,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257073",
     "capturedAt": "2025-11-13T12:48:55.542Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-13_10068_1852"
   },
   {
     "line": "S1",
@@ -235,7 +251,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257073",
     "capturedAt": "2025-11-13T12:48:55.542Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-13_10073_1904"
   },
   {
     "line": "S1",
@@ -249,7 +266,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257073",
     "capturedAt": "2025-11-13T18:32:01.171Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-13_10077_1953"
   },
   {
     "line": "S1",
@@ -263,7 +281,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257073",
     "capturedAt": "2025-11-13T18:32:01.171Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-13_20066_2005"
   },
   {
     "line": "S1",
@@ -277,7 +296,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257073",
     "capturedAt": "2025-11-13T18:32:01.171Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-13_10083_2204"
   },
   {
     "line": "S1",
@@ -291,7 +311,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257073",
     "capturedAt": "2025-11-13T18:32:01.171Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-13_20069_2221"
   },
   {
     "line": "S1",
@@ -305,7 +326,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257700",
     "capturedAt": "2025-11-19T12:47:52.846Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-19_30037_1343"
   },
   {
     "line": "S1",
@@ -319,7 +341,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257700",
     "capturedAt": "2025-11-19T12:47:52.846Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-19_20046_1504"
   },
   {
     "line": "S1",
@@ -333,7 +356,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257700",
     "capturedAt": "2025-11-19T12:47:52.846Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-19_10057_1534"
   },
   {
     "line": "S1",
@@ -347,7 +371,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257700",
     "capturedAt": "2025-11-19T12:47:52.846Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-19_30044_1631"
   },
   {
     "line": "S1",
@@ -361,7 +386,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257700",
     "capturedAt": "2025-11-19T12:47:52.846Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-19_10060_1652"
   },
   {
     "line": "S1",
@@ -375,7 +401,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257700",
     "capturedAt": "2025-11-19T12:47:52.846Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-19_30051_1703"
   },
   {
     "line": "S1",
@@ -389,7 +416,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257700",
     "capturedAt": "2025-11-19T12:47:52.846Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-19_30054_1824"
   },
   {
     "line": "S1",
@@ -403,7 +431,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257700",
     "capturedAt": "2025-11-19T12:47:52.846Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-19_10073_1904"
   },
   {
     "line": "S1",
@@ -417,7 +446,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257700",
     "capturedAt": "2025-11-19T12:47:52.846Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-19_20066_2005"
   },
   {
     "line": "S1",
@@ -431,7 +461,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257700",
     "capturedAt": "2025-11-19T12:47:52.846Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-19_20067_2121"
   },
   {
     "line": "S1",
@@ -445,7 +476,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257789",
     "capturedAt": "2025-11-20T12:45:55.486Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-20_30037_1343"
   },
   {
     "line": "S1",
@@ -459,7 +491,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257789",
     "capturedAt": "2025-11-20T12:45:55.486Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-20_20046_1505"
   },
   {
     "line": "S1",
@@ -473,7 +506,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257789",
     "capturedAt": "2025-11-20T12:45:55.486Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-20_30044_1629"
   },
   {
     "line": "S1",
@@ -487,7 +521,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257789",
     "capturedAt": "2025-11-20T12:45:55.486Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-20_30051_1703"
   },
   {
     "line": "S1",
@@ -501,7 +536,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257789",
     "capturedAt": "2025-11-20T12:45:55.486Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-20_30054_1825"
   },
   {
     "line": "S1",
@@ -515,7 +551,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_258629",
     "capturedAt": "2025-12-01T19:27:20.547Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-01_10086_0025"
   },
   {
     "line": "S1",
@@ -529,7 +566,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_258629",
     "capturedAt": "2025-12-01T19:27:20.547Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-01_10075_1934"
   },
   {
     "line": "S1",
@@ -543,7 +581,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_258629",
     "capturedAt": "2025-12-01T19:27:20.547Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-01_30058_1945"
   },
   {
     "line": "S1",
@@ -557,7 +596,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_258629",
     "capturedAt": "2025-12-01T19:27:20.547Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-01_10080_2102"
   },
   {
     "line": "S1",
@@ -571,7 +611,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_258629",
     "capturedAt": "2025-12-01T19:27:20.547Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-01_30061_2103"
   },
   {
     "line": "S1",
@@ -585,7 +626,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_258629",
     "capturedAt": "2025-12-01T19:27:20.547Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-01_10085_2304"
   },
   {
     "line": "S1",
@@ -599,7 +641,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_259197",
     "capturedAt": "2025-12-08T07:31:09.123Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-08_10014_0709"
   },
   {
     "line": "S1",
@@ -613,7 +656,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_259197",
     "capturedAt": "2025-12-08T07:31:09.123Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-08_40001_0715"
   },
   {
     "line": "S1",
@@ -627,7 +671,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_259197",
     "capturedAt": "2025-12-08T07:31:09.123Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-08_44059_0737"
   },
   {
     "line": "S1",
@@ -641,7 +686,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_259197",
     "capturedAt": "2025-12-08T07:31:09.123Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-08_10023_0753"
   },
   {
     "line": "S1",
@@ -655,7 +701,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_259197",
     "capturedAt": "2025-12-08T07:31:09.123Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-08_10027_0803"
   },
   {
     "line": "S1",
@@ -669,7 +716,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_259197",
     "capturedAt": "2025-12-08T07:31:09.123Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-08_30028_1145"
   },
   {
     "line": "S1",
@@ -683,7 +731,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_259197",
     "capturedAt": "2025-12-08T07:31:09.123Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-08_10045_1234"
   },
   {
     "line": "S1",
@@ -697,7 +746,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_259197",
     "capturedAt": "2025-12-08T07:31:09.123Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-08_10047_1254"
   },
   {
     "line": "S1",
@@ -711,7 +761,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_259197",
     "capturedAt": "2025-12-08T07:31:09.123Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-08_10048_1352"
   },
   {
     "line": "S1",
@@ -725,7 +776,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_259348",
     "capturedAt": "2025-12-09T16:46:43.361Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-09_30041_1505"
   },
   {
     "line": "S1",
@@ -739,7 +791,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_259618",
     "capturedAt": "2025-12-11T16:24:38.319Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-11_30037_1343"
   },
   {
     "line": "S1",
@@ -753,7 +806,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_259618",
     "capturedAt": "2025-12-11T16:24:38.319Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-11_30044_1626"
   },
   {
     "line": "S1",
@@ -767,7 +821,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_259618",
     "capturedAt": "2025-12-11T16:24:38.319Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-11_30051_1703"
   },
   {
     "line": "S1",
@@ -781,7 +836,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_259618",
     "capturedAt": "2025-12-11T16:24:38.319Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-11_30054_1825"
   },
   {
     "line": "S1",
@@ -795,7 +851,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_259788",
     "capturedAt": "2025-12-13T15:41:01.939Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-13_17002_0025"
   },
   {
     "line": "S1",
@@ -809,7 +866,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_259788",
     "capturedAt": "2025-12-13T15:41:01.939Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-13_17004_0045"
   },
   {
     "line": "S1",
@@ -823,7 +881,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_259788",
     "capturedAt": "2025-12-13T15:41:01.939Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-13_16009_1033"
   },
   {
     "line": "S1",
@@ -837,7 +896,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_259788",
     "capturedAt": "2025-12-13T15:41:01.939Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-13_16022_1152"
   },
   {
     "line": "S1",
@@ -851,7 +911,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_259788",
     "capturedAt": "2025-12-13T15:41:01.939Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-13_36023_1428"
   },
   {
     "line": "S1",
@@ -865,7 +926,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_259788",
     "capturedAt": "2025-12-13T15:41:01.939Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-13_16042_1524"
   },
   {
     "line": "S1",
@@ -879,7 +941,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_259788",
     "capturedAt": "2025-12-13T15:41:01.939Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-13_16045_1633"
   },
   {
     "line": "S1",
@@ -893,7 +956,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_259788",
     "capturedAt": "2025-12-13T15:41:01.939Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-13_16062_1832"
   },
   {
     "line": "S1",
@@ -907,7 +971,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_259788",
     "capturedAt": "2025-12-13T15:41:01.939Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-13_16064_1903"
   },
   {
     "line": "S1",
@@ -921,7 +986,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_259788",
     "capturedAt": "2025-12-13T15:41:01.939Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-13_16068_2102"
   },
   {
     "line": "S1",
@@ -935,7 +1001,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_259788",
     "capturedAt": "2025-12-13T15:41:01.939Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-13_36037_2125"
   },
   {
     "line": "S1",
@@ -949,6 +1016,7 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_259788",
     "capturedAt": "2025-12-13T15:41:01.939Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-13_36038_2220"
   }
 ]

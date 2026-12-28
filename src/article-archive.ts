@@ -70,7 +70,7 @@ function toSafeSlug(value: string): string {
  * identifier), falling back to a slug of the whole URL when no id is present. Both paths are
  * sanitized so a filesystem-unsafe character can never break out of the archive directory.
  */
-function toArchiveSlug(url: string): string {
+export function toArchiveSlug(url: string): string {
   return toSafeSlug(extractDetailId(url) ?? url) || 'article';
 }
 

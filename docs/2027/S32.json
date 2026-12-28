@@ -27,7 +27,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261217-e606d90e-d4fc-3fb4-8133-8bb47680c108"
-    }
+    },
+    "tripId": "2026-12-17_85126_1228",
+    "articlePath": "2027/articles/Nettro_CMS_283081.txt"
   },
   {
     "line": "S32",
@@ -57,6 +59,8 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261217-1092f709-c6c4-302c-8814-91c249e6962e"
-    }
+    },
+    "tripId": "2026-12-17_85237_1340",
+    "articlePath": "2027/articles/Nettro_CMS_283081.txt"
   }
 ]

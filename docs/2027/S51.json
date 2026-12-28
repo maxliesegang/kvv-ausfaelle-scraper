@@ -28,7 +28,9 @@
       "journeyId": "20261217-1a86a1ee-4cc3-363c-8a2e-daa4665794ce",
       "unresolvedReason": "journey-mismatch",
       "attempts": 3
-    }
+    },
+    "tripId": "2026-12-17_84879_0826",
+    "articlePath": "2027/articles/Nettro_CMS_283073.txt"
   },
   {
     "line": "S51",
@@ -58,7 +60,9 @@
       "trackedAdjacentStops": 2,
       "journeyCancelled": true,
       "journeyId": "20261217-bcacc0e2-a883-3ea7-82dc-c2eaae691a60"
-    }
+    },
+    "tripId": "2026-12-17_84888_0838",
+    "articlePath": "2027/articles/Nettro_CMS_283073.txt"
   },
   {
     "line": "S51",
@@ -87,7 +91,9 @@
       "trackedOutsideSegment": 16,
       "trackedAdjacentStops": 0,
       "journeyId": "20261217-c4466d9e-49ab-3319-ae99-2bd7c833be92"
-    }
+    },
+    "tripId": "2026-12-17_84909_1437",
+    "articlePath": "2027/articles/Nettro_CMS_283195.txt"
   },
   {
     "line": "S51",
@@ -116,7 +122,9 @@
       "trackedOutsideSegment": 16,
       "trackedAdjacentStops": 0,
       "journeyId": "20261217-b88a3f9b-0f4b-3f02-a421-f08bcca2290b"
-    }
+    },
+    "tripId": "2026-12-17_84906_1538",
+    "articlePath": "2027/articles/Nettro_CMS_283195.txt"
   },
   {
     "line": "S51",
@@ -146,7 +154,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261218-17f722b3-94cb-327b-ab94-c586b2a09754"
-    }
+    },
+    "tripId": "2026-12-18_84874_0606",
+    "articlePath": "2027/articles/Nettro_CMS_283241.txt"
   },
   {
     "line": "S51",
@@ -177,7 +187,9 @@
       "journeyCancelled": true,
       "journeyId": "20261218-965f1eb5-dea2-3c2f-9fd5-d491ba87a3c1",
       "feedLine": "S52"
-    }
+    },
+    "tripId": "2026-12-18_84885_0726",
+    "articlePath": "2027/articles/Nettro_CMS_283241.txt"
   },
   {
     "line": "S51",
@@ -206,7 +218,9 @@
       "trackedOutsideSegment": 16,
       "trackedAdjacentStops": 0,
       "journeyId": "20261219-3d905dde-74b1-3ba4-8ea9-54a275722660"
-    }
+    },
+    "tripId": "2026-12-19_84919_1737",
+    "articlePath": "2027/articles/Nettro_CMS_283397.txt"
   },
   {
     "line": "S51",
@@ -236,7 +250,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261219-16285a50-5861-3651-a1a7-d49878d50cdf"
-    }
+    },
+    "tripId": "2026-12-19_84922_1845",
+    "articlePath": "2027/articles/Nettro_CMS_283397.txt"
   },
   {
     "line": "S51",
@@ -266,6 +282,8 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261219-07c43191-b6a9-384d-87b5-9ff88091ff79"
-    }
+    },
+    "tripId": "2026-12-19_84935_2050",
+    "articlePath": "2027/articles/Nettro_CMS_283397.txt"
   }
 ]

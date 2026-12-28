@@ -11,7 +11,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257307",
     "capturedAt": "2025-11-15T12:06:44.437Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-15_85085_1817"
   },
   {
     "line": "S6",
@@ -25,6 +26,7 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_257307",
     "capturedAt": "2025-11-15T12:06:44.437Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-11-15_85084_1905"
   }
 ]

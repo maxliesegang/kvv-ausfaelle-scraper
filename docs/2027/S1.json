@@ -27,7 +27,9 @@
       "trackedAdjacentStops": 0,
       "journeyId": "20261214-5a5a1900-7bcf-36e0-a2f0-1dfdbd52ed1d",
       "attempts": 3
-    }
+    },
+    "tripId": "2026-12-14_10011_0554",
+    "articlePath": "2027/articles/Nettro_CMS_282838.txt"
   },
   {
     "line": "S1",
@@ -57,7 +59,9 @@
       "trackedAdjacentStops": 0,
       "journeyId": "20261214-a6baccb7-df8d-312a-9aad-e7839729950c",
       "attempts": 3
-    }
+    },
+    "tripId": "2026-12-14_10013_0604",
+    "articlePath": "2027/articles/Nettro_CMS_282838.txt"
   },
   {
     "line": "S1",
@@ -87,7 +91,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261214-27113dff-ff9d-3461-9b4d-9ce727504478"
-    }
+    },
+    "tripId": "2026-12-14_10014_0710",
+    "articlePath": "2027/articles/Nettro_CMS_282838.txt"
   },
   {
     "line": "S1",
@@ -117,7 +123,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261214-653d5fa9-d0af-3f7f-879f-fe41811a59bc"
-    }
+    },
+    "tripId": "2026-12-14_10027_0804",
+    "articlePath": "2027/articles/Nettro_CMS_282838.txt"
   },
   {
     "line": "S1",
@@ -147,7 +155,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261214-5de2f708-2c88-3c92-8c03-55d8ea8bec68"
-    }
+    },
+    "tripId": "2026-12-14_30028_1145",
+    "articlePath": "2027/articles/Nettro_CMS_282838.txt"
   },
   {
     "line": "S1",
@@ -177,7 +187,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261216-a6baccb7-df8d-312a-9aad-e7839729950c"
-    }
+    },
+    "tripId": "2026-12-16_10013_0604",
+    "articlePath": "2027/articles/Nettro_CMS_282956.txt"
   },
   {
     "line": "S1",
@@ -207,7 +219,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261216-27113dff-ff9d-3461-9b4d-9ce727504478"
-    }
+    },
+    "tripId": "2026-12-16_10014_0710",
+    "articlePath": "2027/articles/Nettro_CMS_282956.txt"
   },
   {
     "line": "S1",
@@ -237,7 +251,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261216-653d5fa9-d0af-3f7f-879f-fe41811a59bc"
-    }
+    },
+    "tripId": "2026-12-16_10027_0804",
+    "articlePath": "2027/articles/Nettro_CMS_282956.txt"
   },
   {
     "line": "S1",
@@ -303,7 +319,9 @@
         }
       },
       "agreement": "single-source"
-    }
+    },
+    "tripId": "2026-12-17_10020_0750",
+    "articlePath": "2027/articles/Nettro_CMS_283097.txt"
   },
   {
     "line": "S1",
@@ -369,7 +387,9 @@
         }
       },
       "agreement": "single-source"
-    }
+    },
+    "tripId": "2026-12-17_10032_1015",
+    "articlePath": "2027/articles/Nettro_CMS_283097.txt"
   },
   {
     "line": "S1",
@@ -398,7 +418,9 @@
       "trackedOutsideSegment": 28,
       "trackedAdjacentStops": 2,
       "journeyId": "20261217-2a8ccc76-2a82-3453-b38d-d70eea48d2d9"
-    }
+    },
+    "tripId": "2026-12-17_30024_1128",
+    "articlePath": "2027/articles/Nettro_CMS_283097.txt"
   },
   {
     "line": "S1",
@@ -464,7 +486,9 @@
         }
       },
       "agreement": "single-source"
-    }
+    },
+    "tripId": "2026-12-17_30031_1203",
+    "articlePath": "2027/articles/Nettro_CMS_283097.txt"
   },
   {
     "line": "S1",
@@ -530,7 +554,9 @@
         }
       },
       "agreement": "single-source"
-    }
+    },
+    "tripId": "2026-12-17_30034_1325",
+    "articlePath": "2027/articles/Nettro_CMS_283097.txt"
   },
   {
     "line": "S1",
@@ -560,6 +586,8 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261226-f93886e7-1899-321f-87ee-601cb6c23f0d"
-    }
+    },
+    "tripId": "2026-12-26_56010_0242",
+    "articlePath": "2027/articles/Nettro_CMS_283695.txt"
   }
 ]

@@ -11,6 +11,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_272824",
     "capturedAt": "2026-07-17T09:52:06.911Z",
     "cause": "personnel",
-    "causeKeyword": "fahrpersonal"
+    "causeKeyword": "fahrpersonal",
+    "tripId": "2026-07-17_85660_1721",
+    "articlePath": "2026/articles/Nettro_CMS_272824.txt"
   }
 ]

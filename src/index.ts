@@ -1,7 +1,7 @@
 import { DATA_DIR, NOTICES_FILE } from './config.js';
 import { findFahrplanProblems } from './fahrplan-readiness.js';
 import { judgeRun, type RunVerdict } from './run-verdict.js';
-import { generateSiteIndices } from './site-index.js';
+import { publishDataDirectory } from './publication.js';
 import { saveCancellations } from './storage.js';
 import { formatBerlinWallClock } from './utils/berlin-time.js';
 import { writeJsonFile } from './utils/fs.js';
@@ -36,8 +36,8 @@ async function main(): Promise<void> {
   // Write directly into docs/ so GitHub Pages can serve a single source of truth
   const { withheldTrips } = await saveCancellations(DATA_DIR, result.cancellations);
 
-  // Always (re)generate static index pages so the site reflects current files
-  await generateSiteIndices(DATA_DIR);
+  // Always derive the published fields and index pages so the site reflects current files
+  await publishDataDirectory(DATA_DIR);
 
   console.log('Done');
 

@@ -73,6 +73,17 @@ export interface Cancellation {
 }
 
 /**
+ * A cancellation as published. The extra fields are derived when the data directory is published
+ * (`src/publication.ts`) and dropped again on load, so storage and reparse logic never sees them.
+ */
+export interface PublishedCancellation extends Cancellation {
+  /** Same value for the same trip in every line file. Opaque to consumers. */
+  readonly tripId: string;
+  /** Archived notice text relative to the site root; absent if never archived. */
+  readonly articlePath?: string;
+}
+
+/**
  * Metadata context used during trip parsing.
  * This includes both required fields and optional callbacks.
  */

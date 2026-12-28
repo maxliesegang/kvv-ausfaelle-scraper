@@ -18,10 +18,29 @@ This is the most specific guidance for published artifacts.
     (`source`, `sources`, `checkedTrips`, `totalTrips`, `statusCounts`)
 - Per line data:
   - `docs/<fahrplan-year>/<line>.json`
+- Consumer contract:
+  - `docs/schemas/v1/*.schema.json`
 - Per year train mappings:
   - `docs/<fahrplan-year>/train-line-definitions/*.json`
 - Per article text archive (traceability):
   - `docs/<fahrplan-year>/articles/<detailID>.txt`
+
+## Consumer Contract
+
+Other projects (e.g. `kvv-ausfaelle-viewer`) read this data at runtime, so they cannot be updated in
+step with it. `docs/schemas/v1/*.schema.json` is the contract; everything it describes is public.
+
+- **v1 is additive.** Allowed: new optional fields, new `cause` or `status` ids, new lines and
+  years. Not allowed: removing or renaming a field, changing its type or meaning, making a required
+  field optional, moving a file.
+- A breaking change is published in parallel under `docs/v2/` with its own schemas, while v1 stays
+  complete at today's URLs until known consumers have moved. Never raise `schemaVersion` in place:
+  consumers reject an unknown version.
+- Document a new field in the schema in the same change; `tests/unit/consumer-contract.test.ts` fails
+  on undocumented fields.
+- `tripId` and `articlePath` are derived in `src/publication.ts`, never by hand.
+- **Not public:** `train-line-definitions/`, `AGENTS.md`, the HTML pages' markup and the header of
+  archived articles. They may change at any time.
 
 ## Article Archive Contract
 

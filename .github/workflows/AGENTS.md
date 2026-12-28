@@ -50,6 +50,8 @@ would withhold data that is already valid.
    - `npm start`
    - `npm run format`
 3. Data publication:
+   - `npm run validate-data` checks `docs/` against `docs/schemas/v1`. On a violation the data is still
+     committed, but not deployed: the last valid state stays online and the run is red
    - stage `docs/`
    - commit message: `Update KVV cancellations (docs)`
    - push only if changes exist

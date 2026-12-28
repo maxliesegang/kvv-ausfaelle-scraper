@@ -11,7 +11,9 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_272277",
     "capturedAt": "2026-07-11T13:08:13.233Z",
     "cause": "personnel",
-    "causeKeyword": "fahrpersonal"
+    "causeKeyword": "fahrpersonal",
+    "tripId": "2026-07-12_84947_0026",
+    "articlePath": "2026/articles/Nettro_CMS_272277.txt"
   },
   {
     "line": "S52",
@@ -41,7 +43,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20260827-e1111a0f-2cb8-3edf-81f5-bee6f957a23d"
-    }
+    },
+    "tripId": "2026-08-27_84885_0726",
+    "articlePath": "2026/articles/Nettro_CMS_275214.txt"
   },
   {
     "line": "S52",
@@ -72,7 +76,9 @@
       "journeyCancelled": true,
       "journeyId": "20260827-2d5edf3e-c937-3d11-9c45-629c9ed1c1a3",
       "feedLine": "E"
-    }
+    },
+    "tripId": "2026-08-27_80702_0838",
+    "articlePath": "2026/articles/Nettro_CMS_275214.txt"
   },
   {
     "line": "S52",
@@ -138,7 +144,9 @@
         }
       },
       "agreement": "single-source"
-    }
+    },
+    "tripId": "2026-10-08_84885_0726",
+    "articlePath": "2026/articles/Nettro_CMS_278308.txt"
   },
   {
     "line": "S52",
@@ -206,7 +214,9 @@
         }
       },
       "agreement": "single-source"
-    }
+    },
+    "tripId": "2026-10-08_80702_0839",
+    "articlePath": "2026/articles/Nettro_CMS_278308.txt"
   },
   {
     "line": "S52",
@@ -236,7 +246,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261008-ecc5a1f2-357f-3bcf-af33-5ff80f14f795"
-    }
+    },
+    "tripId": "2026-10-08_84886_1537",
+    "articlePath": "2026/articles/Nettro_CMS_278308.txt"
   },
   {
     "line": "S52",
@@ -266,7 +278,9 @@
       "trackedAdjacentStops": 0,
       "journeyId": "20261011-3fc9a979-99f8-311e-8ccd-9031fbc87a3c",
       "feedLine": "S51"
-    }
+    },
+    "tripId": "2026-10-11_84947_0130",
+    "articlePath": "2026/articles/Nettro_CMS_278475.txt"
   },
   {
     "line": "S52",
@@ -296,6 +310,8 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261011-bd5c3e65-95d1-3306-814e-a36dfdc8af63"
-    }
+    },
+    "tripId": "2026-10-11_84936_0136",
+    "articlePath": "2026/articles/Nettro_CMS_278475.txt"
   }
 ]

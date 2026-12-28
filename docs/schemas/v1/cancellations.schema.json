@@ -1,0 +1,219 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://maxliesegang.github.io/kvv-ausfaelle-scraper/schemas/v1/cancellations.schema.json",
+  "title": "Announced cancellations of one line",
+  "description": "Content of `<fahrplan-year>/<line>.json`: trips KVV announced as cancelled. Ignore fields you do not know; new optional ones may be added within v1.",
+  "type": "array",
+  "items": {
+    "$ref": "#/$defs/cancellation"
+  },
+  "$defs": {
+    "cancellation": {
+      "type": "object",
+      "required": [
+        "line",
+        "date",
+        "stand",
+        "trainNumber",
+        "fromStop",
+        "fromTime",
+        "toStop",
+        "toTime",
+        "sourceUrl",
+        "capturedAt",
+        "cause",
+        "causeKeyword",
+        "tripId"
+      ],
+      "properties": {
+        "tripId": {
+          "type": "string",
+          "description": "Identifies the trip across line files. A train that changes line on its way is listed under each line with the same `tripId`; count distinct values for totals across lines. Opaque: do not parse it. It changes if KVV corrects date, train number or departure time.",
+          "minLength": 1
+        },
+        "line": {
+          "type": "string",
+          "description": "Line the notice reports the trip under, e.g. `S5`. `UNKNOWN` if it could not be determined.",
+          "minLength": 1
+        },
+        "date": {
+          "type": "string",
+          "description": "Departure date, Europe/Berlin.",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "trainNumber": {
+          "type": "string",
+          "description": "Train number (Zugnummer). Reassigned between Fahrplan years.",
+          "pattern": "^\\d+$"
+        },
+        "fromStop": {
+          "type": "string",
+          "description": "First stop of the cancelled segment, as spelled by KVV.",
+          "minLength": 1
+        },
+        "fromTime": {
+          "type": "string",
+          "description": "Scheduled departure, Europe/Berlin, HH:MM.",
+          "pattern": "^([01]\\d|2[0-3]):[0-5]\\d$"
+        },
+        "toStop": {
+          "type": "string",
+          "description": "Last stop of the cancelled segment, as spelled by KVV.",
+          "minLength": 1
+        },
+        "toTime": {
+          "type": "string",
+          "description": "Scheduled arrival, Europe/Berlin, HH:MM. Earlier than `fromTime` if the trip crosses midnight.",
+          "pattern": "^([01]\\d|2[0-3]):[0-5]\\d$"
+        },
+        "cause": {
+          "type": "string",
+          "description": "Reason stated by the notice: an `id` from `causes` in the root index. New ids may be added.",
+          "minLength": 1
+        },
+        "causeKeyword": {
+          "type": ["string", "null"],
+          "description": "Keyword that selected `cause`; null without evidence."
+        },
+        "stand": {
+          "type": "string",
+          "description": "Timestamp the notice states (UTC).",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?Z$"
+        },
+        "capturedAt": {
+          "type": "string",
+          "description": "When the scraper first stored the trip (UTC).",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?Z$"
+        },
+        "sourceUrl": {
+          "type": "string",
+          "description": "KVV page of the notice. KVV removes it after a while; see `articlePath`.",
+          "minLength": 1
+        },
+        "articlePath": {
+          "type": "string",
+          "description": "Archived text of the notice, relative to the root index. Absent if it was never archived.",
+          "pattern": "^\\d{4}/articles/[\\w-]+\\.txt$"
+        },
+        "verification": {
+          "$ref": "#/$defs/verification"
+        },
+        "restoredFrom": {
+          "type": "string",
+          "description": "Git commit the record was recovered from. Not a quality marker."
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "required": ["status", "source", "checkedAt"],
+      "properties": {
+        "status": {
+          "type": "string",
+          "description": "Verdict: an `id` from `verificationStatuses` in the root index. New ids may be added; treat an unknown one as inconclusive."
+        },
+        "source": {
+          "type": "string",
+          "description": "Realtime source of the verdict, e.g. `bahn.expert`."
+        },
+        "checkedAt": {
+          "type": "string",
+          "description": "Day the check ran.",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "methodVersion": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Version of the classification method."
+        },
+        "segmentStops": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Stops of the announced segment."
+        },
+        "segmentCancelledStops": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Stops of the segment flagged as cancelled."
+        },
+        "segmentTrackedStops": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Stops of the segment where the vehicle was observed."
+        },
+        "journeyStops": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Stops of the whole journey."
+        },
+        "journeyCancelledStops": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Stops of the journey flagged as cancelled."
+        },
+        "journeyTrackedStops": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Stops of the journey where the vehicle was observed."
+        },
+        "trackedOutsideSegment": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Observed stops outside the announced segment."
+        },
+        "trackedAdjacentStops": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Observed stops directly next to the announced segment."
+        },
+        "attempts": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Checks made so far while the verdict is provisional."
+        },
+        "journeyCancelled": {
+          "type": "boolean",
+          "description": "Whether the source flagged the whole journey as cancelled."
+        },
+        "journeyId": {
+          "type": "string",
+          "description": "Journey the verdict was computed from, as named by the source."
+        },
+        "feedLine": {
+          "type": "string",
+          "description": "Line the source files the journey under, when it differs."
+        },
+        "unresolvedReason": {
+          "type": "string",
+          "description": "Why no journey could be matched. Open list."
+        },
+        "feedOperator": {
+          "type": "string",
+          "description": "Operator the source names, when it is not the expected one."
+        }
+      }
+    },
+    "verification": {
+      "description": "Advisory: what realtime sources later observed. Never changes that KVV announced the cancellation. Absent if the trip was not checked.",
+      "allOf": [
+        {
+          "$ref": "#/$defs/evidence"
+        }
+      ],
+      "type": "object",
+      "properties": {
+        "checks": {
+          "type": "object",
+          "description": "Verdict of every source, keyed by source, when several answered.",
+          "additionalProperties": {
+            "$ref": "#/$defs/evidence"
+          }
+        },
+        "agreement": {
+          "type": "string",
+          "description": "How the sources relate, e.g. `corroborated` or `conflicting`. Open list."
+        }
+      }
+    }
+  }
+}

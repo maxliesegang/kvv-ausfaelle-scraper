@@ -26,7 +26,9 @@
       "trackedOutsideSegment": 0,
       "trackedAdjacentStops": 0,
       "journeyId": "20261214-15c2e074-e332-34f8-9e7d-fcf1059d0b50"
-    }
+    },
+    "tripId": "2026-12-14_85582_0501",
+    "articlePath": "2027/articles/Nettro_CMS_282814.txt"
   },
   {
     "line": "S7",
@@ -55,6 +57,8 @@
       "trackedOutsideSegment": 34,
       "trackedAdjacentStops": 2,
       "journeyId": "20261214-809aec52-9cf5-3418-87c4-800e3862a600"
-    }
+    },
+    "tripId": "2026-12-14_85551_0607",
+    "articlePath": "2027/articles/Nettro_CMS_282814.txt"
   }
 ]

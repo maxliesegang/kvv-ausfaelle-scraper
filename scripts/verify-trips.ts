@@ -34,7 +34,7 @@ import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { DATA_DIR } from '../src/config.js';
 import { listFahrplanYearDirectories } from '../src/fahrplan.js';
-import { generateSiteIndices } from '../src/site-index.js';
+import { publishDataDirectory } from '../src/publication.js';
 import type { Cancellation } from '../src/types.js';
 import { listFiles, readJsonFile, writeJsonFile } from '../src/utils/fs.js';
 import { bahnExpertProvider } from '../src/verification/bahn-expert-provider.js';
@@ -305,7 +305,7 @@ async function main(): Promise<void> {
   // The published indices summarise these verdicts, and the scraper generated them *before* this
   // script ran. Without this they would report the previous run's verdicts on every publish.
   if (options.write && summary.changedFiles > 0) {
-    await generateSiteIndices(DATA_DIR);
+    await publishDataDirectory(DATA_DIR);
   }
 
   for (const [source, health] of summary.sourceHealth) {

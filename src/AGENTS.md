@@ -17,6 +17,9 @@ Guidance in this file applies to `src/**` unless a deeper `AGENTS.md` overrides 
 4. Storage and indices (`src/storage.ts`, `src/site-index.ts`)
    - write `docs/<fahrplan-year>/<line>.json`
    - regenerate root/year HTML+JSON indices
+5. Publication (`src/publication.ts`)
+   - every tool that writes line files ends with `publishDataDirectory`, which derives `tripId` and
+     `articlePath` and rebuilds the indices; `loadExistingCancellations` drops the derived fields
 
 ## Domain Rules
 

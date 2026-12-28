@@ -53,6 +53,14 @@ jobs:
         if: always()
         run: npm run format
 
+      # A violation means consumers could break. The data is still committed, so nothing is lost,
+      # but the Pages upload below is skipped and the last valid state stays online.
+      - name: Validate against the consumer contract
+        id: validate
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        run: npm run validate-data
+
       - name: Commit and push changes
         if: always()
         run: |
@@ -69,14 +77,14 @@ jobs:
 
       # Publish docs/ to GitHub Pages. !cancelled() runs even when the scraper
       # reported errors so the good data committed above still goes live; only a
-      # cancelled run skips publishing.
+      # cancelled run or a contract violation skips publishing.
       - name: Configure Pages
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && steps.validate.outcome == 'success' }}
         uses: actions/configure-pages@v6
 
       - name: Upload Pages artifact
         id: upload-pages
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && steps.validate.outcome == 'success' }}
         uses: actions/upload-pages-artifact@v5
         with:
           path: docs
@@ -116,6 +124,12 @@ jobs:
         run: |
           echo "The scraper reported a system failure (see 'Run scraper')."
           echo "Data that could be stored was still committed above."
+          exit 1
+
+      - name: Fail if data violates the consumer contract
+        if: ${{ !cancelled() && steps.validate.outcome != 'success' }}
+        run: |
+          echo "Published data violates docs/schemas/v1; the site was not updated."
           exit 1
 
   # Deploy in its own job, as GitHub's Pages starter workflows do. deploy-pages@v5 has no

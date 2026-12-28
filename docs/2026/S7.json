@@ -11,7 +11,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_259951",
     "capturedAt": "2025-12-15T04:36:48.419Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-15_85553_0508"
   },
   {
     "line": "S7",
@@ -25,7 +26,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_259951",
     "capturedAt": "2025-12-15T04:36:48.419Z",
     "cause": "unknown",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-15_85473_0617"
   },
   {
     "line": "S7",
@@ -39,7 +41,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_260235",
     "capturedAt": "2025-12-19T21:21:10.626Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-19_85580_1725"
   },
   {
     "line": "S7",
@@ -53,7 +56,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_260235",
     "capturedAt": "2025-12-19T21:21:10.626Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-19_85585_1813"
   },
   {
     "line": "S7",
@@ -67,7 +71,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_260235",
     "capturedAt": "2025-12-19T21:21:10.626Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-19_85586_1955"
   },
   {
     "line": "S7",
@@ -81,7 +86,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_260718",
     "capturedAt": "2025-12-30T08:24:22.414Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-30_85571_1113"
   },
   {
     "line": "S7",
@@ -95,7 +101,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_260718",
     "capturedAt": "2025-12-30T08:24:22.414Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2025-12-30_85572_1233"
   },
   {
     "line": "S7",
@@ -109,7 +116,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_260865",
     "capturedAt": "2026-01-04T12:33:02.816Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-01-04_85575_1317"
   },
   {
     "line": "S7",
@@ -123,7 +131,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_260865",
     "capturedAt": "2026-01-04T12:33:02.816Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-01-04_85576_1433"
   },
   {
     "line": "S7",
@@ -137,7 +146,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_260865",
     "capturedAt": "2026-01-04T12:33:02.816Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-01-04_85583_1717"
   },
   {
     "line": "S7",
@@ -151,7 +161,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_260865",
     "capturedAt": "2026-01-04T12:33:02.816Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-01-04_85584_1833"
   },
   {
     "line": "S7",
@@ -165,7 +176,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_260865",
     "capturedAt": "2026-01-04T16:19:46.452Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-01-04_85590_2335"
   },
   {
     "line": "S7",
@@ -179,7 +191,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_261151",
     "capturedAt": "2026-01-09T08:25:10.206Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-01-09_85567_0912"
   },
   {
     "line": "S7",
@@ -193,7 +206,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_261151",
     "capturedAt": "2026-01-09T08:25:10.206Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-01-09_85568_1033"
   },
   {
     "line": "S7",
@@ -207,7 +221,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_261868",
     "capturedAt": "2026-01-23T08:25:19.063Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-01-23_85557_0615"
   },
   {
     "line": "S7",
@@ -221,7 +236,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_261868",
     "capturedAt": "2026-01-23T08:25:19.063Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-01-23_85507_0700"
   },
   {
     "line": "S7",
@@ -235,7 +251,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_262457",
     "capturedAt": "2026-02-02T12:51:16.906Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-02-02_85572_1325"
   },
   {
     "line": "S7",
@@ -249,7 +266,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_262457",
     "capturedAt": "2026-02-02T12:51:16.906Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-02-02_85577_1417"
   },
   {
     "line": "S7",
@@ -263,7 +281,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_262505",
     "capturedAt": "2026-02-03T05:13:15.249Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-02-03_85553_0516"
   },
   {
     "line": "S7",
@@ -277,7 +296,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_262505",
     "capturedAt": "2026-02-03T05:13:15.249Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-02-03_85473_0617"
   },
   {
     "line": "S7",
@@ -291,7 +311,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_262788",
     "capturedAt": "2026-02-07T16:24:54.804Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-02-07_85574_1421"
   },
   {
     "line": "S7",
@@ -305,7 +326,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_262788",
     "capturedAt": "2026-02-07T16:24:54.804Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-02-07_85579_1513"
   },
   {
     "line": "S7",
@@ -319,7 +341,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_262788",
     "capturedAt": "2026-02-07T16:24:54.804Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-02-07_85580_1633"
   },
   {
     "line": "S7",
@@ -333,7 +356,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_262788",
     "capturedAt": "2026-02-07T16:24:54.804Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-02-07_85585_1813"
   },
   {
     "line": "S7",
@@ -347,7 +371,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_262971",
     "capturedAt": "2026-02-10T05:25:20.909Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-02-10_85557_0557"
   },
   {
     "line": "S7",
@@ -361,7 +386,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_262971",
     "capturedAt": "2026-02-10T05:25:20.909Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-02-10_85507_0700"
   },
   {
     "line": "S7",
@@ -375,7 +401,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_264005",
     "capturedAt": "2026-02-23T16:52:01.998Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-02-23_85585_1831"
   },
   {
     "line": "S7",
@@ -389,7 +416,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_264005",
     "capturedAt": "2026-02-23T16:52:01.998Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-02-23_85586_1955"
   },
   {
     "line": "S7",
@@ -403,7 +431,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_264120",
     "capturedAt": "2026-02-25T17:03:59.822Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-02-25_85583_1717"
   },
   {
     "line": "S7",
@@ -417,7 +446,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_264274",
     "capturedAt": "2026-02-26T20:32:26.276Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-02-26_85590_2310"
   },
   {
     "line": "S7",
@@ -431,7 +461,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_265755",
     "capturedAt": "2026-03-20T08:35:43.416Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-03-20_85573_1217"
   },
   {
     "line": "S7",
@@ -445,7 +476,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_265755",
     "capturedAt": "2026-03-20T08:35:43.416Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-03-20_85574_1330"
   },
   {
     "line": "S7",
@@ -459,7 +491,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_265755",
     "capturedAt": "2026-03-20T08:35:43.416Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-03-20_85579_1633"
   },
   {
     "line": "S7",
@@ -473,7 +506,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_265755",
     "capturedAt": "2026-03-20T16:38:11.906Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-03-20_85585_1813"
   },
   {
     "line": "S7",
@@ -487,7 +521,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_265755",
     "capturedAt": "2026-03-20T16:38:11.906Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-03-20_85586_1955"
   },
   {
     "line": "S7",
@@ -501,7 +536,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_265901",
     "capturedAt": "2026-03-21T12:39:14.167Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-03-21_85574_1421"
   },
   {
     "line": "S7",
@@ -515,7 +551,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_265901",
     "capturedAt": "2026-03-21T12:39:14.167Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-03-21_85579_1517"
   },
   {
     "line": "S7",
@@ -529,7 +566,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_265901",
     "capturedAt": "2026-03-21T12:39:14.167Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-03-21_85580_1633"
   },
   {
     "line": "S7",
@@ -543,7 +581,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_265901",
     "capturedAt": "2026-03-21T12:39:14.167Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-03-21_85585_1817"
   },
   {
     "line": "S7",
@@ -557,7 +596,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_266109",
     "capturedAt": "2026-03-24T08:46:18.460Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-03-24_85567_0917"
   },
   {
     "line": "S7",
@@ -571,7 +611,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_266109",
     "capturedAt": "2026-03-24T08:46:18.460Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-03-24_85568_1033"
   },
   {
     "line": "S7",
@@ -585,7 +626,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_266181",
     "capturedAt": "2026-03-25T01:52:21.272Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-03-25_85557_0557"
   },
   {
     "line": "S7",
@@ -599,7 +641,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_266181",
     "capturedAt": "2026-03-25T01:52:21.272Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-03-25_85507_0700"
   },
   {
     "line": "S7",
@@ -613,7 +656,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_266181",
     "capturedAt": "2026-03-25T08:43:54.894Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-03-25_85571_1117"
   },
   {
     "line": "S7",
@@ -627,7 +671,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_266181",
     "capturedAt": "2026-03-25T08:43:54.894Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-03-25_85572_1233"
   },
   {
     "line": "S7",
@@ -641,7 +686,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_266349",
     "capturedAt": "2026-03-26T01:58:38.820Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-03-26_85557_0553"
   },
   {
     "line": "S7",
@@ -655,7 +701,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_266349",
     "capturedAt": "2026-03-26T01:58:38.820Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-03-26_85507_0700"
   },
   {
     "line": "S7",
@@ -669,7 +716,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_268230",
     "capturedAt": "2026-05-08T05:53:23.939Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-05-08_85563_0737"
   },
   {
     "line": "S7",
@@ -683,7 +731,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_268230",
     "capturedAt": "2026-05-08T05:53:23.939Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-05-08_85564_0833"
   },
   {
     "line": "S7",
@@ -697,7 +746,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_268230",
     "capturedAt": "2026-05-08T05:53:23.939Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-05-08_85569_1017"
   },
   {
     "line": "S7",
@@ -711,7 +761,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_268588",
     "capturedAt": "2026-05-15T17:24:18.066Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-05-15_85597_2217"
   },
   {
     "line": "S7",
@@ -725,7 +776,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_268588",
     "capturedAt": "2026-05-15T17:24:18.066Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-05-15_85590_2310"
   },
   {
     "line": "S7",
@@ -739,7 +791,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_269033",
     "capturedAt": "2026-05-24T02:49:47.304Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-05-23_85599_0824"
   },
   {
     "line": "S7",
@@ -753,7 +806,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_269343",
     "capturedAt": "2026-06-01T03:35:40.753Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-06-01_85557_0553"
   },
   {
     "line": "S7",
@@ -767,7 +821,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_269343",
     "capturedAt": "2026-06-01T03:35:40.753Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-06-01_85507_0700"
   },
   {
     "line": "S7",
@@ -781,7 +836,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_269949",
     "capturedAt": "2026-06-11T03:31:36.044Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-06-11_85573_1155"
   },
   {
     "line": "S7",
@@ -795,7 +851,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_269949",
     "capturedAt": "2026-06-11T03:31:36.044Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-06-11_85574_1330"
   },
   {
     "line": "S7",
@@ -809,7 +866,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_270233",
     "capturedAt": "2026-06-18T18:23:10.600Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-06-18_85585_1832"
   },
   {
     "line": "S7",
@@ -823,7 +881,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_270233",
     "capturedAt": "2026-06-18T18:23:10.600Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-06-18_85586_1955"
   },
   {
     "line": "S7",
@@ -837,7 +896,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_270410",
     "capturedAt": "2026-06-19T21:05:39.002Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-06-19_85591_2017"
   },
   {
     "line": "S7",
@@ -851,7 +911,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_270469",
     "capturedAt": "2026-06-20T13:51:34.485Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-06-20_85572_1325"
   },
   {
     "line": "S7",
@@ -865,7 +926,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_270469",
     "capturedAt": "2026-06-20T13:51:34.485Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-06-20_85577_1435"
   },
   {
     "line": "S7",
@@ -879,7 +941,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_270469",
     "capturedAt": "2026-06-20T13:51:34.485Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-06-20_85579_1456"
   },
   {
     "line": "S7",
@@ -893,7 +956,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_270469",
     "capturedAt": "2026-06-20T13:51:34.485Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-06-20_85576_1525"
   },
   {
     "line": "S7",
@@ -907,7 +971,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_270469",
     "capturedAt": "2026-06-20T13:51:34.485Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-06-20_85578_1533"
   },
   {
     "line": "S7",
@@ -921,7 +986,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_270469",
     "capturedAt": "2026-06-20T13:51:34.485Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-06-20_85581_1635"
   },
   {
     "line": "S7",
@@ -935,7 +1001,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_270469",
     "capturedAt": "2026-06-20T13:51:34.485Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-06-20_85583_1656"
   },
   {
     "line": "S7",
@@ -949,7 +1016,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_270469",
     "capturedAt": "2026-06-20T13:51:34.485Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-06-20_85582_1733"
   },
   {
     "line": "S7",
@@ -963,7 +1031,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_270644",
     "capturedAt": "2026-06-22T09:44:52.299Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-06-22_85571_1117"
   },
   {
     "line": "S7",
@@ -977,7 +1046,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_270644",
     "capturedAt": "2026-06-22T09:44:52.299Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-06-22_85572_1233"
   },
   {
     "line": "S7",
@@ -991,7 +1061,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_270910",
     "capturedAt": "2026-06-25T14:21:32.792Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-06-25_85576_1524"
   },
   {
     "line": "S7",
@@ -1005,7 +1076,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_270910",
     "capturedAt": "2026-06-25T14:21:32.792Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-06-25_85581_1611"
   },
   {
     "line": "S7",
@@ -1019,7 +1091,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_270910",
     "capturedAt": "2026-06-25T14:21:32.792Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-06-25_85582_1733"
   },
   {
     "line": "S7",
@@ -1033,7 +1106,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_270910",
     "capturedAt": "2026-06-25T14:21:32.792Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-06-25_85584_1915"
   },
   {
     "line": "S7",
@@ -1047,7 +1121,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_271224",
     "capturedAt": "2026-06-30T07:49:56.752Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-06-30_85553_0516"
   },
   {
     "line": "S7",
@@ -1061,7 +1136,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_271224",
     "capturedAt": "2026-06-30T07:49:56.752Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-06-30_85557_0557"
   },
   {
     "line": "S7",
@@ -1075,7 +1151,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_271224",
     "capturedAt": "2026-06-30T07:49:56.752Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-06-30_85473_0617"
   },
   {
     "line": "S7",
@@ -1089,7 +1166,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_271224",
     "capturedAt": "2026-06-30T07:49:56.752Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-06-30_85507_0700"
   },
   {
     "line": "S7",
@@ -1103,7 +1181,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_271224",
     "capturedAt": "2026-06-30T07:49:56.752Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-06-30_85516_0920"
   },
   {
     "line": "S7",
@@ -1117,7 +1196,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_271224",
     "capturedAt": "2026-06-30T07:49:56.752Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-06-30_85433_1115"
   },
   {
     "line": "S7",
@@ -1131,7 +1211,8 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_271560",
     "capturedAt": "2026-07-04T13:14:22.698Z",
     "cause": "operational",
-    "causeKeyword": null
+    "causeKeyword": null,
+    "tripId": "2026-07-04_85581_1632"
   },
   {
     "line": "S7",
@@ -1145,7 +1226,9 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_271661",
     "capturedAt": "2026-07-05T11:22:13.514Z",
     "cause": "operational",
-    "causeKeyword": "betriebsbedingt"
+    "causeKeyword": "betriebsbedingt",
+    "tripId": "2026-07-05_85577_1413",
+    "articlePath": "2026/articles/Nettro_CMS_271661.txt"
   },
   {
     "line": "S7",
@@ -1159,7 +1242,9 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_271661",
     "capturedAt": "2026-07-05T11:22:13.514Z",
     "cause": "operational",
-    "causeKeyword": "betriebsbedingt"
+    "causeKeyword": "betriebsbedingt",
+    "tripId": "2026-07-05_85578_1533",
+    "articlePath": "2026/articles/Nettro_CMS_271661.txt"
   },
   {
     "line": "S7",
@@ -1173,7 +1258,9 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_271972",
     "capturedAt": "2026-07-08T02:13:30.918Z",
     "cause": "personnel",
-    "causeKeyword": "fahrpersonal"
+    "causeKeyword": "fahrpersonal",
+    "tripId": "2026-07-08_85551_0455",
+    "articlePath": "2026/articles/Nettro_CMS_271972.txt"
   },
   {
     "line": "S7",
@@ -1187,7 +1274,9 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_271972",
     "capturedAt": "2026-07-08T02:13:30.918Z",
     "cause": "personnel",
-    "causeKeyword": "fahrpersonal"
+    "causeKeyword": "fahrpersonal",
+    "tripId": "2026-07-08_85595_0542",
+    "articlePath": "2026/articles/Nettro_CMS_271972.txt"
   },
   {
     "line": "S7",
@@ -1201,7 +1290,9 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_272130",
     "capturedAt": "2026-07-10T02:34:37.225Z",
     "cause": "personnel",
-    "causeKeyword": "fahrpersonal"
+    "causeKeyword": "fahrpersonal",
+    "tripId": "2026-07-10_85473_0617",
+    "articlePath": "2026/articles/Nettro_CMS_272130.txt"
   },
   {
     "line": "S7",
@@ -1215,7 +1306,9 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_272130",
     "capturedAt": "2026-07-10T07:30:43.786Z",
     "cause": "personnel",
-    "causeKeyword": "fahrpersonal"
+    "causeKeyword": "fahrpersonal",
+    "tripId": "2026-07-10_85567_0917",
+    "articlePath": "2026/articles/Nettro_CMS_272130.txt"
   },
   {
     "line": "S7",
@@ -1229,7 +1322,9 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_272130",
     "capturedAt": "2026-07-10T07:30:43.786Z",
     "cause": "personnel",
-    "causeKeyword": "fahrpersonal"
+    "causeKeyword": "fahrpersonal",
+    "tripId": "2026-07-10_85568_1033",
+    "articlePath": "2026/articles/Nettro_CMS_272130.txt"
   },
   {
     "line": "S7",
@@ -1243,7 +1338,9 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_272285",
     "capturedAt": "2026-07-11T13:08:13.173Z",
     "cause": "personnel",
-    "causeKeyword": "fahrpersonal"
+    "causeKeyword": "fahrpersonal",
+    "tripId": "2026-07-11_85574_1421",
+    "articlePath": "2026/articles/Nettro_CMS_272285.txt"
   },
   {
     "line": "S7",
@@ -1257,7 +1354,9 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_272285",
     "capturedAt": "2026-07-11T13:08:13.173Z",
     "cause": "personnel",
-    "causeKeyword": "fahrpersonal"
+    "causeKeyword": "fahrpersonal",
+    "tripId": "2026-07-11_85579_1517",
+    "articlePath": "2026/articles/Nettro_CMS_272285.txt"
   },
   {
     "line": "S7",
@@ -1271,7 +1370,9 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_272285",
     "capturedAt": "2026-07-11T13:08:13.173Z",
     "cause": "personnel",
-    "causeKeyword": "fahrpersonal"
+    "causeKeyword": "fahrpersonal",
+    "tripId": "2026-07-11_85580_1654",
+    "articlePath": "2026/articles/Nettro_CMS_272285.txt"
   },
   {
     "line": "S7",
@@ -1285,7 +1386,9 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_272285",
     "capturedAt": "2026-07-11T13:08:13.173Z",
     "cause": "personnel",
-    "causeKeyword": "fahrpersonal"
+    "causeKeyword": "fahrpersonal",
+    "tripId": "2026-07-11_85585_1817",
+    "articlePath": "2026/articles/Nettro_CMS_272285.txt"
   },
   {
     "line": "S7",
@@ -1299,7 +1402,9 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_272564",
     "capturedAt": "2026-07-16T06:12:46.984Z",
     "cause": "personnel",
-    "causeKeyword": "fahrpersonal"
+    "causeKeyword": "fahrpersonal",
+    "tripId": "2026-07-16_85557_0553",
+    "articlePath": "2026/articles/Nettro_CMS_272564.txt"
   },
   {
     "line": "S7",
@@ -1313,7 +1418,9 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_272564",
     "capturedAt": "2026-07-16T06:12:46.984Z",
     "cause": "personnel",
-    "causeKeyword": "fahrpersonal"
+    "causeKeyword": "fahrpersonal",
+    "tripId": "2026-07-16_85507_0700",
+    "articlePath": "2026/articles/Nettro_CMS_272564.txt"
   },
   {
     "line": "S7",
@@ -1327,7 +1434,9 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_273106",
     "capturedAt": "2026-07-21T06:24:04.101Z",
     "cause": "vehicle",
-    "causeKeyword": "fahrzeugstoerung"
+    "causeKeyword": "fahrzeugstoerung",
+    "tripId": "2026-07-21_85553_0516",
+    "articlePath": "2026/articles/Nettro_CMS_273106.txt"
   },
   {
     "line": "S7",
@@ -1341,7 +1450,9 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_273106",
     "capturedAt": "2026-07-21T06:24:04.101Z",
     "cause": "vehicle",
-    "causeKeyword": "fahrzeugstoerung"
+    "causeKeyword": "fahrzeugstoerung",
+    "tripId": "2026-07-21_85473_0617",
+    "articlePath": "2026/articles/Nettro_CMS_273106.txt"
   },
   {
     "line": "S7",
@@ -1355,7 +1466,9 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_273185",
     "capturedAt": "2026-07-27T07:10:14.321Z",
     "cause": "operational",
-    "causeKeyword": "betriebsablauf"
+    "causeKeyword": "betriebsablauf",
+    "tripId": "2026-07-23_85570_1228",
+    "articlePath": "2026/articles/Nettro_CMS_273185.txt"
   },
   {
     "line": "S7",
@@ -1369,7 +1482,9 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_273185",
     "capturedAt": "2026-07-27T07:10:14.321Z",
     "cause": "operational",
-    "causeKeyword": "betriebsablauf"
+    "causeKeyword": "betriebsablauf",
+    "tripId": "2026-07-23_85575_1317",
+    "articlePath": "2026/articles/Nettro_CMS_273185.txt"
   },
   {
     "line": "S7",
@@ -1383,7 +1498,9 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_273220",
     "capturedAt": "2026-07-24T02:12:51.887Z",
     "cause": "operational",
-    "causeKeyword": "betriebsbedingt"
+    "causeKeyword": "betriebsbedingt",
+    "tripId": "2026-07-24_85553_0516",
+    "articlePath": "2026/articles/Nettro_CMS_273220.txt"
   },
   {
     "line": "S7",
@@ -1397,7 +1514,9 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_273220",
     "capturedAt": "2026-07-24T02:12:51.887Z",
     "cause": "operational",
-    "causeKeyword": "betriebsbedingt"
+    "causeKeyword": "betriebsbedingt",
+    "tripId": "2026-07-24_85473_0617",
+    "articlePath": "2026/articles/Nettro_CMS_273220.txt"
   },
   {
     "line": "S7",
@@ -1411,7 +1530,9 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_273348",
     "capturedAt": "2026-07-27T02:30:15.698Z",
     "cause": "personnel",
-    "causeKeyword": "fahrpersonal"
+    "causeKeyword": "fahrpersonal",
+    "tripId": "2026-07-27_85557_0557",
+    "articlePath": "2026/articles/Nettro_CMS_273348.txt"
   },
   {
     "line": "S7",
@@ -1425,7 +1546,9 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_273348",
     "capturedAt": "2026-07-27T02:30:15.698Z",
     "cause": "personnel",
-    "causeKeyword": "fahrpersonal"
+    "causeKeyword": "fahrpersonal",
+    "tripId": "2026-07-27_85507_0700",
+    "articlePath": "2026/articles/Nettro_CMS_273348.txt"
   },
   {
     "line": "S7",
@@ -1439,7 +1562,9 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_273522",
     "capturedAt": "2026-07-29T02:08:31.174Z",
     "cause": "personnel",
-    "causeKeyword": "fahrpersonal"
+    "causeKeyword": "fahrpersonal",
+    "tripId": "2026-07-29_85551_0456",
+    "articlePath": "2026/articles/Nettro_CMS_273522.txt"
   },
   {
     "line": "S7",
@@ -1453,7 +1578,9 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_273522",
     "capturedAt": "2026-07-29T02:08:31.174Z",
     "cause": "personnel",
-    "causeKeyword": "fahrpersonal"
+    "causeKeyword": "fahrpersonal",
+    "tripId": "2026-07-29_85595_0542",
+    "articlePath": "2026/articles/Nettro_CMS_273522.txt"
   },
   {
     "line": "S7",
@@ -1467,7 +1594,9 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_273570",
     "capturedAt": "2026-07-30T01:57:58.130Z",
     "cause": "personnel",
-    "causeKeyword": "fahrpersonal"
+    "causeKeyword": "fahrpersonal",
+    "tripId": "2026-07-30_85551_0456",
+    "articlePath": "2026/articles/Nettro_CMS_273570.txt"
   },
   {
     "line": "S7",
@@ -1481,7 +1610,9 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_273570",
     "capturedAt": "2026-07-30T01:57:58.130Z",
     "cause": "personnel",
-    "causeKeyword": "fahrpersonal"
+    "causeKeyword": "fahrpersonal",
+    "tripId": "2026-07-30_85595_0545",
+    "articlePath": "2026/articles/Nettro_CMS_273570.txt"
   },
   {
     "line": "S7",
@@ -1495,7 +1626,9 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_273728",
     "capturedAt": "2026-07-31T11:41:44.172Z",
     "cause": "personnel",
-    "causeKeyword": "fahrpersonal"
+    "causeKeyword": "fahrpersonal",
+    "tripId": "2026-07-31_85567_0917",
+    "articlePath": "2026/articles/Nettro_CMS_273728.txt"
   },
   {
     "line": "S7",
@@ -1509,7 +1642,9 @@
     "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_273728",
     "capturedAt": "2026-07-31T11:41:44.172Z",
     "cause": "personnel",
-    "causeKeyword": "fahrpersonal"
+    "causeKeyword": "fahrpersonal",
+    "tripId": "2026-07-31_85568_1033",
+    "articlePath": "2026/articles/Nettro_CMS_273728.txt"
   },
   {
     "line": "S7",
@@ -1536,7 +1671,9 @@
       "journeyCancelledStops": 11,
       "journeyTrackedStops": 14,
       "trackedOutsideSegment": 14
-    }
+    },
+    "tripId": "2026-08-13_85568_1125",
+    "articlePath": "2026/articles/Nettro_CMS_274446.txt"
   },
   {
     "line": "S7",
@@ -1564,7 +1701,9 @@
       "journeyTrackedStops": 0,
       "trackedOutsideSegment": 0,
       "journeyCancelled": true
-    }
+    },
+    "tripId": "2026-08-13_85573_1217",
+    "articlePath": "2026/articles/Nettro_CMS_274446.txt"
   },
   {
     "line": "S7",
@@ -1591,7 +1730,9 @@
       "journeyCancelledStops": 14,
       "journeyTrackedStops": 11,
       "trackedOutsideSegment": 11
-    }
+    },
+    "tripId": "2026-08-13_85574_1330",
+    "articlePath": "2026/articles/Nettro_CMS_274446.txt"
   },
   {
     "line": "S7",
@@ -1619,7 +1760,9 @@
       "journeyTrackedStops": 0,
       "trackedOutsideSegment": 0,
       "journeyCancelled": true
-    }
+    },
+    "tripId": "2026-08-13_85585_1817",
+    "articlePath": "2026/articles/Nettro_CMS_274446.txt"
   },
   {
     "line": "S7",
@@ -1648,7 +1791,9 @@
       "trackedOutsideSegment": 0,
       "journeyCancelled": true,
       "feedLine": "S71"
-    }
+    },
+    "tripId": "2026-08-13_85586_1955",
+    "articlePath": "2026/articles/Nettro_CMS_274446.txt"
   },
   {
     "line": "S7",
@@ -1679,7 +1824,9 @@
       "journeyCancelled": true,
       "journeyId": "20260826-d063db50-17c3-3e8c-b5c0-39101dca3b9a",
       "feedLine": "E"
-    }
+    },
+    "tripId": "2026-08-26_80721_0755",
+    "articlePath": "2026/articles/Nettro_CMS_275163.txt"
   },
   {
     "line": "S7",
@@ -1709,7 +1856,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20260826-fe540fb7-58ad-3e06-af5d-78da1732c30e"
-    }
+    },
+    "tripId": "2026-08-26_85565_0816",
+    "articlePath": "2026/articles/Nettro_CMS_275163.txt"
   },
   {
     "line": "S7",
@@ -1739,7 +1888,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20260826-c66ec6a1-92c8-3147-a9a1-780332a8bc5a"
-    }
+    },
+    "tripId": "2026-08-26_85566_0933",
+    "articlePath": "2026/articles/Nettro_CMS_275163.txt"
   },
   {
     "line": "S7",
@@ -1769,7 +1920,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20260828-e4e9bff8-d930-34de-a826-215d6e24c024"
-    }
+    },
+    "tripId": "2026-08-28_85571_1113",
+    "articlePath": "2026/articles/Nettro_CMS_275337.txt"
   },
   {
     "line": "S7",
@@ -1799,7 +1952,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20260828-d152eabd-9887-3606-93e7-ff9b0e836337"
-    }
+    },
+    "tripId": "2026-08-28_85572_1233",
+    "articlePath": "2026/articles/Nettro_CMS_275337.txt"
   },
   {
     "line": "S7",
@@ -1830,7 +1985,9 @@
       "journeyCancelled": true,
       "journeyId": "20260829-e9458a69-6235-36de-88ef-68fdaf18040d",
       "feedLine": "E"
-    }
+    },
+    "tripId": "2026-08-29_80709_0805",
+    "articlePath": "2026/articles/Nettro_CMS_275412.txt"
   },
   {
     "line": "S7",
@@ -1860,7 +2017,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20260829-13ccc5f5-493e-38fb-8bb8-74ecce6d36bb"
-    }
+    },
+    "tripId": "2026-08-29_85599_0824",
+    "articlePath": "2026/articles/Nettro_CMS_275412.txt"
   },
   {
     "line": "S7",
@@ -1890,7 +2049,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20260829-c66ec6a1-92c8-3147-a9a1-780332a8bc5a"
-    }
+    },
+    "tripId": "2026-08-29_85566_0933",
+    "articlePath": "2026/articles/Nettro_CMS_275412.txt"
   },
   {
     "line": "S7",
@@ -1919,7 +2080,9 @@
       "trackedOutsideSegment": 13,
       "trackedAdjacentStops": 1,
       "journeyId": "20260829-e4e9bff8-d930-34de-a826-215d6e24c024"
-    }
+    },
+    "tripId": "2026-08-29_85571_1117",
+    "articlePath": "2026/articles/Nettro_CMS_275412.txt"
   },
   {
     "line": "S7",
@@ -1949,7 +2112,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20260829-e38b756e-4bcf-32f0-b37d-d43bb7935eee"
-    }
+    },
+    "tripId": "2026-08-29_85579_1517",
+    "articlePath": "2026/articles/Nettro_CMS_275428.txt"
   },
   {
     "line": "S7",
@@ -1979,7 +2144,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20260829-18ddad2c-1a60-35ac-ab78-ed631e727db4"
-    }
+    },
+    "tripId": "2026-08-29_85580_1633",
+    "articlePath": "2026/articles/Nettro_CMS_275428.txt"
   },
   {
     "line": "S7",
@@ -2009,7 +2176,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20260830-2be5c6b0-8c3f-33c1-82ff-83b5c593aa31"
-    }
+    },
+    "tripId": "2026-08-30_85569_1017",
+    "articlePath": "2026/articles/Nettro_CMS_275454.txt"
   },
   {
     "line": "S7",
@@ -2039,7 +2208,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20260830-2738667f-0490-3050-a2a8-6e82e9a53ac8"
-    }
+    },
+    "tripId": "2026-08-30_85570_1133",
+    "articlePath": "2026/articles/Nettro_CMS_275454.txt"
   },
   {
     "line": "S7",
@@ -2069,7 +2240,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20260830-928eacfc-888c-308f-82b0-bca4919c3b7e"
-    }
+    },
+    "tripId": "2026-08-30_85575_1317",
+    "articlePath": "2026/articles/Nettro_CMS_275454.txt"
   },
   {
     "line": "S7",
@@ -2099,7 +2272,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20260830-2161af7f-b9ed-32f5-af38-993ef8646527"
-    }
+    },
+    "tripId": "2026-08-30_85576_1433",
+    "articlePath": "2026/articles/Nettro_CMS_275454.txt"
   },
   {
     "line": "S7",
@@ -2129,7 +2304,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20260830-d2a1e0c0-d641-3ce7-8258-4788d4535b85"
-    }
+    },
+    "tripId": "2026-08-30_85583_1717",
+    "articlePath": "2026/articles/Nettro_CMS_275454.txt"
   },
   {
     "line": "S7",
@@ -2159,7 +2336,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20260830-9d0714cc-6955-3e06-a78f-97c5b716f241"
-    }
+    },
+    "tripId": "2026-08-30_85584_1833",
+    "articlePath": "2026/articles/Nettro_CMS_275454.txt"
   },
   {
     "line": "S7",
@@ -2189,7 +2368,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20260902-95441814-6892-3104-ac6c-54d00386e075"
-    }
+    },
+    "tripId": "2026-09-02_85557_0557",
+    "articlePath": "2026/articles/Nettro_CMS_275649.txt"
   },
   {
     "line": "S7",
@@ -2218,7 +2399,9 @@
       "trackedOutsideSegment": 0,
       "trackedAdjacentStops": 0,
       "journeyId": "20260902-dd2b2e57-8092-3f7b-89fa-2a59b2cec35a"
-    }
+    },
+    "tripId": "2026-09-02_85507_0700",
+    "articlePath": "2026/articles/Nettro_CMS_275649.txt"
   },
   {
     "line": "S7",
@@ -2284,7 +2467,9 @@
         }
       },
       "agreement": "single-source"
-    }
+    },
+    "tripId": "2026-09-03_85551_0417",
+    "articlePath": "2026/articles/Nettro_CMS_275825.txt"
   },
   {
     "line": "S7",
@@ -2313,7 +2498,9 @@
       "trackedOutsideSegment": 0,
       "trackedAdjacentStops": 0,
       "journeyId": "20260903-52eaa9aa-a90a-38cf-a953-b0bb92cf9e69"
-    }
+    },
+    "tripId": "2026-09-03_85595_0544",
+    "articlePath": "2026/articles/Nettro_CMS_275825.txt"
   },
   {
     "line": "S7",
@@ -2379,7 +2566,9 @@
         }
       },
       "agreement": "single-source"
-    }
+    },
+    "tripId": "2026-09-12_85585_1817",
+    "articlePath": "2026/articles/Nettro_CMS_276286.txt"
   },
   {
     "line": "S7",
@@ -2410,7 +2599,9 @@
       "journeyCancelled": true,
       "journeyId": "20260912-4da3dde5-24f2-3175-ab52-1a5bc478fcd1",
       "feedLine": "S71"
-    }
+    },
+    "tripId": "2026-09-12_85586_1955",
+    "articlePath": "2026/articles/Nettro_CMS_276286.txt"
   },
   {
     "line": "S7",
@@ -2440,7 +2631,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20260913-62c5fbda-6d50-3719-85d4-ad7eaca4ad93"
-    }
+    },
+    "tripId": "2026-09-13_85573_1217",
+    "articlePath": "2026/articles/Nettro_CMS_276347.txt"
   },
   {
     "line": "S7",
@@ -2470,7 +2663,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20260913-e9a95f61-ed94-3b83-b6ce-e48c7dba8de2"
-    }
+    },
+    "tripId": "2026-09-13_85574_1330",
+    "articlePath": "2026/articles/Nettro_CMS_276347.txt"
   },
   {
     "line": "S7",
@@ -2500,7 +2695,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20260913-bcab7eba-c0fb-3cf9-8b8f-759b48711054"
-    }
+    },
+    "tripId": "2026-09-13_85579_1517",
+    "articlePath": "2026/articles/Nettro_CMS_276347.txt"
   },
   {
     "line": "S7",
@@ -2530,7 +2727,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20260913-18ddad2c-1a60-35ac-ab78-ed631e727db4"
-    }
+    },
+    "tripId": "2026-09-13_85580_1633",
+    "articlePath": "2026/articles/Nettro_CMS_276347.txt"
   },
   {
     "line": "S7",
@@ -2596,7 +2795,9 @@
         }
       },
       "agreement": "single-source"
-    }
+    },
+    "tripId": "2026-09-16_85473_0617",
+    "articlePath": "2026/articles/Nettro_CMS_276606.txt"
   },
   {
     "line": "S7",
@@ -2626,7 +2827,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20260917-b39a69e8-cd3c-3cfe-b854-1372e768d740"
-    }
+    },
+    "tripId": "2026-09-17_85557_0554",
+    "articlePath": "2026/articles/Nettro_CMS_276680.txt"
   },
   {
     "line": "S7",
@@ -2691,7 +2894,9 @@
         }
       },
       "agreement": "single-source"
-    }
+    },
+    "tripId": "2026-09-17_85507_0700",
+    "articlePath": "2026/articles/Nettro_CMS_276680.txt"
   },
   {
     "line": "S7",
@@ -2755,7 +2960,9 @@
         }
       },
       "agreement": "single-source"
-    }
+    },
+    "tripId": "2026-09-24_85576_1525",
+    "articlePath": "2026/articles/Nettro_CMS_277119.txt"
   },
   {
     "line": "S7",
@@ -2821,7 +3028,9 @@
         }
       },
       "agreement": "single-source"
-    }
+    },
+    "tripId": "2026-09-24_85581_1613",
+    "articlePath": "2026/articles/Nettro_CMS_277119.txt"
   },
   {
     "line": "S7",
@@ -2885,7 +3094,9 @@
         }
       },
       "agreement": "single-source"
-    }
+    },
+    "tripId": "2026-09-24_85582_1733",
+    "articlePath": "2026/articles/Nettro_CMS_277119.txt"
   },
   {
     "line": "S7",
@@ -2951,7 +3162,9 @@
         }
       },
       "agreement": "single-source"
-    }
+    },
+    "tripId": "2026-09-25_85577_1413",
+    "articlePath": "2026/articles/Nettro_CMS_277256.txt"
   },
   {
     "line": "S7",
@@ -3017,7 +3230,9 @@
         }
       },
       "agreement": "single-source"
-    }
+    },
+    "tripId": "2026-09-25_85578_1533",
+    "articlePath": "2026/articles/Nettro_CMS_277256.txt"
   },
   {
     "line": "S7",
@@ -3046,7 +3261,9 @@
       "trackedOutsideSegment": 11,
       "trackedAdjacentStops": 2,
       "journeyId": "20260926-e38b756e-4bcf-32f0-b37d-d43bb7935eee"
-    }
+    },
+    "tripId": "2026-09-26_85579_1535",
+    "articlePath": "2026/articles/Nettro_CMS_277380.txt"
   },
   {
     "line": "S7",
@@ -3076,7 +3293,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20260926-18ddad2c-1a60-35ac-ab78-ed631e727db4"
-    }
+    },
+    "tripId": "2026-09-26_85580_1633",
+    "articlePath": "2026/articles/Nettro_CMS_277380.txt"
   },
   {
     "line": "S7",
@@ -3105,7 +3324,9 @@
       "trackedOutsideSegment": 13,
       "trackedAdjacentStops": 1,
       "journeyId": "20260926-2a73a420-bfc2-30b2-bb40-cf07544033a4"
-    }
+    },
+    "tripId": "2026-09-26_85582_1824",
+    "articlePath": "2026/articles/Nettro_CMS_277380.txt"
   },
   {
     "line": "S7",
@@ -3135,7 +3356,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20260926-de94b9cd-9007-34b3-bd93-9eff10fd5537"
-    }
+    },
+    "tripId": "2026-09-26_85589_1917",
+    "articlePath": "2026/articles/Nettro_CMS_277380.txt"
   },
   {
     "line": "S7",
@@ -3166,7 +3389,9 @@
       "journeyCancelled": true,
       "journeyId": "20260926-fca3dddb-dea8-39ab-83d7-644858611556",
       "feedLine": "S71"
-    }
+    },
+    "tripId": "2026-09-26_85588_2055",
+    "articlePath": "2026/articles/Nettro_CMS_277380.txt"
   },
   {
     "line": "S7",
@@ -3196,7 +3421,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20260927-e38b756e-4bcf-32f0-b37d-d43bb7935eee"
-    }
+    },
+    "tripId": "2026-09-27_85579_1517",
+    "articlePath": "2026/articles/Nettro_CMS_277503.txt"
   },
   {
     "line": "S7",
@@ -3226,7 +3453,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20260927-18ddad2c-1a60-35ac-ab78-ed631e727db4"
-    }
+    },
+    "tripId": "2026-09-27_85580_1633",
+    "articlePath": "2026/articles/Nettro_CMS_277503.txt"
   },
   {
     "line": "S7",
@@ -3256,7 +3485,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20260929-1a015b3f-0184-3939-aeec-80df5f643dce"
-    }
+    },
+    "tripId": "2026-09-29_85597_2217",
+    "articlePath": "2026/articles/Nettro_CMS_277663.txt"
   },
   {
     "line": "S7",
@@ -3286,7 +3517,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20260929-ddafbbb9-737f-3d1c-8413-4c4bef590ffd"
-    }
+    },
+    "tripId": "2026-09-29_85590_2310",
+    "articlePath": "2026/articles/Nettro_CMS_277663.txt"
   },
   {
     "line": "S7",
@@ -3315,7 +3548,9 @@
       "trackedOutsideSegment": 6,
       "trackedAdjacentStops": 2,
       "journeyId": "20261001-17a1a242-f532-32ec-9994-8cf0e43898ca"
-    }
+    },
+    "tripId": "2026-10-01_85551_0456",
+    "articlePath": "2026/articles/Nettro_CMS_277898.txt"
   },
   {
     "line": "S7",
@@ -3345,7 +3580,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261001-52eaa9aa-a90a-38cf-a953-b0bb92cf9e69"
-    }
+    },
+    "tripId": "2026-10-01_85595_0544",
+    "articlePath": "2026/articles/Nettro_CMS_277898.txt"
   },
   {
     "line": "S7",
@@ -3375,7 +3612,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261002-95441814-6892-3104-ac6c-54d00386e075"
-    }
+    },
+    "tripId": "2026-10-02_85557_0557",
+    "articlePath": "2026/articles/Nettro_CMS_278029.txt"
   },
   {
     "line": "S7",
@@ -3405,7 +3644,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261002-dd2b2e57-8092-3f7b-89fa-2a59b2cec35a"
-    }
+    },
+    "tripId": "2026-10-02_85507_0700",
+    "articlePath": "2026/articles/Nettro_CMS_278029.txt"
   },
   {
     "line": "S7",
@@ -3434,7 +3675,9 @@
       "trackedOutsideSegment": 6,
       "trackedAdjacentStops": 2,
       "journeyId": "20261008-17a1a242-f532-32ec-9994-8cf0e43898ca"
-    }
+    },
+    "tripId": "2026-10-08_85551_0456",
+    "articlePath": "2026/articles/Nettro_CMS_278316.txt"
   },
   {
     "line": "S7",
@@ -3464,7 +3707,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261008-52eaa9aa-a90a-38cf-a953-b0bb92cf9e69"
-    }
+    },
+    "tripId": "2026-10-08_85595_0544",
+    "articlePath": "2026/articles/Nettro_CMS_278316.txt"
   },
   {
     "line": "S7",
@@ -3493,7 +3738,9 @@
       "trackedOutsideSegment": 34,
       "trackedAdjacentStops": 0,
       "journeyId": "20261008-51a3bdad-2ea4-3dbe-b834-2ea7af2fe01e"
-    }
+    },
+    "tripId": "2026-10-08_85473_0617",
+    "articlePath": "2026/articles/Nettro_CMS_278316.txt"
   },
   {
     "line": "S7",
@@ -3523,7 +3770,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261008-f21794ce-0c5f-3652-8ce6-6dcbab181616"
-    }
+    },
+    "tripId": "2026-10-08_85573_1217",
+    "articlePath": "2026/articles/Nettro_CMS_278316.txt"
   },
   {
     "line": "S7",
@@ -3553,7 +3802,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261008-e9a95f61-ed94-3b83-b6ce-e48c7dba8de2"
-    }
+    },
+    "tripId": "2026-10-08_85574_1330",
+    "articlePath": "2026/articles/Nettro_CMS_278316.txt"
   },
   {
     "line": "S7",
@@ -3583,7 +3834,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261008-1a015b3f-0184-3939-aeec-80df5f643dce"
-    }
+    },
+    "tripId": "2026-10-08_85597_2213",
+    "articlePath": "2026/articles/Nettro_CMS_278316.txt"
   },
   {
     "line": "S7",
@@ -3613,7 +3866,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261008-ddafbbb9-737f-3d1c-8413-4c4bef590ffd"
-    }
+    },
+    "tripId": "2026-10-08_85590_2310",
+    "articlePath": "2026/articles/Nettro_CMS_278316.txt"
   },
   {
     "line": "S7",
@@ -3643,7 +3898,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261009-95441814-6892-3104-ac6c-54d00386e075"
-    }
+    },
+    "tripId": "2026-10-09_85557_0557",
+    "articlePath": "2026/articles/Nettro_CMS_278419.txt"
   },
   {
     "line": "S7",
@@ -3672,7 +3929,9 @@
       "trackedOutsideSegment": 34,
       "trackedAdjacentStops": 0,
       "journeyId": "20261009-51a3bdad-2ea4-3dbe-b834-2ea7af2fe01e"
-    }
+    },
+    "tripId": "2026-10-09_85473_0617",
+    "articlePath": "2026/articles/Nettro_CMS_278419.txt"
   },
   {
     "line": "S7",
@@ -3702,7 +3961,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261009-dd2b2e57-8092-3f7b-89fa-2a59b2cec35a"
-    }
+    },
+    "tripId": "2026-10-09_85507_0700",
+    "articlePath": "2026/articles/Nettro_CMS_278419.txt"
   },
   {
     "line": "S7",
@@ -3732,7 +3993,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261010-89b64ba6-4288-33b7-a162-6daba9ecbffc"
-    }
+    },
+    "tripId": "2026-10-10_85582_1802",
+    "articlePath": "2026/articles/Nettro_CMS_278491.txt"
   },
   {
     "line": "S7",
@@ -3762,7 +4025,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261010-cfe7fceb-b7ca-373b-8d7f-ccc0128d80dd"
-    }
+    },
+    "tripId": "2026-10-10_85589_1917",
+    "articlePath": "2026/articles/Nettro_CMS_278491.txt"
   },
   {
     "line": "S7",
@@ -3792,7 +4057,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261107-de94b9cd-9007-34b3-bd93-9eff10fd5537"
-    }
+    },
+    "tripId": "2026-11-07_85589_1917",
+    "articlePath": "2026/articles/Nettro_CMS_280068.txt"
   },
   {
     "line": "S7",
@@ -3823,7 +4090,9 @@
       "journeyCancelled": true,
       "journeyId": "20261107-fca3dddb-dea8-39ab-83d7-644858611556",
       "feedLine": "S71"
-    }
+    },
+    "tripId": "2026-11-07_85588_2055",
+    "articlePath": "2026/articles/Nettro_CMS_280068.txt"
   },
   {
     "line": "S7",
@@ -3852,7 +4121,9 @@
       "trackedOutsideSegment": 13,
       "trackedAdjacentStops": 1,
       "journeyId": "20261113-2738667f-0490-3050-a2a8-6e82e9a53ac8"
-    }
+    },
+    "tripId": "2026-11-13_85570_1225",
+    "articlePath": "2026/articles/Nettro_CMS_280401.txt"
   },
   {
     "line": "S7",
@@ -3882,7 +4153,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261113-928eacfc-888c-308f-82b0-bca4919c3b7e"
-    }
+    },
+    "tripId": "2026-11-13_85575_1317",
+    "articlePath": "2026/articles/Nettro_CMS_280401.txt"
   },
   {
     "line": "S7",
@@ -3911,7 +4184,9 @@
       "trackedOutsideSegment": 11,
       "trackedAdjacentStops": 2,
       "journeyId": "20261113-2161af7f-b9ed-32f5-af38-993ef8646527"
-    }
+    },
+    "tripId": "2026-11-13_85576_1433",
+    "articlePath": "2026/articles/Nettro_CMS_280401.txt"
   },
   {
     "line": "S7",
@@ -3941,7 +4216,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261118-95441814-6892-3104-ac6c-54d00386e075"
-    }
+    },
+    "tripId": "2026-11-18_85557_0553",
+    "articlePath": "2026/articles/Nettro_CMS_280718.txt"
   },
   {
     "line": "S7",
@@ -3971,7 +4248,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261118-dd2b2e57-8092-3f7b-89fa-2a59b2cec35a"
-    }
+    },
+    "tripId": "2026-11-18_85507_0700",
+    "articlePath": "2026/articles/Nettro_CMS_280718.txt"
   },
   {
     "line": "S7",
@@ -4001,7 +4280,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261120-95441814-6892-3104-ac6c-54d00386e075"
-    }
+    },
+    "tripId": "2026-11-20_85557_0553",
+    "articlePath": "2026/articles/Nettro_CMS_280898.txt"
   },
   {
     "line": "S7",
@@ -4031,7 +4312,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261120-dd2b2e57-8092-3f7b-89fa-2a59b2cec35a"
-    }
+    },
+    "tripId": "2026-11-20_85507_0700",
+    "articlePath": "2026/articles/Nettro_CMS_280898.txt"
   },
   {
     "line": "S7",
@@ -4060,7 +4343,9 @@
       "trackedOutsideSegment": 13,
       "trackedAdjacentStops": 1,
       "journeyId": "20261121-d152eabd-9887-3606-93e7-ff9b0e836337"
-    }
+    },
+    "tripId": "2026-11-21_85572_1323",
+    "articlePath": "2026/articles/Nettro_CMS_281049.txt"
   },
   {
     "line": "S7",
@@ -4089,7 +4374,9 @@
       "trackedOutsideSegment": 13,
       "trackedAdjacentStops": 1,
       "journeyId": "20261121-fd03fc90-36e9-3e18-9574-b598dfa18a74"
-    }
+    },
+    "tripId": "2026-11-21_85577_1417",
+    "articlePath": "2026/articles/Nettro_CMS_281049.txt"
   },
   {
     "line": "S7",
@@ -4118,7 +4405,9 @@
       "trackedOutsideSegment": 13,
       "trackedAdjacentStops": 1,
       "journeyId": "20261121-e9a95f61-ed94-3b83-b6ce-e48c7dba8de2"
-    }
+    },
+    "tripId": "2026-11-21_85574_1423",
+    "articlePath": "2026/articles/Nettro_CMS_281049.txt"
   },
   {
     "line": "S7",
@@ -4148,7 +4437,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261121-e38b756e-4bcf-32f0-b37d-d43bb7935eee"
-    }
+    },
+    "tripId": "2026-11-21_85579_1517",
+    "articlePath": "2026/articles/Nettro_CMS_281049.txt"
   },
   {
     "line": "S7",
@@ -4178,7 +4469,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261121-18ddad2c-1a60-35ac-ab78-ed631e727db4"
-    }
+    },
+    "tripId": "2026-11-21_85580_1633",
+    "articlePath": "2026/articles/Nettro_CMS_281049.txt"
   },
   {
     "line": "S7",
@@ -4208,6 +4501,8 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261121-569822d2-df35-3685-9101-85bea5f9792d"
-    }
+    },
+    "tripId": "2026-11-21_85585_1817",
+    "articlePath": "2026/articles/Nettro_CMS_281049.txt"
   }
 ]

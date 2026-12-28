@@ -29,6 +29,7 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "lint": "npm run type-check && npm run format:check",
+    "validate-data": "tsx scripts/validate-published-data.ts",
     "verify-trips": "tsx scripts/verify-trips.ts"
   },
   "dependencies": {
@@ -37,6 +38,7 @@
   "devDependencies": {
     "@types/node": "^26.6.11",
     "@types/xml2js": "^0.4.14",
+    "ajv": "^8.21.0",
     "c8": "^12.0.0",
     "fflate": "^0.8.3",
     "prettier": "^3.10.1",

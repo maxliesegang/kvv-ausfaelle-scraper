@@ -27,7 +27,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261217-7de11a0c-a9d3-3dbf-a72f-d08e536f40ea"
-    }
+    },
+    "tripId": "2026-12-17_85069_1347",
+    "articlePath": "2027/articles/Nettro_CMS_283123.txt"
   },
   {
     "line": "S6",
@@ -92,7 +94,9 @@
         }
       },
       "agreement": "single-source"
-    }
+    },
+    "tripId": "2026-12-17_850752_1535",
+    "articlePath": "2027/articles/Nettro_CMS_283123.txt"
   },
   {
     "line": "S6",
@@ -122,7 +126,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261217-21b6c788-e74c-3cd1-b3f0-ab67eb6ef9b0"
-    }
+    },
+    "tripId": "2026-12-17_85087_1847",
+    "articlePath": "2027/articles/Nettro_CMS_283123.txt"
   },
   {
     "line": "S6",
@@ -152,7 +158,9 @@
       "trackedAdjacentStops": 2,
       "journeyId": "20261218-01ba6e75-0130-3575-b7d1-6d8aa1d6ffed",
       "feedLine": "S5"
-    }
+    },
+    "tripId": "2026-12-18_85071_1417",
+    "articlePath": "2027/articles/Nettro_CMS_283323.txt"
   },
   {
     "line": "S6",
@@ -181,7 +189,9 @@
       "trackedOutsideSegment": 21,
       "trackedAdjacentStops": 2,
       "journeyId": "20261218-4111adb2-466e-3509-ba83-c09a5fd13e34"
-    }
+    },
+    "tripId": "2026-12-18_85070_1505",
+    "articlePath": "2027/articles/Nettro_CMS_283323.txt"
   },
   {
     "line": "S6",
@@ -211,7 +221,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261218-404ad30a-20a5-3f64-8d86-10ffa56035a5"
-    }
+    },
+    "tripId": "2026-12-18_85072_1535",
+    "articlePath": "2027/articles/Nettro_CMS_283323.txt"
   },
   {
     "line": "S6",
@@ -241,7 +253,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261218-fa5d865a-e538-316a-9832-0ec6035f57dc"
-    }
+    },
+    "tripId": "2026-12-18_85079_1647",
+    "articlePath": "2027/articles/Nettro_CMS_283323.txt"
   },
   {
     "line": "S6",
@@ -271,7 +285,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261218-b607575b-df86-3963-a581-031df1e74845"
-    }
+    },
+    "tripId": "2026-12-18_85080_1735",
+    "articlePath": "2027/articles/Nettro_CMS_283323.txt"
   },
   {
     "line": "S6",
@@ -301,6 +317,8 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261218-21b6c788-e74c-3cd1-b3f0-ab67eb6ef9b0"
-    }
+    },
+    "tripId": "2026-12-18_85087_1847",
+    "articlePath": "2027/articles/Nettro_CMS_283323.txt"
   }
 ]

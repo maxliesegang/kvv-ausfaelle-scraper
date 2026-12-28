@@ -64,7 +64,9 @@
         }
       },
       "agreement": "single-source"
-    }
+    },
+    "tripId": "2026-12-17_85214_1100",
+    "articlePath": "2027/articles/Nettro_CMS_283081.txt"
   },
   {
     "line": "S31",
@@ -94,7 +96,9 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261217-e3366132-eaf3-38f5-a0e3-699a0f67aa3a"
-    }
+    },
+    "tripId": "2026-12-17_85127_1123",
+    "articlePath": "2027/articles/Nettro_CMS_283081.txt"
   },
   {
     "line": "S31",
@@ -124,6 +128,8 @@
       "trackedAdjacentStops": 0,
       "journeyCancelled": true,
       "journeyId": "20261217-7054770e-1815-37f8-8c83-fcfd7bf5673a"
-    }
+    },
+    "tripId": "2026-12-17_85232_1420",
+    "articlePath": "2027/articles/Nettro_CMS_283081.txt"
   }
 ]

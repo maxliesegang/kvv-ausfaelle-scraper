@@ -38,9 +38,22 @@ docs/
 ```
 
 - Root index JSON:
-  `{ "schemaVersion": 1, "years": ["2025", ...], "causes": [...], "generatedAt": "..." }`
+  `{ "schemaVersion": 1, "years": ["2025", ...], "causes": [...], "verificationStatuses": [...], "schemas": {...}, "generatedAt": "..." }`
 - Fahrplan-year index JSON:
   `{ "year": "2025", "files": ["S1.json", ...], "generatedAt": "..." }`
+
+### Using the data
+
+Start at [`index.json`](https://maxliesegang.github.io/kvv-ausfaelle-scraper/index.json) and follow
+`years`, then `files` in each year's index. The files are described by JSON Schemas, linked under
+`schemas` in the root index; generate types from them instead of copying field lists.
+
+- Within version 1, fields are only added. Ignore unknown fields and expect new `cause` and `status`
+  ids. A breaking change would appear at a new path, with version 1 still available.
+- A train that changes line on its way is listed under each line with the same `tripId`. Count
+  distinct `tripId`s for totals across lines.
+- `articlePath` leads to the archived notice text, relative to the root index.
+- `train-line-definitions/` is internal and not part of the contract.
 
 The ordered root `causes` array is the public cause taxonomy for consumers. Each entry has a
 stable `id`, German `label`, and German `description`; its array position is the recommended
@@ -61,7 +74,8 @@ Each line file contains cancellation records:
   "sourceUrl": "https://www.kvv.de/…detailID=Nettro_CMS_256858",
   "capturedAt": "2025-11-11T17:33:38.985Z",
   "cause": "operational",
-  "causeKeyword": "betriebsbedingt"
+  "causeKeyword": "betriebsbedingt",
+  "tripId": "2025-11-11_84763_1551"
 }
 ```
 
@@ -135,6 +149,7 @@ See [tests/README.md](tests/README.md) for test organization and
 
 ### Data maintenance
 
+- `npm run validate-data` — check the published files against `docs/schemas/v1`
 - `npm run fetch-html-fixture -- <url>` — create a raw-HTML fixture when a regression depends on
   markup or the notice has not entered the committed article archive
 - `npm run seed-train-lines -- <gtfs.zip> [--year=N]` — merge a GTFS feed into the line

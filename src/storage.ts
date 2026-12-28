@@ -1,6 +1,6 @@
 import { join } from 'node:path';
 import { isDeepStrictEqual } from 'node:util';
-import type { Cancellation } from './types.js';
+import type { Cancellation, PublishedCancellation } from './types.js';
 import { readJsonFile, writeJsonFile } from './utils/fs.js';
 import { getBerlinWallClockMs } from './utils/berlin-time.js';
 import { getFahrplanYear } from './fahrplan.js';
@@ -10,10 +10,8 @@ import { namesSameStop } from './verification/verify.js';
  * Older records lack fields added over time: `cause` (pre-classification) and `causeKeyword`
  * (pre-evidence). Both are optional on disk and backfilled on load.
  */
-type StoredCancellation = Omit<Cancellation, 'cause' | 'causeKeyword'> & {
-  cause?: Cancellation['cause'];
-  causeKeyword?: Cancellation['causeKeyword'];
-};
+type StoredCancellation = Omit<Cancellation, 'cause' | 'causeKeyword'> &
+  Partial<Pick<PublishedCancellation, 'cause' | 'causeKeyword' | 'tripId' | 'articlePath'>>;
 
 /**
  * Loads existing cancellation data from a JSON file.
@@ -23,12 +21,14 @@ type StoredCancellation = Omit<Cancellation, 'cause' | 'causeKeyword'> & {
  * be recomputed (the source article text is not stored, only archived when available), so
  * they are stamped `unknown` to honestly reflect that while satisfying the now-required
  * field. `causeKeyword` defaults to `null` for the same reason.
+ *
+ * Fields derived at publication are dropped; `publishDataDirectory` adds them again.
  */
 export async function loadExistingCancellations(filePath: string): Promise<Cancellation[]> {
   try {
     const data = await readJsonFile<StoredCancellation[]>(filePath);
     if (data && Array.isArray(data)) {
-      return data.map((entry) => ({
+      return data.map(({ tripId: _tripId, articlePath: _articlePath, ...entry }) => ({
         ...entry,
         cause: entry.cause ?? 'unknown',
         causeKeyword: entry.causeKeyword ?? null,

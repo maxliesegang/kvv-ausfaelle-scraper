@@ -60,6 +60,7 @@ import {
   type ReparsedArchiveRevision,
 } from './archive-history.js';
 import { getFahrplanYear, listFahrplanYearDirectories } from '../src/fahrplan.js';
+import { publishDataDirectory } from '../src/publication.js';
 import { listFiles, readTextFile, writeJsonFile } from '../src/utils/fs.js';
 import { extractDetailId } from '../src/utils/normalization.js';
 import type { CauseClassification } from '../src/cause.js';
@@ -891,6 +892,9 @@ async function main(): Promise<void> {
       }
     }
   }
+
+  // Line files are written without the fields derived at publication.
+  if (totals.lineFilesWritten > 0) await publishDataDirectory(DATA_DIR);
 
   const parseSummary =
     `\nSummary: ${totals.articlesProcessed} archived article(s) — ` +

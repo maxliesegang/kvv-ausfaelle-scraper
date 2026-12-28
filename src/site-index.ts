@@ -9,8 +9,18 @@ import {
   type VerificationStatus,
 } from './verification/verify.js';
 
-/** Version of the public root-index contract. Increment only for breaking changes. */
+/**
+ * Major version of the published contract. It never changes at the current URLs: a breaking change
+ * is published in parallel under its own path (see "Consumer contract" in `docs/AGENTS.md`).
+ */
 export const ROOT_INDEX_SCHEMA_VERSION = 1;
+
+/** Where the JSON Schemas of the contract are published, relative to the site root. */
+export const SCHEMA_PATHS = {
+  rootIndex: 'schemas/v1/root-index.schema.json',
+  yearIndex: 'schemas/v1/year-index.schema.json',
+  cancellations: 'schemas/v1/cancellations.schema.json',
+} as const;
 
 const BASE_PAGE_STYLES = `
       body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; margin: 2rem; line-height: 1.5; }
@@ -275,6 +285,7 @@ function buildRootIndexJson(years: readonly string[], generatedAt: string): stri
       years: years.slice().sort(),
       causes: PUBLIC_CAUSE_DEFINITIONS,
       verificationStatuses: PUBLIC_VERIFICATION_STATUS_DEFINITIONS,
+      schemas: SCHEMA_PATHS,
     },
     generatedAt,
   );

@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://maxliesegang.github.io/kvv-ausfaelle-scraper/schemas/v1/year-index.schema.json",
+  "title": "Fahrplan-year index",
+  "description": "Content of `<fahrplan-year>/index.json`.",
+  "type": "object",
+  "required": ["year", "files", "verification", "generatedAt"],
+  "properties": {
+    "year": {
+      "type": "string",
+      "description": "Fahrplan year.",
+      "pattern": "^\\d{4}$"
+    },
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "JSON files in this directory: one per line, plus `index.json` itself, which must be skipped."
+    },
+    "verification": {
+      "type": "object",
+      "description": "Tally of verification verdicts. Counts records, so a trip listed under two lines counts twice.",
+      "required": ["source", "sources", "checkedTrips", "totalTrips", "statusCounts"],
+      "properties": {
+        "source": {
+          "type": "string",
+          "description": "Single source, or `multiple`."
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "All sources that contributed."
+        },
+        "checkedTrips": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Records with a verdict."
+        },
+        "totalTrips": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "All records."
+        },
+        "statusCounts": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "description": "Records by verdict status; absent statuses are zero."
+        }
+      }
+    },
+    "generatedAt": {
+      "type": "string",
+      "description": "When the file was generated (UTC).",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(\\.\\d+)?Z$"
+    }
+  }
+}
