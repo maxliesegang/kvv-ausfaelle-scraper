@@ -3,6 +3,7 @@
   "files": [
     "S1.json",
     "S11.json",
+    "S12.json",
     "S31.json",
     "S32.json",
     "S4.json",
@@ -16,15 +17,15 @@
   "verification": {
     "source": "multiple",
     "sources": ["bahn.expert", "transitous"],
-    "checkedTrips": 148,
-    "totalTrips": 148,
+    "checkedTrips": 149,
+    "totalTrips": 149,
     "statusCounts": {
-      "cancelled": 111,
+      "cancelled": 112,
       "partial": 4,
       "ran": 6,
       "no-data": 21,
       "unresolved": 6
     }
   },
-  "generatedAt": "2026-12-28T14:07:13.437Z"
+  "generatedAt": "2026-12-28T14:25:41.096Z"
 }
