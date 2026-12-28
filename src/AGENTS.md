@@ -47,11 +47,10 @@ Guidance in this file applies to `src/**` unless a deeper `AGENTS.md` overrides 
     Gleisbereich"; `behinderung` also matches accessibility wording).
   - Extension rule: add normalized keywords or a deliberately positioned category. A rising
     share of `unknown` indicates missing classification rules.
-  - The `unknown` CI gate in `index.ts` fails only when the article _states_ a reason
-    (`statesCause`: `wegen`, `aufgrund`, `infolge`, `…bedingt`, …) that no category matched.
-    KVV notices that announce cancellations with no reason at all are still stored as
-    `unknown` but only logged — no keyword can classify them, so failing would just repeat
-    every run until the notice leaves the feed.
+  - An `unknown` cause becomes a notice only when the article _states_ a reason (`statesCause`:
+    `wegen`, `aufgrund`, `infolge`, `…bedingt`, …) that no category matched. Notices that announce
+    cancellations with no reason at all are stored as `unknown` without one — no keyword can
+    classify them.
 - `normalizeGermanText` (`src/utils/normalization.ts`) is the canonical normalizer for German-text keyword matching, used by both `relevance.ts` and `cause.ts`. It lowercases and expands umlauts (ä→ae, ö→oe, ü→ue, ß→ss) **before** NFD diacritic stripping, then strips non-alphanumerics — so keywords spelled `ae/oe/ue` match source spellings with umlauts. Always route German keyword matching through it.
 - Reconciliation (`reconcileBucket` in `src/storage.ts`) is forward-looking only. Prune a stored
   trip whose article no longer lists it **only while its departure is still ahead** — KVV's pages
@@ -63,7 +62,14 @@ Guidance in this file applies to `src/**` unless a deeper `AGENTS.md` overrides 
   zone. Any tool that rewrites stored trips must apply the same rule.
 - `DEFAULT_LINE` (`UNKNOWN`) is a last resort, not a bucket. An article naming no line resolves
   from the train number (`resolveLinesWithoutMentions`); a trip that still lands on `UNKNOWN` is
-  published but reported by `index.ts`, which exits non-zero as a notification to map the number.
+  published and reported as a notice so the number gets mapped.
+- `judgeRun` (`src/run-verdict.ts`) decides what fails a run. **System failures** lose data or hit
+  every article (empty feed, all pages failing, no article parsing, an unexpected error, a withheld
+  trip, missing definitions for the current Fahrplan year) and exit non-zero, after good data was
+  saved. Problems of a single article are **notices**, written to `NOTICES_FILE` and collected in a
+  GitHub issue. Do not make a single odd article fail the run: that hides real outages.
+- A trip dated outside every known Fahrplan year is withheld by `saveCancellations` and returned;
+  the other trips are stored.
 - Storage treats `cause` and `causeKeyword` as one classification. A refetch must update both
   when either changes. Use `compareCancellationsBySchedule` anywhere cancellation files are
   rewritten so output ordering remains consistent.
@@ -73,6 +79,7 @@ Guidance in this file applies to `src/**` unless a deeper `AGENTS.md` overrides 
 - `RSS_URL` (default: `https://www.kvv.de/ticker_rss.xml`)
 - `DATA_DIR` (default: `docs`)
 - `FETCH_TIMEOUT_MS` (default: `15000`)
+- `NOTICES_FILE` (default: unset) — JSON file the run's notices are written to
 
 ## Validation By Change Type
 

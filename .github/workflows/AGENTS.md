@@ -5,23 +5,30 @@ This is the most specific guidance for workflow files.
 
 ## Purpose
 
-Two workflows:
+Three workflows:
 
 - `.github/workflows/update-data.yml` — the primary automation agent: runs the scraper on a
   schedule and publishes new data.
 - `.github/workflows/ci.yml` — lint + tests + build on pull requests and on pushes to `main`
   that touch anything outside `docs/`. Data-only commits are skipped here because the scraper
   workflow audits them itself (below).
+- `.github/workflows/seed-train-lines.yml` — merges the current NVBW GTFS feed into
+  `docs/<year>/train-line-definitions/` and opens a pull request (branch
+  `automation/seed-train-lines`). Runs monthly, and daily from 8 to 16 December. It needs "Allow
+  GitHub Actions to create and approve pull requests" in the repository's Actions settings. Such a
+  pull request does not trigger `ci.yml`, so the workflow tests it and states the result.
 
 ## Where The Suite Runs
 
-The archive audits (`tests/unit/archive-corpus.test.ts`, `archive-relevance.test.ts`) read
+The archive audits (`tests/audit/archive-corpus.test.ts`, `archive-relevance.test.ts`) read
 `docs/`, so **committed data can turn the suite red without any code change** — this is not
 hypothetical, it has happened. That means the suite belongs in both places:
 
 - `ci.yml` covers code changes.
-- `update-data.yml` runs `npm test` _after_ committing and uploading the Pages artifact, so
-  newly archived articles are audited on the run that produced them while the good data still publishes.
+- `update-data.yml` runs both suites _after_ committing and uploading the Pages artifact, so newly
+  archived articles are audited on the run that produced them while the good data still publishes.
+  `npm run test:unit` fails the run. `npm run test:audit` fails for single articles, so its failures
+  go to the notice issue instead.
 
 Never move the scraper workflow's test step ahead of the commit/deploy steps: failing there
 would withhold data that is already valid.
@@ -52,7 +59,8 @@ would withhold data that is already valid.
    - `deploy` runs on `!cancelled() && needs.build-and-run.outputs.pages-artifact-id != ''`, not on `build-and-run` succeeding, so committed data still publishes when the scraper reported errors or the audit failed
    - `docs/` stays committed to git regardless — it is the single source of truth the scraper re-reads for reconciliation; the Pages artifact is just a copy of it
 5. Post-publish audit:
-   - `npm test` against the just-committed `docs/`, guarded by `if: ${{ !cancelled() }}`; runs in `build-and-run` after the Pages upload
+   - `npm run test:unit`, then `npm run test:audit` (`continue-on-error`), against the just-committed `docs/`; both in `build-and-run` after the Pages upload
+   - `npm run report-notices` appends new notices to the open issue labeled `scraper-notice`, or opens one. Each notice is posted once. Close the issue when everything in it is handled
 6. Scraper verdict:
    - `Fail if scraper had errors` re-raises the `continue-on-error` scraper step's outcome
 
@@ -68,13 +76,15 @@ condition>`, never the bare condition.
 ## Failure Behavior
 
 - Network issues are bounded by `FETCH_TIMEOUT_MS`.
-- Individual parse failures should not silently hide systemic parser regressions.
+- A run is red only for system failures (`src/run-verdict.ts`), failing unit tests or an undeliverable
+  notice. A single unclear article becomes a notice.
 - No changes: skip commit/push.
 - Build/test failures should fail the workflow visibly.
 
 ## Required Permissions
 
 - `contents: write` for commit/push.
+- `issues: write` for the notice issue (`build-and-run`); `pull-requests: write` for seeding.
 - `pages: write` + `id-token: write` for the GitHub Pages deploy (on the `deploy` job only).
 - `environment: github-pages` on the `deploy` job.
 - default `GITHUB_TOKEN` from Actions runtime.

@@ -47,6 +47,19 @@ async function readBucket(filePath: string): Promise<Cancellation[]> {
 }
 
 describe('Storage', () => {
+  it('withholds a trip outside every known Fahrplan year and stores the rest', async () => {
+    await withTempDataDir(async ({ dir }) => {
+      const misdated = createCancellation({ trainNumber: '10002', date: '2062-12-16' });
+      const { withheldTrips } = await saveCancellations(dir, [misdated, createCancellation()]);
+
+      assert.deepStrictEqual(withheldTrips, [misdated]);
+      assert.deepStrictEqual(
+        (await readBucket(join(dir, BUCKET))).map(({ trainNumber }) => trainNumber),
+        ['10001'],
+      );
+    });
+  });
+
   it('should deduplicate existing trips and keep stored entries sorted', async () => {
     await withTempDataDir(async ({ dir }) => {
       // 10003 comes from a different article that is not re-fetched this run, so it

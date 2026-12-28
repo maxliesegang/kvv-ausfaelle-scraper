@@ -38,7 +38,7 @@ This is the most specific guidance for maintenance scripts.
     field under `--verbose`. `reconcileArchivedTrips` is pure and exported; the script runs `main`
     only when executed directly, and `tests/unit/reparse-archives.test.ts` pins its rules.
     `planYearTripReconciliation` loads one year and returns that same plan without writing; the
-    archive/store consistency audit (`tests/unit/archive-store-consistency.test.ts`) fails while
+    archive/store consistency audit (`tests/audit/archive-store-consistency.test.ts`) fails while
     it is non-empty, so a fix cannot land without its backfill.
   - `--write`: backfills only `cause`/`causeKeyword` for stored trips that reparse to the same
     identity. Pre-archive trips retain their stored classification.
@@ -73,7 +73,8 @@ This is the most specific guidance for maintenance scripts.
   train numbers (`<line>.json`, a number kept on every line GTFS runs it on) **plus** the
   `ambiguous-trips.json` timing sidecar for numbers that run on more than one line (per-trip
   `{ line, dep, arr, dates }` from `stop_times.txt` + `calendar_dates.txt`, used to
-  disambiguate at lookup time). Overwrites the year's files with pure GTFS data. Offline
+  disambiguate at lookup time). Merges into the year's files, because a feed covers only a rolling
+  window (see `src/train-line-definitions/AGENTS.md`). Offline
   (reads the zip via `fflate`); pure logic (`parseCsv`, `buildLineDefinitions`,
   `collectTripEndpoints`, `buildAmbiguousTrips`) is exported for unit testing. It warns when
   the feed lacks `trip_short_name`, expresses service via `calendar.txt` instead of
@@ -82,6 +83,10 @@ This is the most specific guidance for maintenance scripts.
   Source the zip from NVBW "Fahrplandaten ohne Liniennetz" (Baden-Württemberg open data),
   the verified feed that carries `trip_short_name` for the Karlsruhe S-Bahn. gtfs.de /
   DELFI GTFS exports and KVV's own EFA GTFS all lack `trip_short_name` and cannot be used.
+
+- `report-notices.ts` (`npm run report-notices`) — posts the scraper's notices and archive-audit
+  failures to the rolling `scraper-notice` GitHub issue via `gh`. Append-only and deduplicated by a
+  hidden marker, because an article leaves the feed long before it is handled. `--dry-run` prints.
 
 - `verify-trips.ts` (`npm run verify-trips`) — **read-only** report by default. Back-verifies
   stored cancellations against bahn.expert, with Transitous as a recent-trip fallback, and stamps

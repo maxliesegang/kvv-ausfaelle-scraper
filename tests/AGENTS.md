@@ -15,22 +15,23 @@ This is the most specific guidance for test code.
 - Cause classification (`src/cause.ts`) and `normalizeGermanText` umlaut handling have dedicated unit tests; update them when extending keyword lists or normalization.
 - Construction-only notices are now expected to be relevant (kept, tagged `cause: 'construction'`), not filtered out.
 - Keep tests deterministic and fast in `tests/unit/**`.
-- `tests/unit/archive-corpus.test.ts` audits every preserved archive for GTFS-known and explicit
+- `tests/audit/archive-corpus.test.ts` audits every preserved archive for GTFS-known and explicit
   train-number rows. Parser changes must keep this corpus audit green, not only fixture tests.
   It skips diversion statements via the parser's own `isDiversionRow` — a rerouted train produces
   no trip. Keep using the shared predicate: a second copy here would drift from the scraper.
   Year-shaped numbers count as trains only when leading a row or labeled (`Zug 2027`), because
   GTFS has trains numbered like calendar years.
   Because it reads `docs/`, newly archived articles can turn it red with no code change, which is
-  why `.github/workflows/update-data.yml` runs the suite after each scrape as well as `ci.yml`.
-- `tests/unit/archive-relevance.test.ts` audits the same corpus for relevance recall: archives are
+  why it lives in `tests/audit/`: after each scrape, `update-data.yml` reports its failures as
+  notices instead of failing the run. `ci.yml` still fails on them.
+- `tests/audit/archive-relevance.test.ts` audits the same corpus for relevance recall: archives are
   written before either gate runs, so any archive that parses into trips must pass both
   `analyzeRssItem` (scored on a headline + lead-sentence reconstruction of the ticker item) and
   `analyzeDetailPage`. A gate rejecting one is silent data loss. Keyword or threshold changes in
   `src/relevance.ts` must keep it green, including its trip-less-notice precision guard.
 - `tests/unit/article-archive.test.ts` verifies byte-stable archives and HTML/archive reparse
   fidelity.
-- `tests/unit/archive-store-consistency.test.ts` fails while stored trips are not reproducible
+- `tests/audit/archive-store-consistency.test.ts` fails while stored trips are not reproducible
   from the archive — exactly what `npm run reparse-archives -- --write-trips` would change. A
   parser, train-line or classifier fix that lands after a notice left the feed never reaches its
   stored trips otherwise (`Nettro_CMS_279494` lost five trips that way). Land the fix and its
@@ -50,6 +51,7 @@ This is the most specific guidance for test code.
 
 - `npm test`
 - `npm run test:unit`
+- `npm run test:audit`
 - `npm run test:parser`
 - `npm run test:train-lines`
 - `npm run test:integration`

@@ -45,7 +45,7 @@ const CANCELLATION_KEYWORDS: readonly KeywordGroup[] = [
     // Fahrten der Linie S7 entfallen zwischen …"). It is not a superstring of `entfaellt`, so
     // without it such a notice scored below RSS_RELEVANCE_THRESHOLD on title + snippet alone and
     // was dropped before parsing — see the archive-backed regression in
-    // tests/unit/archive-relevance.test.ts.
+    // tests/audit/archive-relevance.test.ts.
     keywords: [
       'faellt aus',
       'entfaellt',

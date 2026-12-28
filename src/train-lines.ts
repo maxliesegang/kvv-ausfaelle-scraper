@@ -2,6 +2,10 @@ import type { TrainLineDefinition } from './train-line-definitions/types.js';
 import { loadTrainLineDefinitions } from './train-line-definitions/index.js';
 import { TRAIN_LINE_OVERRIDES } from './train-line-definitions/overrides.js';
 import {
+  CORRIDOR_RULES_BY_FAHRPLAN_YEAR,
+  type CorridorRule,
+} from './train-line-definitions/corridor-rules.js';
+import {
   loadAmbiguousTrips,
   resolveAmbiguousTrip,
   type TripSignature,
@@ -61,6 +65,7 @@ interface FahrplanYearTrainLineData {
   readonly ambiguousTrips: AmbiguousTripIndex;
   /** Per-article overrides: detailID → train number → line. */
   readonly overridesByDetailId: Readonly<Record<string, Readonly<Record<string, string>>>>;
+  readonly corridorRules: readonly CorridorRule[];
 }
 
 const trainLineDataByFahrplanYear = new Map<number, FahrplanYearTrainLineData>();
@@ -86,6 +91,7 @@ function getTrainLineDataForDate(date: string | undefined): FahrplanYearTrainLin
       index: buildTrainLineIndex(loadTrainLineDefinitions(fahrplanYear)),
       ambiguousTrips: loadAmbiguousTrips(fahrplanYear),
       overridesByDetailId: TRAIN_LINE_OVERRIDES[fahrplanYear] ?? {},
+      corridorRules: CORRIDOR_RULES_BY_FAHRPLAN_YEAR[fahrplanYear] ?? [],
     };
     trainLineDataByFahrplanYear.set(fahrplanYear, data);
   }
@@ -140,6 +146,18 @@ export function resolveLinesInIndex(
   return lines.filter((line) => mentioned.has(line));
 }
 
+/** The mentioned lines KVV reports these GTFS lines as, per the year's corridor rules. */
+function resolveCorridorLines(
+  gtfsLines: readonly string[],
+  mentioned: ReadonlySet<string>,
+  corridorRules: readonly CorridorRule[],
+): string[] {
+  const reportedLines = corridorRules
+    .filter(({ gtfsLine, reportedAs }) => gtfsLines.includes(gtfsLine) && mentioned.has(reportedAs))
+    .map(({ reportedAs }) => reportedAs);
+  return [...new Set(reportedLines)];
+}
+
 /**
  * Resolves the line(s) for a trip against both the timing-signature sidecar and the flat
  * index. Pure (all data passed in) so it can be unit-tested without disk.
@@ -153,6 +171,9 @@ export function resolveLinesInIndex(
  *     unconfident match falls back to intersecting the candidate lines with the mentioned
  *     ones, matching the flat-index behavior.
  *  3. Otherwise fall back to the flat index intersected with the mentioned lines.
+ *
+ * When the article mentions none of the lines found in step 2 or 3, a corridor rule may name the
+ * mentioned line KVV reports them as (`corridor-rules.ts`).
  */
 export function resolveLines(
   index: TrainLineIndex,
@@ -160,6 +181,7 @@ export function resolveLines(
   trip: TripDescriptor,
   mentionedLines: readonly string[],
   overrides: Readonly<Record<string, string>> = {},
+  corridorRules: readonly CorridorRule[] = [],
 ): string[] {
   const normalizedTrainNumber = normalizeTrainNumber(trip.trainNumber);
   if (!normalizedTrainNumber) return [];
@@ -169,14 +191,18 @@ export function resolveLines(
   const fromOverride = resolveOverride(normalizedTrainNumber, mentioned, overrides);
   if (fromOverride) return fromOverride;
 
-  const signatures = ambiguous[normalizedTrainNumber];
-  if (signatures && signatures.length > 0) {
-    const { lines, confident } = resolveAmbiguousTrip(signatures, trip);
-    if (confident) return lines;
-    return lines.filter((line) => mentioned.has(line));
-  }
+  const signatures = ambiguous[normalizedTrainNumber] ?? [];
+  const { lines, confident } =
+    signatures.length > 0
+      ? resolveAmbiguousTrip(signatures, trip)
+      : { lines: index.linesByTrainNumber[normalizedTrainNumber] ?? [], confident: false };
 
-  return resolveLinesInIndex(index, normalizedTrainNumber, mentionedLines, overrides);
+  const linesInArticle = lines.filter((line) => mentioned.has(line));
+  if (linesInArticle.length === 0) {
+    const corridorLines = resolveCorridorLines(lines, mentioned, corridorRules);
+    if (corridorLines.length > 0) return corridorLines;
+  }
+  return confident ? [...lines] : linesInArticle;
 }
 
 /**
@@ -235,9 +261,11 @@ export function lookupLinesForTrip(
 ): string[] {
   // Overrides are scoped to a single article, so select this article's map (if any) before
   // resolving; a number with no entry for this article resolves purely from GTFS.
-  const { index, ambiguousTrips, overridesByDetailId } = getTrainLineDataForDate(trip.date);
+  const { index, ambiguousTrips, overridesByDetailId, corridorRules } = getTrainLineDataForDate(
+    trip.date,
+  );
   const overrides = (detailId && overridesByDetailId[detailId]) || {};
-  return resolveLines(index, ambiguousTrips, trip, mentionedLines, overrides);
+  return resolveLines(index, ambiguousTrips, trip, mentionedLines, overrides, corridorRules);
 }
 
 /**

@@ -3,9 +3,12 @@
 Put a GTFS `.zip` named **`latest.zip`** in this folder, then run:
 
 ```bash
-npm run seed-train-lines              # reads gtfs-data/latest.zip, overwrites the year's files
+npm run seed-train-lines              # reads gtfs-data/latest.zip, merges into the year's files
 npm run seed-train-lines -- --dry-run # preview without writing
 ```
+
+The workflow `.github/workflows/seed-train-lines.yml` does this monthly and opens a pull request;
+seed by hand only when you cannot wait for it.
 
 Seeded files are the pure GTFS train-number lists (a number is kept on every line GTFS
 runs it on). Disambiguation and the small `src/train-line-definitions/overrides.ts`

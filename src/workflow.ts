@@ -248,6 +248,12 @@ export async function processRssItem(
   }
 }
 
+/** A parse error and the article it occurred in. */
+export interface ArticleParseError {
+  readonly sourceUrl: string;
+  readonly error: ParseError;
+}
+
 /**
  * Result of collecting trips from multiple RSS items.
  * Separates successful parses from errors to allow partial success.
@@ -255,10 +261,17 @@ export async function processRssItem(
 export interface CollectTripsResult {
   /** Successfully parsed trip cancellations */
   readonly cancellations: Cancellation[];
-  /** Parse errors encountered (e.g., missing train number mappings) */
-  readonly parseErrors: ParseError[];
+  /** Articles with a parse error (e.g., missing train number mappings), including partial ones */
+  readonly articlesWithParseErrors: readonly ArticleParseError[];
   /** Source URLs of parsed articles whose `unknown` cause is due to KVV stating no reason. */
   readonly causeUnstatedSourceUrls: ReadonlySet<string>;
+  /** Articles that yielded trips. */
+  readonly articlesParsed: number;
+  /** Detail pages requested, whether or not they loaded. */
+  readonly articlesRequested: number;
+  readonly articlesWithFetchErrors: number;
+  /** Errors that are neither a failed fetch nor a parse error, i.e. bugs. */
+  readonly unexpectedErrors: readonly string[];
 }
 
 /**
@@ -275,7 +288,7 @@ export async function collectTrips(items: Item[]): Promise<CollectTripsResult> {
   const results = await Promise.allSettled(items.map((item) => processRssItem(item)));
 
   const cancellations: Cancellation[] = [];
-  const parseErrors: ParseError[] = [];
+  const articlesWithParseErrors: ArticleParseError[] = [];
   const causeUnstatedSourceUrls = new Set<string>();
 
   // Count how each item was handled so the run summary explains where trips went.
@@ -289,9 +302,10 @@ export async function collectTrips(items: Item[]): Promise<CollectTripsResult> {
     'no-trip-details': 0,
     construction: 0,
   };
-  let unexpectedErrors = 0;
+  const unexpectedErrors: string[] = [];
 
-  for (const res of results) {
+  for (const [index, res] of results.entries()) {
+    const sourceUrl = items[index]?.link ?? '';
     if (res.status === 'fulfilled') {
       const outcome = res.value;
       if (outcome.status === 'parsed') {
@@ -303,7 +317,7 @@ export async function collectTrips(items: Item[]): Promise<CollectTripsResult> {
         // A parsed article can still report a dropped known-number trip: keep its good
         // trips (already pushed) and surface the error so CI fails as a notification.
         if (outcome.parseError) {
-          parseErrors.push(outcome.parseError);
+          articlesWithParseErrors.push({ sourceUrl, error: outcome.parseError });
         }
       } else {
         skips[outcome.reason] += 1;
@@ -312,23 +326,31 @@ export async function collectTrips(items: Item[]): Promise<CollectTripsResult> {
     }
 
     if (res.reason instanceof ParseError) {
-      parseErrors.push(res.reason);
+      articlesWithParseErrors.push({ sourceUrl, error: res.reason });
       continue;
     }
 
-    unexpectedErrors += 1;
-    console.warn('Detail fetch failed:', res.reason);
+    unexpectedErrors.push(`${sourceUrl}: ${String(res.reason)}`);
+    console.warn('Unexpected error:', sourceUrl, res.reason);
   }
 
   logItemOutcomes(items.length, {
     parsedItems,
     trips: cancellations.length,
     skips,
-    parseErrors: parseErrors.length,
-    unexpectedErrors,
+    parseErrors: articlesWithParseErrors.length,
+    unexpectedErrors: unexpectedErrors.length,
   });
 
-  return { cancellations, parseErrors, causeUnstatedSourceUrls };
+  return {
+    cancellations,
+    articlesWithParseErrors,
+    causeUnstatedSourceUrls,
+    articlesParsed: parsedItems,
+    articlesRequested: items.length - skips['no-link'] - skips['too-young'],
+    articlesWithFetchErrors: skips['fetch-failed'],
+    unexpectedErrors,
+  };
 }
 
 interface ItemOutcomeSummary {

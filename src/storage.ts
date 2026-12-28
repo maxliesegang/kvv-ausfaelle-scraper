@@ -149,32 +149,25 @@ interface PendingCancellationBucket {
   readonly refetchedTrips: Cancellation[];
 }
 
-/** Resolves the Fahrplan (timetable) year a date belongs to, or throws if unknown. */
-function resolveFahrplanYear(date: string): string {
-  const year = getFahrplanYear(date);
-  if (year === undefined) {
-    throw new Error(
-      `Cannot determine Fahrplan year for date ${date}. ` +
-        `This date may be outside of known Fahrplan periods. ` +
-        `Please update the Fahrplan definitions in src/fahrplan.ts.`,
-    );
-  }
-  return String(year);
-}
-
 /**
- * Groups trips by their destination file (`<year>/<line>.json`). Pure — performs no
- * I/O — so grouping (and any bad-date error) happens before a single file is touched.
+ * Groups trips by their destination file (`<year>/<line>.json`). A trip dated outside every known
+ * Fahrplan year has no destination; it is withheld and returned, so one bad date (a KVV typo, or a
+ * notice for a year not yet in `src/fahrplan.ts`) never costs the run its other trips.
  */
 function groupTripsIntoBuckets(
   baseDir: string,
   trips: Cancellation[],
-): PendingCancellationBucket[] {
+): { pendingBuckets: PendingCancellationBucket[]; withheldTrips: Cancellation[] } {
   const pendingBucketsByPath = new Map<string, PendingCancellationBucket>();
+  const withheldTrips: Cancellation[] = [];
 
   for (const trip of trips) {
-    const year = resolveFahrplanYear(trip.date);
-    const filePath = join(baseDir, year, `${trip.line}.json`);
+    const fahrplanYear = getFahrplanYear(trip.date);
+    if (fahrplanYear === undefined) {
+      withheldTrips.push(trip);
+      continue;
+    }
+    const filePath = join(baseDir, String(fahrplanYear), `${trip.line}.json`);
     let pendingBucket = pendingBucketsByPath.get(filePath);
     if (!pendingBucket) {
       pendingBucket = { filePath, refetchedTrips: [] };
@@ -183,7 +176,7 @@ function groupTripsIntoBuckets(
     pendingBucket.refetchedTrips.push(trip);
   }
 
-  return [...pendingBucketsByPath.values()];
+  return { pendingBuckets: [...pendingBucketsByPath.values()], withheldTrips };
 }
 
 /** Loads a bucket's existing file, merges this run's trips into it, and prunes ghosts. */
@@ -404,17 +397,19 @@ function summarizeBuckets(buckets: Iterable<CancellationBucket>): {
  *
  * `nowMs` is the instant departures are judged against for past-trip retention
  * (see `reconcileBucket`); it is injectable so tests can pin it.
+ *
+ * @returns The trips withheld because their date lies in no known Fahrplan year
  */
 export async function saveCancellations(
   baseDir: string,
   trips: Cancellation[],
   nowMs: number = Date.now(),
-): Promise<void> {
+): Promise<{ withheldTrips: readonly Cancellation[] }> {
   // Articles we successfully re-fetched this run; their refetched trip set is authoritative.
   const refetchedSourceUrls = new Set(trips.map((trip) => trip.sourceUrl));
 
   // Group by destination file first (pure), then load + merge + write each in parallel.
-  const pendingBuckets = groupTripsIntoBuckets(baseDir, trips);
+  const { pendingBuckets, withheldTrips } = groupTripsIntoBuckets(baseDir, trips);
   const buckets = await Promise.all(
     pendingBuckets.map((pendingBucket) => buildBucket(pendingBucket, refetchedSourceUrls, nowMs)),
   );
@@ -429,4 +424,5 @@ export async function saveCancellations(
       `removed ${totals.staleTripsRemoved} stale entries, ` +
       `kept ${totals.departedTripsRetained} departed entries their article dropped.`,
   );
+  return { withheldTrips };
 }

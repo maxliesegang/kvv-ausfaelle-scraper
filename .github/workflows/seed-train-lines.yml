@@ -1,0 +1,75 @@
+name: Seed train lines from GTFS
+
+# The feed covers a rolling window, so its train numbers and timing signatures have to be merged
+# in regularly. The timetable changes between 9 and 15 December and the new year may only appear
+# in the feed days before, hence the daily runs then.
+on:
+  schedule:
+    - cron: '0 5 1 * *'
+    - cron: '0 5 8-16 12 *'
+  workflow_dispatch: {}
+
+concurrency:
+  group: seed-train-lines
+  cancel-in-progress: false
+
+jobs:
+  seed:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write # push the pull request branch
+      pull-requests: write # open the pull request
+    env:
+      BRANCH: automation/seed-train-lines
+      FEED_URL: https://www.nvbw.de/fileadmin/user_upload/service/open_data/fahrplandaten_ohne_liniennetz/bw_rp_sl.zip
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - run: npm ci
+
+      - name: Download feed
+        run: curl --fail --silent --show-error --location --retry 3 --max-time 600 --output gtfs-data/latest.zip "$FEED_URL"
+
+      - name: Merge feed into train-line definitions
+        run: |
+          npm run seed-train-lines
+          npx prettier --write "docs/*/train-line-definitions/*.json"
+
+      # A pull request opened with GITHUB_TOKEN does not trigger ci.yml, so test here and state the
+      # result in its description.
+      - name: Test with the new definitions
+        id: test
+        continue-on-error: true
+        run: npm test
+
+      # Requires "Allow GitHub Actions to create and approve pull requests" in the repository's
+      # Actions settings.
+      - name: Open or update pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TEST_OUTCOME: ${{ steps.test.outcome }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          git add docs/*/train-line-definitions
+          if git diff --cached --quiet; then
+            echo "Train-line definitions are up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git switch -C "$BRANCH"
+          git commit -m "Seed train lines from the current GTFS feed"
+          git push --force origin "$BRANCH"
+
+          body="Merges the current NVBW feed into the train-line definitions. Tests: **$TEST_OUTCOME** ([run]($RUN_URL))."
+          if [[ -n "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]]; then
+            gh pr edit "$BRANCH" --body "$body"
+          else
+            gh pr create --base main --head "$BRANCH" --title "Seed train lines from the current GTFS feed" --body "$body"
+          fi

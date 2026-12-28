@@ -110,6 +110,47 @@ describe('Train Lines - Article-scoped overrides (real data)', () => {
   });
 });
 
+describe('Train Lines - Corridor rules', () => {
+  const index = buildTrainLineIndex([
+    { line: 'S12', trainNumbers: ['40014'] },
+    { line: 'S52', trainNumbers: ['84910'] },
+  ]);
+  const signatures: Record<string, TripSignature[]> = {
+    '84910': [{ line: 'S52', dep: '16:37', arr: '17:35', dates: [['20260831', '20260904']] }],
+  };
+  const rules = [
+    { gtfsLine: 'S12', reportedAs: 'S11' },
+    { gtfsLine: 'S52', reportedAs: 'S51' },
+  ];
+  const resolve = (trip: Parameters<typeof resolveLines>[2], mentioned: string[]): string[] =>
+    resolveLines(index, signatures, trip, mentioned, {}, rules);
+
+  it('reports a run under the corridor line the article names', () => {
+    assert.deepStrictEqual(resolve({ trainNumber: '40014' }, ['S1', 'S11']), ['S11']);
+  });
+
+  it('keeps the GTFS line when the article names it', () => {
+    assert.deepStrictEqual(resolve({ trainNumber: '40014' }, ['S11', 'S12']), ['S12']);
+  });
+
+  it('stays unresolved when the article names neither line', () => {
+    assert.deepStrictEqual(resolve({ trainNumber: '40014' }, ['S1', 'S5']), []);
+  });
+
+  it('applies to a run identified by its timing signature', () => {
+    const trip = { trainNumber: '84910', date: '2026-09-04', fromTime: '16:37', toTime: '17:35' };
+    assert.deepStrictEqual(resolve(trip, ['S5', 'S51']), ['S51']);
+    assert.deepStrictEqual(resolve(trip, ['S5', 'S6']), ['S52']);
+  });
+
+  it('applies to later articles without an override', () => {
+    assert.deepStrictEqual(
+      lookupLinesForTrip({ trainNumber: '40014', date: FAHRPLAN_2026_DATE }, ['S1', 'S11']),
+      ['S11'],
+    );
+  });
+});
+
 describe('Train Lines - Multi-line resolution', () => {
   // 84872 is reused across S5/S51/S52; 70003 belongs only to S5.
   const definitions: TrainLineDefinition[] = [

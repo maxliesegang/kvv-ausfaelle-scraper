@@ -8,6 +8,7 @@ through `tsx`.
 ```bash
 npm test
 npm run test:unit
+npm run test:audit
 npm run test:integration
 npm run test:parser
 npm run test:train-lines
@@ -19,14 +20,19 @@ npm run test:coverage
 
 ```text
 tests/
-├── unit/
+├── audit/                        # reads docs/; can fail through new articles alone
 │   ├── archive-corpus.test.ts
+│   ├── archive-relevance.test.ts
+│   └── archive-store-consistency.test.ts
+├── unit/
 │   ├── archive-regressions.test.ts
 │   ├── article-archive.test.ts
 │   ├── cause.test.ts
+│   ├── fahrplan.test.ts
 │   ├── normalization.test.ts
 │   ├── parser.test.ts
 │   ├── relevance.test.ts
+│   ├── run-verdict.test.ts
 │   ├── seed-train-lines.test.ts
 │   ├── site-index.test.ts
 │   ├── storage.test.ts

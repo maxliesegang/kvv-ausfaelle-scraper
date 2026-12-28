@@ -14,20 +14,27 @@
  *         https://www.nvbw.de/fileadmin/user_upload/service/open_data/fahrplandaten_ohne_liniennetz/bw_rp_sl.zip
  *         (Datenlizenz Deutschland – Namensnennung 2.0, direct download, ~80 MB).
  *         ⚠️ gtfs.de and DELFI GTFS exports drop trip_short_name and cannot be used.
- * Output: docs/<fahrplan-year>/train-line-definitions/<line>.json (overwritten).
+ * Output: docs/<fahrplan-year>/train-line-definitions/<line>.json (merged, see below).
  *
  * The seeded files are the pure GTFS train-number lists — a number is kept on every line
- * GTFS runs it on. There is no learning/merge step. Disambiguation and corrections happen
+ * GTFS runs it on. Disambiguation and corrections happen
  * at lookup time (`src/train-lines.ts` + `src/train-line-definitions/overrides.ts`): a
  * multi-line article reports a cancellation under every mentioned line the number runs on,
  * and a number that maps to none of the mentioned lines is a hard parse error.
+ *
+ * Seeding merges into the year's existing files, because a feed covers only a rolling window
+ * (roughly two months back) while a Fahrplan year needs all of it: a later feed no longer knows
+ * the numbers and runs of earlier months. Numbers accumulate per line; timing signatures from the
+ * feed replace everything from its first service date on, and older dates keep what they had. To
+ * rebuild a year from scratch, delete its train-line-definitions folder first.
  *
  * Usage:
  *   npm run seed-train-lines                     # reads gtfs-data/latest.zip by default
  *   npm run seed-train-lines -- <gtfs.zip> [--year=2026] [--agency=<regex>] [--dry-run]
  *
  *   <gtfs.zip>     Path to the feed. Defaults to gtfs-data/latest.zip (git-ignored).
- *   --year=N       Fahrplan year to write (default: current). Only trips running on a date
+ *   --year=N       Fahrplan year to write (default: the current one and every later one the feed
+ *                  has trips for). Only trips running on a date
  *                  inside that year are seeded; feeds straddle the December timetable change.
  *   --agency=RE    Case-insensitive regex matched against agency_name to pick the
  *                  operator(s) (default: karlsruhe|kvv|albtal|avg). Falls back to the
@@ -39,8 +46,13 @@ import { readFileSync, existsSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { unzipSync, strFromU8 } from 'fflate';
-import { getCurrentFahrplanYear, getFahrplanYearDefinition } from '../src/fahrplan.js';
-import { writeJsonFile } from '../src/utils/fs.js';
+import {
+  FAHRPLAN_YEARS,
+  getCurrentFahrplanYear,
+  getFahrplanYearDefinition,
+} from '../src/fahrplan.js';
+import { readJsonFile, writeJsonFile } from '../src/utils/fs.js';
+import { loadTrainLineDefinitions } from '../src/train-line-definitions/index.js';
 import type { TrainLineDefinition } from '../src/train-line-definitions/types.js';
 import {
   AMBIGUOUS_TRIPS_FILENAME,
@@ -50,6 +62,12 @@ import {
 } from '../src/train-line-definitions/ambiguous-trips.js';
 
 const S_LINE_PATTERN = /^S\d+$/i;
+/**
+ * Lines whose `trip_short_name` is not a Zugnummer. The VBK tram line S2 carries ids that change
+ * with every export (13 of 571 survived from the 2026-12-12 to the 2026-12-26 feed), so merging
+ * them would grow the list without end and make unrelated numbers look known or shared.
+ */
+const LINES_WITHOUT_TRAIN_NUMBERS: ReadonlySet<string> = new Set(['S2']);
 const DEFAULT_AGENCY_PATTERN = /karlsruhe|kvv|albtal|avg/i;
 /** Default location for the GTFS zip, relative to the repo root. */
 const DEFAULT_ZIP_PATH = 'gtfs-data/latest.zip';
@@ -123,6 +141,12 @@ export interface SeedOptions {
    * start — without that coverage, early-period articles cannot be date-disambiguated.
    */
   readonly fahrplanYear?: number;
+  /**
+   * Numbers to describe in the sidecar even if this feed runs them on one line only. Numbers the
+   * year's sidecar already holds must stay described: otherwise dates after the older signatures
+   * end would find none in service and fall back to every line the number ever ran on.
+   */
+  readonly knownSharedNumbers?: ReadonlySet<string>;
 }
 
 export interface SeedResult {
@@ -159,6 +183,7 @@ function mapRoutesToLines(routesTxt: string, agencyIds: ReadonlySet<string>): Ma
   for (const route of parseCsv(routesTxt)) {
     const shortName = col(route, 'route_short_name');
     if (!S_LINE_PATTERN.test(shortName)) continue;
+    if (LINES_WITHOUT_TRAIN_NUMBERS.has(shortName.toUpperCase())) continue;
     if (filterByAgency && !agencyIds.has(col(route, 'agency_id'))) continue;
     routeIdToLine.set(col(route, 'route_id'), shortName.toUpperCase());
   }
@@ -509,7 +534,9 @@ export function buildAmbiguousTrips(
     options.fahrplanYear,
     [],
   );
-  const shared = findSharedTrainNumbers(routeIdToLine, trips);
+  const shared = findSharedTrainNumbers(routeIdToLine, trips).union(
+    options.knownSharedNumbers ?? new Set(),
+  );
 
   const allServiceDates = collectServiceDates(input.calendarDatesTxt);
   const datesByServiceId =
@@ -561,7 +588,9 @@ export function buildAmbiguousTrips(
     if (signatures.length > 0) result[number] = signatures;
   }
 
-  const withoutEndpoints = shared.size - Object.keys(result).length;
+  const withoutEndpoints = [...shared].filter(
+    (number) => !(number in result) && !options.knownSharedNumbers?.has(number),
+  ).length;
   if (withoutEndpoints > 0) {
     warnings.push(
       `${withoutEndpoints} shared number(s) had no usable stop_times and were skipped.`,
@@ -588,6 +617,84 @@ export function buildAmbiguousTrips(
   }
 
   return { trips: result, sharedNumberCount: shared.size, warnings };
+}
+
+/** First service date the feed describes; undefined when it enumerates no dates. */
+export function findCoverageStart(calendarDatesTxt: string): string | undefined {
+  let earliest: string | undefined;
+  for (const dates of collectServiceDates(calendarDatesTxt).values()) {
+    for (const date of dates) if (earliest === undefined || date < earliest) earliest = date;
+  }
+  return earliest;
+}
+
+/** Adds a feed's train numbers to the ones already known for the same Fahrplan year. */
+export function mergeLineDefinitions(
+  existing: readonly TrainLineDefinition[],
+  seeded: readonly TrainLineDefinition[],
+): TrainLineDefinition[] {
+  const numbersByLine = new Map<string, Set<string>>();
+  for (const { line, trainNumbers } of [...existing, ...seeded]) {
+    const numbers = numbersByLine.get(line) ?? new Set();
+    trainNumbers.forEach((number) => numbers.add(number));
+    numbersByLine.set(line, numbers);
+  }
+  return [...numbersByLine]
+    .sort(([a], [b]) => a.localeCompare(b, 'en'))
+    .map(([line, numbers]) => ({
+      line,
+      trainNumbers: [...numbers].sort((a, b) => Number(a) - Number(b)),
+    }));
+}
+
+/** Day before a `YYYYMMDD` date, as `YYYYMMDD`. */
+function previousDay(date: string): string {
+  const dt = new Date(Date.UTC(+date.slice(0, 4), +date.slice(4, 6) - 1, +date.slice(6, 8) - 1));
+  return dt.toISOString().slice(0, 10).replace(/-/g, '');
+}
+
+/**
+ * Merges a feed's signatures into the year's existing ones. From `coverageStart` on the feed is
+ * authoritative; before it, only the existing signatures know which runs were in service.
+ */
+export function mergeAmbiguousTrips(
+  existing: Readonly<Record<string, readonly TripSignature[]>>,
+  seeded: Readonly<Record<string, readonly TripSignature[]>>,
+  coverageStart: string,
+): Record<string, TripSignature[]> {
+  const lastRetainedDate = previousDay(coverageStart);
+  const merged: Record<string, TripSignature[]> = {};
+  const numbers = new Set([...Object.keys(existing), ...Object.keys(seeded)]);
+
+  for (const number of [...numbers].sort((a, b) => Number(a) - Number(b))) {
+    const signaturesByRun = new Map<string, TripSignature>();
+    const add = (signature: TripSignature, dates: readonly DateRange[]): void => {
+      if (dates.length === 0) return;
+      const run = `${signature.line}|${signature.dep}|${signature.arr}`;
+      const ranges = [...(signaturesByRun.get(run)?.dates ?? [])];
+      for (const [start, end] of dates) {
+        const last = ranges.at(-1);
+        if (last && nextDay(last[1]) === start) ranges[ranges.length - 1] = [last[0], end];
+        else ranges.push([start, end]);
+      }
+      signaturesByRun.set(run, { ...signature, dates: ranges });
+    };
+
+    for (const signature of existing[number] ?? []) {
+      const retained = signature.dates
+        .filter(([start]) => start < coverageStart)
+        .map(([start, end]): DateRange => [start, end < coverageStart ? end : lastRetainedDate]);
+      add(signature, retained);
+    }
+    for (const signature of seeded[number] ?? []) add(signature, signature.dates);
+
+    if (signaturesByRun.size > 0) {
+      merged[number] = [...signaturesByRun.values()].sort(
+        (a, b) => a.line.localeCompare(b.line) || a.dep.localeCompare(b.dep),
+      );
+    }
+  }
+  return merged;
 }
 
 const NEEDED_GTFS_FILES = new Set([
@@ -641,7 +748,8 @@ function slugify(line: string): string {
 
 interface CliArgs {
   zipPath: string;
-  year: number;
+  /** Explicit `--year`; undefined seeds the current and every later year the feed covers. */
+  year: number | undefined;
   agencyPattern: RegExp;
   dryRun: boolean;
   skipSidecar: boolean;
@@ -649,7 +757,7 @@ interface CliArgs {
 
 function parseArgs(argv: readonly string[]): CliArgs {
   let zipPath: string | undefined;
-  let year = getCurrentFahrplanYear();
+  let year: number | undefined;
   let agencyPattern = DEFAULT_AGENCY_PATTERN;
   let dryRun = false;
   let skipSidecar = false;
@@ -673,8 +781,8 @@ function parseArgs(argv: readonly string[]): CliArgs {
         `  npm run seed-train-lines -- <path-to-gtfs.zip> [--year=N] [--agency=RE] [--dry-run]`,
     );
   }
-  if (!year || Number.isNaN(year)) {
-    throw new Error('Could not determine Fahrplan year. Pass --year=<n> (see src/fahrplan.ts).');
+  if (year !== undefined && !getFahrplanYearDefinition(year)) {
+    throw new Error(`Unknown Fahrplan year ${year}. Add it to FAHRPLAN_YEARS in src/fahrplan.ts.`);
   }
 
   return { zipPath, year, agencyPattern, dryRun, skipSidecar };
@@ -684,8 +792,9 @@ function parseArgs(argv: readonly string[]): CliArgs {
 function collectSharedNumberTripIds(
   routeIdToLine: ReadonlyMap<string, string>,
   trips: readonly Record<string, string>[],
+  knownSharedNumbers: ReadonlySet<string>,
 ): Set<string> {
-  const shared = findSharedTrainNumbers(routeIdToLine, trips);
+  const shared = findSharedTrainNumbers(routeIdToLine, trips).union(knownSharedNumbers);
   const sharedTripIds = new Set<string>();
   for (const trip of trips) {
     if (shared.has(col(trip, 'trip_short_name'))) sharedTripIds.add(col(trip, 'trip_id'));
@@ -697,22 +806,55 @@ async function main(): Promise<void> {
   const args = parseArgs(process.argv.slice(2));
   console.log(`Reading GTFS from ${args.zipPath} …`);
   const gtfs = readGtfsFromZip(args.zipPath);
-
-  const { definitions, warnings, matchedAgencies } = buildLineDefinitions(gtfs, {
-    agencyPattern: args.agencyPattern,
-    fahrplanYear: args.year,
-  });
-
-  if (matchedAgencies.length > 0) {
-    console.log(`Matched agencies: ${matchedAgencies.join(', ')}`);
+  const coverageStart = findCoverageStart(gtfs.calendarDatesTxt);
+  // Without service dates a merge cannot tell which existing signatures the feed supersedes, nor
+  // which Fahrplan year a trip belongs to. Fail instead of mixing timetables.
+  if (coverageStart === undefined) {
+    throw new Error(`${args.zipPath} lists no service dates in calendar_dates.txt; cannot seed.`);
   }
 
-  const outDir = join(process.cwd(), 'docs', String(args.year), 'train-line-definitions');
-  console.log(
-    `\nSeeding ${definitions.length} line(s) → ${outDir}${args.dryRun ? ' [dry run]' : ''}\n`,
-  );
+  const currentFahrplanYear = getCurrentFahrplanYear();
+  if (args.year === undefined && currentFahrplanYear === undefined) {
+    throw new Error('Today is in no known Fahrplan year. Add it to src/fahrplan.ts.');
+  }
+  const fahrplanYears =
+    args.year !== undefined
+      ? [args.year]
+      : FAHRPLAN_YEARS.map(({ year }) => year).filter((year) => year >= currentFahrplanYear!);
 
-  for (const def of definitions) {
+  let yearsSeeded = 0;
+  for (const fahrplanYear of fahrplanYears) {
+    if (await seedFahrplanYear(gtfs, fahrplanYear, coverageStart, args)) yearsSeeded += 1;
+  }
+  if (yearsSeeded === 0) {
+    throw new Error(`The feed has no train numbers for Fahrplan ${fahrplanYears.join(', ')}.`);
+  }
+  console.log(`\nDone${args.dryRun ? ' (no files written)' : ''}.`);
+}
+
+/** Merges the feed into one Fahrplan year. Returns false when the feed has no trips in it. */
+async function seedFahrplanYear(
+  gtfs: ReturnType<typeof readGtfsFromZip>,
+  fahrplanYear: number,
+  coverageStart: string,
+  args: CliArgs,
+): Promise<boolean> {
+  const { definitions, warnings, matchedAgencies } = buildLineDefinitions(gtfs, {
+    agencyPattern: args.agencyPattern,
+    fahrplanYear,
+  });
+  if (definitions.every(({ trainNumbers }) => trainNumbers.length === 0)) {
+    console.log(`\nFahrplan ${fahrplanYear}: the feed has no trips for it — skipped.`);
+    return false;
+  }
+
+  const outDir = join(process.cwd(), 'docs', String(fahrplanYear), 'train-line-definitions');
+  console.log(`\nFahrplan ${fahrplanYear} → ${outDir}${args.dryRun ? ' [dry run]' : ''}`);
+  if (matchedAgencies.length > 0) console.log(`Matched agencies: ${matchedAgencies.join(', ')}`);
+
+  const existing = loadTrainLineDefinitions(fahrplanYear);
+  const existingCounts = new Map(existing.map((def) => [def.line, def.trainNumbers.length]));
+  for (const def of mergeLineDefinitions(existing, definitions)) {
     // Skip lines with no train numbers (e.g. tram-train lines without Zugnummern) —
     // an empty definition adds nothing and only clutters the directory.
     if (def.trainNumbers.length === 0) {
@@ -720,53 +862,67 @@ async function main(): Promise<void> {
       continue;
     }
 
-    console.log(`  ${def.line.padEnd(5)} ${def.trainNumbers.length} train number(s)`);
+    const added = def.trainNumbers.length - (existingCounts.get(def.line) ?? 0);
+    console.log(`  ${def.line.padEnd(5)} ${def.trainNumbers.length} train number(s), ${added} new`);
     if (!args.dryRun) {
       await writeJsonFile(join(outDir, `${slugify(def.line)}.json`), def);
     }
   }
 
-  const sidecarWarnings = args.skipSidecar ? [] : await seedAmbiguousSidecar(gtfs, args, outDir);
+  const sidecarWarnings = args.skipSidecar
+    ? []
+    : await seedAmbiguousSidecar(gtfs, fahrplanYear, coverageStart, args, outDir);
 
   const allWarnings = [...warnings, ...sidecarWarnings];
   if (allWarnings.length > 0) {
     console.log('\nWarnings:');
     for (const warning of allWarnings) console.log(`  ⚠️  ${warning}`);
   }
-
-  console.log(`\nDone${args.dryRun ? ' (no files written)' : ''}.`);
+  return true;
 }
 
-/** Builds and writes the ambiguous-trip sidecar; returns any warnings to surface. */
+/** Merges the ambiguous-trip sidecar of one Fahrplan year; returns any warnings to surface. */
 async function seedAmbiguousSidecar(
   gtfs: ReturnType<typeof readGtfsFromZip>,
+  fahrplanYear: number,
+  coverageStart: string,
   args: CliArgs,
   outDir: string,
 ): Promise<string[]> {
+  const sidecarPath = join(outDir, AMBIGUOUS_TRIPS_FILENAME);
+  const existing = (await readJsonFile<AmbiguousTripsFile>(sidecarPath))?.trips ?? {};
+  const knownSharedNumbers = new Set(Object.keys(existing));
+
   const { ids: agencyIds } = resolveAgencies(gtfs.agencyTxt, args.agencyPattern);
   const routeIdToLine = mapRoutesToLines(gtfs.routesTxt, agencyIds);
-  const sharedTripIds = collectSharedNumberTripIds(routeIdToLine, parseCsv(gtfs.tripsTxt));
+  const sharedTripIds = collectSharedNumberTripIds(
+    routeIdToLine,
+    parseCsv(gtfs.tripsTxt),
+    knownSharedNumbers,
+  );
 
   console.log(`\nScanning stop_times.txt for ${sharedTripIds.size} shared-number trips …`);
   const endpoints = collectTripEndpoints(gtfs.stopTimesBytes, sharedTripIds);
 
-  const { trips, sharedNumberCount, warnings } = buildAmbiguousTrips(gtfs, endpoints, {
+  const seeded = buildAmbiguousTrips(gtfs, endpoints, {
     agencyPattern: args.agencyPattern,
-    fahrplanYear: args.year,
+    fahrplanYear,
+    knownSharedNumbers,
   });
+  const trips = mergeAmbiguousTrips(existing, seeded.trips, coverageStart);
 
   const numberCount = Object.keys(trips).length;
   const signatureCount = Object.values(trips).reduce((sum, sigs) => sum + sigs.length, 0);
   console.log(
-    `Ambiguous sidecar: ${numberCount}/${sharedNumberCount} shared number(s), ` +
-      `${signatureCount} signature(s)${args.dryRun ? ' [dry run]' : ''}`,
+    `Ambiguous sidecar: ${numberCount} shared number(s), ${signatureCount} signature(s)` +
+      (args.dryRun ? ' [dry run]' : ''),
   );
 
   if (!args.dryRun) {
-    const file: AmbiguousTripsFile = { version: 1, year: args.year, trips };
-    await writeJsonFile(join(outDir, AMBIGUOUS_TRIPS_FILENAME), file);
+    const file: AmbiguousTripsFile = { version: 1, year: fahrplanYear, trips };
+    await writeJsonFile(sidecarPath, file);
   }
-  return warnings;
+  return seeded.warnings;
 }
 
 const invokedDirectly =

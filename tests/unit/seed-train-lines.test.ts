@@ -9,6 +9,9 @@ import {
   buildLineDefinitions,
   buildAmbiguousTrips,
   collectTripEndpoints,
+  findCoverageStart,
+  mergeAmbiguousTrips,
+  mergeLineDefinitions,
 } from '../../scripts/seed-train-lines-from-gtfs.js';
 
 describe('parseCsv', () => {
@@ -40,11 +43,13 @@ describe('buildLineDefinitions', () => {
     'r_s1,kvv,S1',
     'r_s31,kvv,S31',
     'r_re,kvv,RE2', // not an S-line → ignored
+    'r_s2,kvv,S2', // VBK ids change per export → ignored
     'r_foreign,db,S1', // S-line but wrong agency → ignored
   ].join('\n');
   const tripsTxt = [
     'route_id,trip_short_name',
     'r_s1,10003',
+    'r_s2,7188',
     'r_s1,10001',
     'r_s1,10002',
     'r_s1,10001', // duplicate → deduped
@@ -68,6 +73,8 @@ describe('buildLineDefinitions', () => {
     const s31 = definitions.find((d) => d.line === 'S31');
     assert.deepStrictEqual(s31?.trainNumbers, ['85696']);
 
+    assert.ok(!definitions.some((d) => d.line === 'S2'));
+
     // RE2 and the foreign S1 route are excluded.
     assert.ok(!definitions.some((d) => d.line === 'RE2'));
     assert.ok(!s1?.trainNumbers.includes('99999'));
@@ -88,6 +95,63 @@ describe('buildLineDefinitions', () => {
       { agencyPattern: /nonexistent-operator/i },
     );
     assert.ok(warnings.some((w) => w.includes('No agency')));
+  });
+});
+
+describe('merging a later feed', () => {
+  it('keeps numbers only the earlier feed knew', () => {
+    assert.deepStrictEqual(
+      mergeLineDefinitions(
+        [{ line: 'S1', trainNumbers: ['10001', '10010'] }],
+        [
+          { line: 'S11', trainNumbers: ['20001'] },
+          { line: 'S1', trainNumbers: ['10002', '10010'] },
+        ],
+      ),
+      [
+        { line: 'S1', trainNumbers: ['10001', '10002', '10010'] },
+        { line: 'S11', trainNumbers: ['20001'] },
+      ],
+    );
+  });
+
+  it('replaces signatures from the coverage start on and keeps earlier dates', () => {
+    const run = { line: 'S5', dep: '07:00', arr: '08:00' };
+    const dropped = { line: 'S6', dep: '09:00', arr: '10:00' };
+    assert.deepStrictEqual(
+      mergeAmbiguousTrips(
+        {
+          '800': [
+            { ...run, dates: [['20261213', '20270227']] },
+            { ...dropped, dates: [['20270110', '20270227']] },
+            { line: 'S7', dep: '11:00', arr: '12:00', dates: [['20270210', '20270220']] },
+          ],
+        },
+        { '800': [{ ...run, dates: [['20270201', '20270612']] }] },
+        '20270201',
+      ),
+      {
+        '800': [
+          { ...run, dates: [['20261213', '20270612']] },
+          { ...dropped, dates: [['20270110', '20270131']] },
+        ],
+      },
+    );
+  });
+
+  it('is stable when the same feed is merged twice', () => {
+    const seeded = {
+      '800': [{ line: 'S5', dep: '07:00', arr: '08:00', dates: [['20270201', '20270612']] }],
+    } as const;
+    const once = mergeAmbiguousTrips({}, seeded, '20270201');
+    assert.deepStrictEqual(mergeAmbiguousTrips(once, seeded, '20270201'), once);
+  });
+
+  it('starts coverage at the first date in service', () => {
+    const calendarDates =
+      'service_id,date,exception_type\na,20270105,1\nb,20270102,1\nb,20270101,2';
+    assert.strictEqual(findCoverageStart(calendarDates), '20270102');
+    assert.strictEqual(findCoverageStart('service_id,date,exception_type\n'), undefined);
   });
 });
 
@@ -171,6 +235,16 @@ describe('Fahrplan-year filtering', () => {
 });
 
 describe('buildAmbiguousTrips', () => {
+  it('keeps describing a known shared number the feed runs on one line only', () => {
+    const { trips } = buildAmbiguousTrips({ routesTxt, tripsTxt, calendarDatesTxt }, endpoints, {
+      knownSharedNumbers: new Set(['900']),
+    });
+    assert.deepStrictEqual(
+      trips['900']?.map(({ line }) => line),
+      ['S5'],
+    );
+  });
+
   const routesTxt = ['route_id,route_short_name', 'r5,S5', 'r53,S53', 'r6,S6'].join('\n');
   // 800 runs S5 and S53 (shared); 900 runs only S5 (not shared → excluded).
   const tripsTxt = [

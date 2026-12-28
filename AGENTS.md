@@ -24,6 +24,7 @@ When multiple files apply, use the closest file to the edited path as the most s
   - `npm run lint`
   - `npm test`
   - `npm run test:unit`
+  - `npm run test:audit`
   - `npm run type-check`
   - `npm run format:check`
 

@@ -707,7 +707,7 @@ export interface TripReconciliationOptions {
 /**
  * Reconciles one Fahrplan year's stored trips with what its archive reparses to, without writing.
  * The report, `--write-trips` and the archive/store consistency audit
- * (`tests/unit/archive-store-consistency.test.ts`) all read this one plan, so the audit's verdict
+ * (`tests/audit/archive-store-consistency.test.ts`) all read this one plan, so the audit's verdict
  * is exactly what the write mode would change.
  */
 export async function planYearTripReconciliation(

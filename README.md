@@ -120,14 +120,14 @@ npm start
 
 - `npm test` — run every test
 - `npm run test:unit` — run the unit suite
+- `npm run test:audit` — check that every archived article parses and matches the stored trips
 - `npm run test:integration` — run integration tests
 - `npm run test:parser` — run parser regression tests
 - `npm run test:train-lines` — run train-line resolution tests
 - `npm run test:watch` — rerun tests on changes
 - `npm run test:coverage` — generate a coverage report
 
-The unit suite includes real article fixtures, archive/reparse fidelity, the preserved-article
-corpus audit, cause classification, storage reconciliation, Fahrplan-year train-line resolution,
+The unit suite includes real article fixtures, archive/reparse fidelity, cause classification, storage reconciliation, Fahrplan-year train-line resolution,
 GTFS seeding, relevance, normalization, and site-index generation.
 
 See [tests/README.md](tests/README.md) for test organization and
@@ -137,7 +137,7 @@ See [tests/README.md](tests/README.md) for test organization and
 
 - `npm run fetch-html-fixture -- <url>` — create a raw-HTML fixture when a regression depends on
   markup or the notice has not entered the committed article archive
-- `npm run seed-train-lines -- <gtfs.zip> [--year=N]` — regenerate a Fahrplan year's line
+- `npm run seed-train-lines -- <gtfs.zip> [--year=N]` — merge a GTFS feed into the line
   definitions and ambiguous-trip timing sidecar; see [gtfs-data/README.md](gtfs-data/README.md)
 - `npm run reparse-archives -- [--year=N] [--verbose]` — read-only comparison of archived
   articles against stored trips
@@ -161,13 +161,18 @@ and keeps stronger evidence when the feed's short-lived detail decays.
 - `RSS_URL` — RSS source URL; default `https://www.kvv.de/ticker_rss.xml`
 - `DATA_DIR` — data and publication root; default `docs`
 - `FETCH_TIMEOUT_MS` — HTTP timeout in milliseconds; default `15000`
+- `NOTICES_FILE` — JSON file for articles needing follow-up; unset by default
 
 ## Automation
 
 `.github/workflows/update-data.yml` runs every four hours and on manual dispatch. It builds and
 runs the scraper, formats generated files, commits changes under `docs/`, and deploys that same
-directory to GitHub Pages. The scraper step may fail visibly after safe data has been committed
-and deployed, keeping parser regressions observable without discarding valid results.
+directory to GitHub Pages. A run fails only for system failures, and only after safe data has been
+committed and deployed. Single articles needing follow-up are collected in a GitHub issue labeled
+`scraper-notice`.
+
+`.github/workflows/seed-train-lines.yml` merges the current GTFS feed into the train-line
+definitions monthly, and daily around the December timetable change, and opens a pull request.
 
 ## Repository guidance
 

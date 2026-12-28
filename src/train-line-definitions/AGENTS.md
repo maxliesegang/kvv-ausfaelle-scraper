@@ -20,7 +20,7 @@ Each `docs/<fahrplan-year>/train-line-definitions/<line>.json` file is a
 ```
 
 - `trainNumbers` is a flat, numerically-sorted list of every train number (Zugnummer)
-  known for the line. It is seeded in full from GTFS — see
+  known for the line. It is seeded from GTFS — see
   `scripts/seed-train-lines-from-gtfs.ts` (`npm run seed-train-lines`) — and is not
   modified at runtime.
 - A train number may legitimately appear under several lines: sibling lines (S5/S51/S52)
@@ -31,7 +31,8 @@ Lookup (`src/train-lines.ts`): single-line and line-prefixed articles use the ar
 own line. For a multi-line article a shared number is disambiguated by timing against the
 `ambiguous-trips.json` sidecar (below); only when timing cannot anchor a run does it fall
 back to **every mentioned line the number runs on** (the article's mentioned lines ∩ the
-number's GTFS lines). A number that maps to none of the mentioned lines fails loudly with
+number's GTFS lines). When the article mentions none of the GTFS lines, a corridor rule may apply
+(below). A number that still maps to none of the mentioned lines fails loudly with
 `MultiLineMappingError` — there is no learning and no guessing.
 
 ## Ambiguous-trip sidecar
@@ -55,26 +56,38 @@ usually a one-off KVV typo, and a line-wide force would misfile a different arti
 the same number is correct in GTFS. The detailID is derived from the source URL via
 `extractDetailId` (`src/utils/normalization.ts`).
 
+## Corridor rules
+
+`corridor-rules.ts` names lines KVV reports under a sibling line: S12 runs as S11, S52 runs as S51.
+Published data follows the notice, so such a run counts for the line KVV named. A rule applies only
+when the article does not mention the GTFS line itself. Rules are keyed by Fahrplan year; confirm
+and copy them when adding a year. Use a rule for a whole line, an override for a single conflict.
+
 ## Core Rules
 
 - Mapping versions are tied to Fahrplan years.
 - Runtime definitions are expected under `docs/<fahrplan-year>/train-line-definitions/`.
 - Train numbers may change between Fahrplan years, so avoid cross-year assumptions.
-- Re-seed a year with `npm run seed-train-lines -- <gtfs.zip> --year=<n>`; it overwrites
-  that year's per-line lists **and** the `ambiguous-trips.json` sidecar with pure GTFS data
-  (overrides are applied at lookup time, not baked into the files). Only trips running on a
-  date inside `--year` are seeded: feeds straddle the December change, and numbers are
-  reassigned there. Clear the year's folder first — the seed never deletes a line's file, so
-  a line that lost all its numbers would otherwise keep its stale list.
+- Seeding (`npm run seed-train-lines -- [<gtfs.zip>] [--year=<n>]`) **merges** into a year's files.
+  A feed covers only a rolling window, so overwriting would lose the numbers and signatures of
+  earlier months. Line lists accumulate; in `ambiguous-trips.json` the feed is authoritative from
+  its first service date on. Without `--year` it seeds the current and every later year the feed
+  covers. Only trips running inside a year are seeded, because numbers are reassigned at the
+  December change. To rebuild a year from scratch, delete its folder first.
+- S2 is excluded: VBK's `trip_short_name` changes with every export and is not a Zugnummer.
 - Lookups pick the Fahrplan year from the trip's date, so each year's files must describe that
   year's timetable only.
 
 ## Fahrplan Year Maintenance
 
-When a new Fahrplan period is introduced:
+`FAHRPLAN_YEARS` is maintained by hand (no API publishes the dates). `findFahrplanProblems`
+(`src/fahrplan-readiness.ts`) raises a notice 90 days before the last defined year ends, and
+14 days before the timing signatures run out. For a new year:
 
-1. Update year boundaries in `src/fahrplan.ts`.
-2. Create `docs/<new-year>/train-line-definitions/`.
-3. Optionally seed from previous year and then adjust.
+1. Add it to `src/fahrplan.ts`; `tests/unit/fahrplan.test.ts` checks the dates.
+2. Confirm its rules in `corridor-rules.ts`.
+3. Merge the pull request of `.github/workflows/seed-train-lines.yml`, which runs monthly and daily
+   from 8 to 16 December.
 
-If a date is outside known Fahrplan periods, the scraper should fail with a clear message prompting update of `src/fahrplan.ts`.
+If a date is outside known Fahrplan years, only that trip is withheld and the run fails with a
+message pointing to `src/fahrplan.ts`.

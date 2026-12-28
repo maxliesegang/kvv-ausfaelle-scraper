@@ -230,12 +230,12 @@ describe('archived article parser regressions', () => {
     );
   });
 
-  test('resolves an S52-only Germersheim run in an S5/S51 article via an override', () => {
+  test('resolves an S52-only Germersheim run in an S5/S51 article via the corridor rule', () => {
     const trips = parseArchivedArticle('Nettro_CMS_273506');
 
     // GTFS files 85481 only under S52, the sibling short-working on the S51 Germersheim
-    // corridor, which this S5/S51 notice never mentions — without the override the article
-    // fails to parse with a MultiLineMappingError.
+    // corridor, which this S5/S51 notice never mentions — without the corridor rule the
+    // article fails to parse with a MultiLineMappingError.
     assert.deepEqual(routeOf(findTrip(trips, '85481')), {
       trainNumber: '85481',
       line: 'S51',
@@ -254,8 +254,8 @@ describe('archived article parser regressions', () => {
     const trips = parseArchivedArticle('Nettro_CMS_274370');
 
     // 84885 is an S52 in GTFS (the sibling short-working on the S51 Germersheim corridor)
-    // and 80702 is in no GTFS line list at all, so both need this article's overrides —
-    // otherwise the notice fails to parse with a MultiLineMappingError.
+    // and 80702 is in no GTFS line list at all, so they need the corridor rule and this
+    // article's override — otherwise the notice fails to parse with a MultiLineMappingError.
     assert.deepEqual(routeOf(findTrip(trips, '84885')), {
       trainNumber: '84885',
       line: 'S51',

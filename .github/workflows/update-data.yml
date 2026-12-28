@@ -16,6 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write # commit/push docs/
+      issues: write # collect article notices in the rolling issue
     outputs:
       pages-artifact-id: ${{ steps.upload-pages.outputs.artifact_id }}
 
@@ -34,6 +35,8 @@ jobs:
       - name: Run scraper
         id: scraper
         continue-on-error: true
+        env:
+          NOTICES_FILE: ${{ runner.temp }}/notices.json
         run: npm start
 
       # Back-verify departed trips against bahn.expert, with Transitous as a recent-trip fallback,
@@ -78,26 +81,41 @@ jobs:
         with:
           path: docs
 
-      # The corpus audits (tests/unit/archive-corpus.test.ts, archive-relevance.test.ts) read
-      # docs/, so an article archived by the run above can turn them red with no code change —
-      # a class of regression the CI workflow, which only sees commits it is triggered by, can
-      # report only after the fact. Run them here, after the data is committed and the Pages
-      # artifact uploaded: the deploy job keys off the artifact, not this job's result, so the
-      # good data still goes live and the failure lands on the run that produced it.
-      - name: Audit the committed data
+      # Both test steps read docs/, so the data committed above can fail them without any code
+      # change. They run after the Pages upload: the deploy job keys off the artifact, not this
+      # job's result, so good data still goes live.
+      #
+      # test:unit includes the published-data contract; a failure means broken data or code.
+      - name: Test code and published data
         if: ${{ !cancelled() }}
-        run: npm test
+        run: npm run test:unit
 
-      # `!cancelled()` is load-bearing, not decoration: an `if:` that names no status function
-      # gets an implicit `success()`, so with the audit above red this step was skipped and the
-      # scraper's own verdict never reached the run's status. The scraper step is
-      # `continue-on-error`, which reports its conclusion as success either way — so a skip here
-      # is a silent loss of the parse-error signal, not a redundant one.
+      # The archive audits fail for single articles the parser cannot read yet. That is follow-up
+      # work, not an outage, so it goes to the notice issue instead of failing the run.
+      - name: Audit the article archive
+        id: audit
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          npm run test:audit 2>&1 | tee "$RUNNER_TEMP/audit.log"
+
+      # Deliberately not `continue-on-error`: a notice nobody receives is a silent loss.
+      - name: Report notices
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          AUDIT_LOG: ${{ steps.audit.outcome == 'failure' && format('{0}/audit.log', runner.temp) || '' }}
+        run: npm run report-notices -- --notices="$RUNNER_TEMP/notices.json" --audit-log="$AUDIT_LOG"
+
+      # `!cancelled()` is load-bearing: an `if:` that names no status function gets an implicit
+      # `success()`, so any red step above would skip this one and hide the scraper's own verdict.
       - name: Fail if scraper had errors
         if: ${{ !cancelled() && steps.scraper.outcome == 'failure' }}
         run: |
-          echo "Scraper exited non-zero (parse errors or unclassified 'unknown' causes)."
-          echo "Data was still committed above; check logs for affected articles."
+          echo "The scraper reported a system failure (see 'Run scraper')."
+          echo "Data that could be stored was still committed above."
           exit 1
 
   # Deploy in its own job, as GitHub's Pages starter workflows do. deploy-pages@v5 has no

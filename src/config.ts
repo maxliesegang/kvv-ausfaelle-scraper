@@ -21,6 +21,8 @@ export interface AppConfig {
    * Must be between 1000ms (1 second) and 120000ms (2 minutes).
    */
   readonly fetchTimeoutMs: number;
+  /** File the run's notices are written to for `scripts/report-notices.ts`; unset writes none. */
+  readonly noticesFile: string | undefined;
 }
 
 /**
@@ -99,6 +101,7 @@ function loadConfig(): AppConfig {
     rssUrl: validateUrl(process.env.RSS_URL, 'RSS_URL', 'https://www.kvv.de/ticker_rss.xml'),
     dataDir: validateDirectory(process.env.DATA_DIR, 'DATA_DIR', 'docs'),
     fetchTimeoutMs: validateTimeout(process.env.FETCH_TIMEOUT_MS, FETCH_TIMEOUT.DEFAULT),
+    noticesFile: process.env.NOTICES_FILE?.trim() || undefined,
   };
 }
 
@@ -122,3 +125,6 @@ export const DATA_DIR = config.dataDir;
  * @default 15000 (15 seconds)
  */
 export const FETCH_TIMEOUT_MS = config.fetchTimeoutMs;
+
+/** File the run's notices are written to, if any. */
+export const NOTICES_FILE = config.noticesFile;

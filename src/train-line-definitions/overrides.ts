@@ -15,6 +15,9 @@
  * where the same number is correct in GTFS. An entry therefore only fires for the exact
  * article that needs it.
  *
+ * A conflict that recurs because KVV reports a whole line under its sibling belongs in
+ * `corridor-rules.ts` instead.
+ *
  * Keep it empty when GTFS is complete. Keyed by Fahrplan year (train numbers are reassigned
  * between years), then by article id, then by train number → forced line.
  */
@@ -37,47 +40,11 @@ export const TRAIN_LINE_OVERRIDES: Readonly<
       '74351': 'S6',
       '74352': 'S6',
     },
-    // AVG staffing notice for S1/S11 (Ettlingen Albgaubad–Hochstetten), 2026-07-27. The
-    // KA Tullastraße–Ittersbach Rathaus run 40014 is an S12 in GTFS — S12 is the
-    // reinforcement line on the S11 Ittersbach corridor, so KVV reports it under S11.
-    Nettro_CMS_273364: {
-      '40014': 'S11',
-    },
-    // Same S12-on-the-S11-corridor case as Nettro_CMS_273364, re-reported in the AVG
-    // staffing notice for S1/S11 (Ettlingen Stadt–Hochstetten) of 2026-07-30.
-    Nettro_CMS_273610: {
-      '40014': 'S11',
-    },
-    // Same S12-on-the-S11-corridor case in the AVG staffing notice for S1/S11 of 2026-08-03.
-    // The Ittersbach Rathaus–KA Tullastraße run 40015 is listed as S12 in GTFS, while KVV
-    // reports it under the S11 corridor.
-    Nettro_CMS_273841: {
-      '40015': 'S11',
-    },
-    // AVG staffing notice for S5/S51 (Pforzheim Hbf–Wörth Badepark bzw. Germersheim),
-    // 2026-07-29. GTFS knows the Germersheim–KA Marktplatz run 85481 only as an S52 — the
-    // sibling short-working on the S51 Germersheim corridor, which the article never
-    // mentions — while every neighbouring Germersheim run in the same notice (84892, 84896,
-    // 84901, 84917) carries both S52 and S51 and resolves to S51.
-    Nettro_CMS_273506: {
-      '85481': 'S51',
-    },
-    // AVG staffing notice for S5/S51 (Söllingen–Germersheim), 2026-08-13. Same S52-on-the-
-    // S51-Germersheim-corridor case as Nettro_CMS_273506: GTFS knows the Germersheim–KA
-    // Marktplatz run 84885 only as an S52, while its outbound counterpart in the same
-    // notice (84874, KA Albtalbahnhof–Germersheim) is an S51. GTFS has no 80702 at all;
-    // it is the KA Marktplatz–Albtalbahnhof continuation of 84885 on the same corridor,
-    // which the S5 (Söllingen–Wörth/Pforzheim) services never touch.
+    // AVG staffing notice for S5/S51 (Söllingen–Germersheim), 2026-08-13. GTFS has no 80702; it
+    // is the KA Marktplatz–Albtalbahnhof continuation of 84885, a Germersheim run this notice
+    // reports as S51 (see `corridor-rules.ts`), and S5 services never touch that corridor.
     Nettro_CMS_274370: {
-      '84885': 'S51',
       '80702': 'S51',
-    },
-    // AVG staffing notice for S1/S11, 2026-08-17. Both Ittersbach–Tullastraße runs are
-    // S12 reinforcements in GTFS, while KVV publishes them under the S11 corridor and never
-    // mentions S12. Same source-scoped corridor rule as 40014/40015 above.
-    Nettro_CMS_274705: {
-      '40017': 'S11',
-      '40016': 'S11',
     },
     // AVG staffing notice for S1/S11 (Neureut Kirchfeld–Bad Herrenalb/Ittersbach),
     // 2026-08-24. GTFS files the Rheinhafen–Neureut Kirchfeld run 44057 under route `E`
@@ -97,21 +64,6 @@ export const TRAIN_LINE_OVERRIDES: Readonly<
     Nettro_CMS_275214: {
       '80702': 'S52',
     },
-    // AVG staffing notice for S5/S51 (Wörth Badepark–Pforzheim Hbf), 2026-09-03. Same
-    // S52-on-the-S51-Germersheim-corridor case as Nettro_CMS_273506: GTFS knows the
-    // Germersheim–KA Marktplatz run 85483 only as an S52 — the sibling short-working the
-    // notice never mentions — while it is listed under the notice's own `S51` heading next
-    // to 84910, whose 16:37 Germersheim departure matches its GTFS signature.
-    Nettro_CMS_275817: {
-      '85483': 'S51',
-    },
-    // AVG staffing notice for S1/S11, 2026-09-17. Same S12-on-the-S11-corridor case as
-    // Nettro_CMS_273364: GTFS files the KA Tullastraße–Ittersbach Rathaus run 40014 as an
-    // S12 (the reinforcement line on the Ittersbach corridor), while KVV reports it under
-    // the S11 corridor the notice names.
-    Nettro_CMS_276704: {
-      '40014': 'S11',
-    },
     // AVG staffing notice for S1/S11 (Neureut Kirchfeld–Ettlingen Albgaubad), 2026-09-20.
     // Same `E` route gap as Nettro_CMS_275214: GTFS knows 47051 only on route "E-Wagen
     // A-Plan", which is neither mentioned line. The notice lists one continuous night
@@ -120,13 +72,6 @@ export const TRAIN_LINE_OVERRIDES: Readonly<
     // S1, so 47051 is that cycle's first leg.
     Nettro_CMS_276842: {
       '47051': 'S1',
-    },
-    // AVG staffing notice for S1/S11 (Bad Herrenalb–Hochstetten), 2026-09-25. Same
-    // S12-on-the-S11-corridor case as Nettro_CMS_273841: GTFS files the Ittersbach
-    // Rathaus–KA Tullastraße run 40015 as an S12, while KVV reports it under the S11 corridor
-    // the notice names.
-    Nettro_CMS_277170: {
-      '40015': 'S11',
     },
     // AVG staffing notice for S5/S51/S52 (Germersheim–Wörth Badepark–Pforzheim Hbf), 2026-10-08.
     // Same `E` route gap as Nettro_CMS_275214: GTFS knows 80702 only as "E-Wagen B-Plan"
@@ -156,13 +101,6 @@ export const TRAIN_LINE_OVERRIDES: Readonly<
     Nettro_CMS_278824: {
       '33058': 'S1',
     },
-    // AVG staffing notice for S1/S11 (Hochstetten–Ittersbach Rathaus), 2026-11-25. Same
-    // S12-on-the-S11-corridor case as Nettro_CMS_274705: GTFS files the KA Tullastraße–Ittersbach
-    // Rathaus run 40016 only as an S12, while KVV reports it under the S11 corridor and never
-    // mentions S12.
-    Nettro_CMS_281372: {
-      '40016': 'S11',
-    },
     // AVG staffing notice for S5/S51 (Wörth Badepark–Pforzheim Hbf), 2026-12-07. Same case
     // as 85758 in Nettro_CMS_271521: GTFS files the Söllingen Bf–Rheinbergstraße run 85746
     // only as an S41, a line the notice never mentions, while the row runs the S5
@@ -183,16 +121,6 @@ export const TRAIN_LINE_OVERRIDES: Readonly<
       '85949': 'S8',
       '85951': 'S8',
       '85788': 'S8',
-    },
-  },
-  2027: {
-    // AVG staffing notice for S5/S51 (Pforzheim Hbf–Germersheim), 2026-12-17. Same
-    // S52-on-the-S51-Germersheim-corridor case as Nettro_CMS_273506 (2026): GTFS knows the
-    // Germersheim–KA Marktplatz run 84879 only as an S52, a line the notice never mentions,
-    // while KVV lists it under the notice's own `S51` heading and its odd-numbered
-    // neighbours 84877/84883 are S51 runs.
-    Nettro_CMS_283073: {
-      '84879': 'S51',
     },
   },
 };
