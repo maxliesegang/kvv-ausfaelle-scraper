@@ -589,5 +589,37 @@
     },
     "tripId": "2026-12-26_56010_0242",
     "articlePath": "2027/articles/Nettro_CMS_283695.txt"
+  },
+  {
+    "line": "S1",
+    "date": "2026-12-29",
+    "stand": "2026-12-29T10:01:00.000Z",
+    "trainNumber": "10045",
+    "fromStop": "Ettlingen Albgaubad",
+    "fromTime": "12:34",
+    "toStop": "Hochstetten",
+    "toTime": "13:46",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283793",
+    "capturedAt": "2026-12-29T11:57:48.312Z",
+    "cause": "personnel",
+    "causeKeyword": "fahrpersonal",
+    "tripId": "2026-12-29_10045_1234",
+    "articlePath": "2027/articles/Nettro_CMS_283793.txt"
+  },
+  {
+    "line": "S1",
+    "date": "2026-12-29",
+    "stand": "2026-12-29T10:01:00.000Z",
+    "trainNumber": "10048",
+    "fromStop": "Hochstetten",
+    "fromTime": "13:52",
+    "toStop": "Ettlingen Stadt",
+    "toTime": "14:58",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283793",
+    "capturedAt": "2026-12-29T11:57:48.312Z",
+    "cause": "personnel",
+    "causeKeyword": "fahrpersonal",
+    "tripId": "2026-12-29_10048_1352",
+    "articlePath": "2027/articles/Nettro_CMS_283793.txt"
   }
 ]
