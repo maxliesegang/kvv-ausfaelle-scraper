@@ -15,10 +15,6 @@ Ob deine Verbindung davon betroffen ist, kannst Du in unserem Abfahrtsmonitor na
 www.kvv.de/abfahrtsmonitor oder in der KVV App.
 Betriebsbedingte Fahrtausfälle. Auf der Linie S5 kommt es wegen Engpässen beim Fahrpersonal der AVG zu Fahrtausfällen. Betroffen ist der Bereich zwischen Söllingen Bahnhof und Wörth Badepark. Wir bitten um Entschuldigung.
 Nach aktuellem Stand 30.12.2026 09:23:00 sind folgende Fahrten von einem (Teil-)Ausfall betroffen: 
-885740 Karlsruhe Tullstraße (13:41 Uhr) - Knielingen Rheinbergstraße (14:04 Uhr)
-84823 Karlsruhe Tullastraße (13:47 Uhr) - Söllingen Bahnhof (14:09 Uhr)
-84746 Söllingen Bahnhof (14:18 Uhr) - Knielingen Rheinbergstraße (15:04 Uhr)
-84757 Knielingen Rheinbergstraße (14:52 Uhr) - Söllingen Bahnhof (15:37 Uhr)
 84763 Knielingen Rheinbergstraße (15:52 Uhr) - Söllingen Bahnhof (16:37 Uhr)
 84842 Söllingen Bahnhof (15:48 Uhr) - Wörth Badepark (16:53 Uhr)
 84846 Söllingen Bahnhof (16:48 Uhr) - Karlsruhe Tullastraße (17:10 Uhr)

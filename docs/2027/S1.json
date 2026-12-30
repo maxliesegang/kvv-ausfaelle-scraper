@@ -771,6 +771,22 @@
     "capturedAt": "2026-12-30T11:30:00.479Z",
     "cause": "personnel",
     "causeKeyword": "fahrpersonal",
+    "verification": {
+      "status": "cancelled",
+      "methodVersion": 7,
+      "source": "bahn.expert",
+      "checkedAt": "2026-12-30",
+      "segmentStops": 44,
+      "segmentCancelledStops": 44,
+      "segmentTrackedStops": 0,
+      "journeyStops": 44,
+      "journeyCancelledStops": 44,
+      "journeyTrackedStops": 0,
+      "trackedOutsideSegment": 0,
+      "trackedAdjacentStops": 0,
+      "journeyCancelled": true,
+      "journeyId": "20261230-b280df56-7ec3-3a30-8b51-157e5661c220"
+    },
     "tripId": "2026-12-30_10047_1254",
     "articlePath": "2027/articles/Nettro_CMS_283848.txt"
   }
