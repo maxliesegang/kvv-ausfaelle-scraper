@@ -569,5 +569,53 @@
     },
     "tripId": "2026-12-26_85547_0315",
     "articlePath": "2027/articles/Nettro_CMS_283679.txt"
+  },
+  {
+    "line": "S4",
+    "date": "2026-12-30",
+    "stand": "2026-12-30T08:19:00.000Z",
+    "trainNumber": "85513",
+    "fromStop": "Karlsruhe Albtalbahnhof",
+    "fromTime": "10:35",
+    "toStop": "Flehingen Bahnhof",
+    "toTime": "11:37",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283857",
+    "capturedAt": "2026-12-30T11:30:00.608Z",
+    "cause": "personnel",
+    "causeKeyword": "fahrpersonal",
+    "verification": {
+      "status": "cancelled",
+      "methodVersion": 7,
+      "source": "bahn.expert",
+      "checkedAt": "2026-12-30",
+      "segmentStops": 32,
+      "segmentCancelledStops": 32,
+      "segmentTrackedStops": 0,
+      "journeyStops": 32,
+      "journeyCancelledStops": 32,
+      "journeyTrackedStops": 0,
+      "trackedOutsideSegment": 0,
+      "trackedAdjacentStops": 0,
+      "journeyCancelled": true,
+      "journeyId": "20261230-086a95d5-ddc1-39db-a3e3-d4d87673a568"
+    },
+    "tripId": "2026-12-30_85513_1035",
+    "articlePath": "2027/articles/Nettro_CMS_283857.txt"
+  },
+  {
+    "line": "S4",
+    "date": "2026-12-30",
+    "stand": "2026-12-30T08:19:00.000Z",
+    "trainNumber": "85522",
+    "fromStop": "Flehingen Bahnhof",
+    "fromTime": "12:20",
+    "toStop": "Karlsruhe Albtalbahnhof",
+    "toTime": "13:22",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283857",
+    "capturedAt": "2026-12-30T11:30:00.608Z",
+    "cause": "personnel",
+    "causeKeyword": "fahrpersonal",
+    "tripId": "2026-12-30_85522_1220",
+    "articlePath": "2027/articles/Nettro_CMS_283857.txt"
   }
 ]
