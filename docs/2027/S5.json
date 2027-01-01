@@ -3072,7 +3072,7 @@
       "status": "unresolved",
       "methodVersion": 7,
       "source": "bahn.expert",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "segmentStops": 0,
       "segmentCancelledStops": 0,
       "segmentTrackedStops": 0,
@@ -3082,13 +3082,13 @@
       "trackedOutsideSegment": 0,
       "trackedAdjacentStops": 0,
       "unresolvedReason": "journey-not-found",
-      "attempts": 2,
+      "attempts": 3,
       "checks": {
         "bahn.expert": {
           "status": "unresolved",
           "methodVersion": 7,
           "source": "bahn.expert",
-          "checkedAt": "2026-12-31",
+          "checkedAt": "2027-01-01",
           "segmentStops": 0,
           "segmentCancelledStops": 0,
           "segmentTrackedStops": 0,
@@ -3098,7 +3098,7 @@
           "trackedOutsideSegment": 0,
           "trackedAdjacentStops": 0,
           "unresolvedReason": "journey-not-found",
-          "attempts": 2
+          "attempts": 3
         },
         "transitous": {
           "status": "unresolved",
@@ -3452,6 +3452,22 @@
     "capturedAt": "2026-12-31T19:26:36.877Z",
     "cause": "personnel",
     "causeKeyword": "fahrpersonal",
+    "verification": {
+      "status": "cancelled",
+      "methodVersion": 7,
+      "source": "bahn.expert",
+      "checkedAt": "2027-01-01",
+      "segmentStops": 20,
+      "segmentCancelledStops": 20,
+      "segmentTrackedStops": 0,
+      "journeyStops": 20,
+      "journeyCancelledStops": 20,
+      "journeyTrackedStops": 0,
+      "trackedOutsideSegment": 0,
+      "trackedAdjacentStops": 0,
+      "journeyCancelled": true,
+      "journeyId": "20261231-b04dba6a-416e-3a5c-900b-c4c9ce2c6bc5"
+    },
     "tripId": "2026-12-31_84778_2005",
     "articlePath": "2027/articles/Nettro_CMS_283916.txt"
   }
