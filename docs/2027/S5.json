@@ -3470,5 +3470,53 @@
     },
     "tripId": "2026-12-31_84778_2005",
     "articlePath": "2027/articles/Nettro_CMS_283916.txt"
+  },
+  {
+    "line": "S5",
+    "date": "2027-01-02",
+    "stand": "2027-01-01T15:14:00.000Z",
+    "trainNumber": "84800",
+    "fromStop": "Karlsruhe Tullastraße",
+    "fromTime": "04:45",
+    "toStop": "Wörth Badepark",
+    "toTime": "05:35",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283985",
+    "capturedAt": "2027-01-01T21:55:53.243Z",
+    "cause": "operational",
+    "causeKeyword": "betriebsbedingt",
+    "tripId": "2027-01-02_84800_0445",
+    "articlePath": "2027/articles/Nettro_CMS_283985.txt"
+  },
+  {
+    "line": "S5",
+    "date": "2027-01-02",
+    "stand": "2027-01-01T15:14:00.000Z",
+    "trainNumber": "84795",
+    "fromStop": "Wörth Badepark",
+    "fromTime": "05:50",
+    "toStop": "Söllingen",
+    "toTime": "06:55",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283985",
+    "capturedAt": "2027-01-01T21:55:53.243Z",
+    "cause": "operational",
+    "causeKeyword": "betriebsbedingt",
+    "tripId": "2027-01-02_84795_0550",
+    "articlePath": "2027/articles/Nettro_CMS_283985.txt"
+  },
+  {
+    "line": "S5",
+    "date": "2027-01-02",
+    "stand": "2027-01-01T15:14:00.000Z",
+    "trainNumber": "84816",
+    "fromStop": "Söllingen",
+    "fromTime": "07:08",
+    "toStop": "Karlsruhe Tullastraße",
+    "toTime": "07:30",
+    "sourceUrl": "https://www.kvv.de/fahrplan/verkehrsmeldungen.html?tx_ixkvvticker_list%5Baction%5D=detail&tx_ixkvvticker_list%5Bcontroller%5D=Ticker&tx_ixkvvticker_list%5BdetailID%5D=Nettro_CMS_283985",
+    "capturedAt": "2027-01-01T21:55:53.243Z",
+    "cause": "operational",
+    "causeKeyword": "betriebsbedingt",
+    "tripId": "2027-01-02_84816_0708",
+    "articlePath": "2027/articles/Nettro_CMS_283985.txt"
   }
 ]
